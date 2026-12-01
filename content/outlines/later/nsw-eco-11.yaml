@@ -1,25 +1,24 @@
-# NSW Economics, Year 11: the six Preliminary topics, 56 points.
-# Drafted from NESA's Economics Stage 6 Syllabus (2009), the syllabus taught in Year 11 in 2026. The structure follows
-# the syllabus: each topic is a unit. Every brief is in our own words.
+# NSW Economics, Year 11: the six Year 11 focus areas, 140 points.
+# Drafted from NESA's Economics 11-12 Syllabus (2025), taught in Year 11 from Term 1 2027. The structure follows the
+# syllabus: each focus area is a unit. Every brief is in our own words.
 # content/README.md explains every line. The pipeline adds an id line under each chapter and point title the first
 # time it runs. Never change an id after the course is published: progress is saved by id.
 # Points marked reuse share a point (and each student's progress on it) with the Economics bank (econ-points.js).
 # also_match [e] has the matcher look for the same idea in that bank for every other point.
-# In transition: the Economics 11-12 Syllabus (2025) replaces this one for Year 11 from Term 1 2027. Check it before
-# the first run, and redraft this outline against it if Year 11 students will use the course from 2027.
+# The Year 12 course of this syllabus starts in Term 4 2027. Until then nsw-eco-12 follows the 2009 syllabus.
 
 id: nsw-eco-11
 subject: Economics
 bank: eco
 name: Economics, Year 11
-about: HSC, Consumers, markets, labour, finance and government
+about: HSC, Markets and the five sectors of the economy
 short: Economics
 years: [11]
 place: nsw
 kind: standard
-syllabus: NSW Economics Stage 6 Syllabus (2009), Preliminary (Year 11) course, Topics 1 to 6
-note: Follows the NSW Economics syllabus. Not made or endorsed by NESA.
-chips: [opportunity cost, circular flow, elasticity, participation rate, RBA]
+syllabus: NSW Economics 11-12 Syllabus (2025), Year 11 focus areas
+note: Follows the NSW Economics 11-12 Syllabus (2025), taught in Year 11 from 2027. Not made or endorsed by NESA.
+chips: [opportunity cost, circular flow, business cycle, elasticity, externality, loanable funds]
 also_match: [e]
 
 units:
@@ -31,222 +30,538 @@ units:
           - title: The nature of economics
             id: eco-nature-economics
             reuse: e-nature
+          - title: What an economy is
+            id: eco-economy-is
+            brief: An economy is the system a society uses to produce, share out and consume goods and services. Economics studies the choices made inside it.
           - title: Scarcity
             id: eco-scarcity
             reuse: e-scarcity
-          - title: Production possibility frontiers
-            id: eco-production-possibility-frontiers
-            reuse: e-ppf
+          - title: Economic agents
+            id: eco-economic-decision-makers
+            brief: Consumers, producers and government are the agents who make economic decisions about scarce resources, and each one's choices affect the others.
+          - title: Opportunity cost and trade-offs
+            id: eco-opportunity-cost-trade-offs
+            brief: Every choice gives something up. The opportunity cost is the next best option forgone, and a trade-off is weighing more of one thing against less of another.
+          - title: Microeconomics and macroeconomics
+            id: eco-micro-macro-relationship
+            brief: Microeconomics studies single markets, consumers and businesses. Macroeconomics studies the whole economy, such as growth, unemployment and inflation. Each helps explain the other.
+
+      - title: Economic thinking
+        id: nsw-eco-11-1-2
+        points:
+          - title: The cost-benefit principle
+            id: eco-cost-benefit-principle
+            brief: People act when the extra benefit of a choice is worth more than its extra cost. Thinking at the margin, and weighing the short term against the long term, guides good decisions.
+          - title: Incentives and unintended consequences
+            id: eco-incentives-unintended-consequences
+            brief: Incentives reward a choice and disincentives penalise it. People respond to them, sometimes in ways the designer did not intend.
+          - title: Data in economic decisions
+            id: eco-data-economic-decisions
+            brief: Economic data, such as figures on prices and jobs from the ABS, informs public policy, tracks how the economy is going and helps forecast what comes next.
+          - title: Economic models and their assumptions
+            id: eco-economic-models-assumptions
+            brief: Models simplify the real world to show how one thing affects another. They assume people act rationally and that all other things stay equal (ceteris paribus).
+          - title: Behavioural economics
+            id: eco-behavioural-economics
+            brief: Real people are not always rational or self-interested. Cognitive biases such as anchoring, loss aversion and the sunk cost fallacy, and ethical concerns, shape their choices.
+          - title: Economics and real-world problems
+            id: eco-economics-real-world-problems
+            brief: Economic thinking helps explain and tackle problems such as poverty, housing affordability and the shift to clean energy.
+
+      - title: How an economy operates
+        id: nsw-eco-11-1-3
+        points:
+          - title: Factors of production and factor incomes
+            id: eco-factors-production-factor-incomes
+            brief: Land, labour, capital and entrepreneurship are the factors of production. Each earns an income in return, namely rent, wages, interest and profit.
           - title: The basic economic questions
             id: eco-basic-economic-questions
-            brief: Every economy must decide what to produce, how to produce it and who gets it. Different economic systems answer these questions in different ways.
+            brief: Every economy must decide what to produce, how to produce it, how much to produce and how to share out what is produced.
+          - title: Pre-industrial economies
+            id: eco-pre-industrial-economies
+            brief: In a pre-industrial economy, custom and tradition answer the basic questions. Most people grow or make what they need, with little trade or money.
           - title: Free market, mixed and command economies
             id: eco-free-market-mixed-command
             reuse: e-systems
+          - title: Money
+            id: eco-money
+            brief: Money takes forms such as coins, notes and bank deposits. It works as a medium of exchange, a measure of value, a store of value and a way to pay later, so trade is far easier than barter.
 
-      - title: The circular flow
-        id: nsw-eco-11-1-2
+      - title: Production possibilities
+        id: nsw-eco-11-1-4
+        points:
+          - title: Production possibility frontiers
+            id: eco-production-possibility-frontiers
+            reuse: e-ppf
+          - title: Assumptions of the production possibilities model
+            id: eco-assumptions-production-possibilities-model
+            brief: The model assumes an economy makes only two goods, with a fixed amount of resources and technology, used as fully and efficiently as possible.
+          - title: Opportunity cost from a PPF or schedule
+            id: eco-opportunity-cost-ppf-schedule
+            brief: A production possibilities schedule lists the same choices as a PPF in a table. The fall in one good for each extra unit of the other is its opportunity cost.
+          - title: Efficiency and the PPF
+            id: eco-efficiency-ppf
+            brief: An economy on its frontier is productively efficient. Unemployed or underemployed resources leave it inside. Only new technology or more resources move it beyond.
+          - title: Consumer goods and capital goods
+            id: eco-consumer-goods-capital-goods
+            brief: Making more capital goods now means fewer consumer goods today, but shifts the frontier out later. Making more consumer goods now does the reverse.
+
+      - title: The circular flow of income
+        id: nsw-eco-11-1-5
         points:
           - title: The five-sector circular flow model
             id: eco-five-sector-circular-flow
-            brief: Income flows between households and firms, with the financial, government and overseas sectors adding injections and withdrawals.
-          - title: Injections and withdrawals
+            brief: Income flows between households and businesses, while the financial, government and international sectors add money to the flow and take it out.
+          - title: Injections and leakages
             id: eco-injections-withdrawals
             reuse: e-flow
-          - title: Economic decision makers
-            id: eco-economic-decision-makers
-            brief: Individuals, businesses and governments each make choices about scarce resources, and their decisions affect each other.
-          - title: Australia's mixed economy
-            id: eco-australia-s-mixed-economy
-            brief: Australia relies mostly on markets, with government providing services such as health and education, setting rules and redistributing income through taxes and payments.
+          - title: Reading a circular flow diagram
+            id: eco-reading-circular-flow-diagram
+            brief: Arrows show money moving between the sectors, such as spending from households to businesses and taxes to government. Tracing them shows where income comes from and goes.
+          - title: Changes in injections and leakages
+            id: eco-changes-injections-leakages
+            brief: A rise in investment, government spending or exports grows the flow of income. A rise in saving, taxes or imports shrinks it, with effects on jobs and output.
 
-  - title: Consumers and business
-    chapters:
-      - title: Consumers
-        id: nsw-eco-11-2-1
+      - title: GDP and the business cycle
+        id: nsw-eco-11-1-6
         points:
-          - title: Factors in consumer choice
-            id: eco-factors-consumer-choice
-            brief: Consumers' choices depend on income, prices, tastes, advertising, expectations and the prices of other goods.
-          - title: Sources of consumer income
-            id: eco-sources-consumer-income
-            brief: Households earn wages from labour, rent from land, interest from savings and profit from enterprise, and receive transfer payments from government.
-          - title: Saving, spending and borrowing
-            id: eco-saving-spending-borrowing
-            brief: Households spend most of their income and save the rest. Borrowing lets them spend more now but must be repaid with interest.
-          - title: Consumer sovereignty
-            id: eco-consumer-sovereignty
-            brief: The idea that consumers, through what they choose to buy, decide what businesses produce. Advertising and market power can weaken it.
-          - title: Protecting consumers
-            id: eco-protecting-consumers
-            brief: Laws such as the Australian Consumer Law, and bodies such as the ACCC, protect consumers from misleading conduct and unsafe products.
-
-      - title: Business
-        id: nsw-eco-11-2-2
-        points:
-          - title: The role of business in the economy
-            id: eco-role-business-economy
-            brief: Businesses combine resources to produce goods and services, provide jobs and incomes, and pay taxes.
-          - title: Business goals
-            id: eco-business-goals
-            brief: Firms aim to maximise profit, but may also aim for growth, market share, a strong reputation or meeting social and environmental goals.
-          - title: Production decisions
-            id: eco-production-decisions
-            brief: Firms decide how much to produce and which mix of labour and capital to use, depending on costs, technology and expected demand.
-          - title: Economies of scale
-            id: eco-economies-scale
-            brief: As a firm grows, its cost per unit can fall through bulk buying, specialisation and better technology. Past a point, it can rise again.
-          - title: Business behaviour and the economy
-            id: eco-business-behaviour-economy
-            brief: Firms' decisions to invest, hire and set prices affect growth, employment and inflation across the economy.
+          - title: Gross domestic product
+            id: eco-gdp-private-public-sectors
+            brief: GDP is the market value of all final goods and services produced in a country in a year. Both private businesses and the public sector add to it.
+          - title: Why economies pursue higher GDP
+            id: eco-economies-pursue-higher-gdp
+            reuse: e-growthgain
+          - title: Aboriginal and Torres Strait Islander businesses and GDP
+            id: eco-aboriginal-torres-strait-islander-businesses
+            brief: Aboriginal and Torres Strait Islander businesses add to GDP in industries such as construction, the arts, bush foods, consulting, IT and tourism.
+          - title: Stages of the business cycle
+            id: eco-stages-business-cycle
+            brief: Real GDP rises and falls over time. The cycle moves through expansion, a peak, contraction and a trough.
+          - title: Economic conditions through the cycle
+            id: eco-economic-conditions-through-cycle
+            brief: In an expansion, unemployment tends to fall and inflation to rise. In a contraction, unemployment rises and inflation eases.
+          - title: Why the business cycle fluctuates
+            id: eco-business-cycle-fluctuates
+            brief: Changes in confidence, spending, interest rates, world demand and shocks such as droughts or pandemics push the economy up or down.
+          - title: Effects of the business cycle
+            id: eco-effects-business-cycle
+            brief: Downturns cost households jobs and income, cut business profits and investment, and lower tax revenue while raising welfare spending. Upturns reverse these.
 
   - title: Markets
     chapters:
-      - title: Demand and supply
-        id: nsw-eco-11-3-1
+      - title: The role of markets
+        id: nsw-eco-11-2-1
         points:
+          - title: Functions of the price mechanism
+            id: eco-functions-price-mechanism
+            reuse: e-pricemech
+          - title: Self-interest and institutions in markets
+            id: eco-self-interest-institutions-markets
+            brief: Markets work because people pursue their own interest within rules. The rule of law and enforced property rights and contracts give buyers and sellers the trust to trade.
+          - title: Factor markets and product markets
+            id: eco-factor-markets-product-markets
+            brief: Households sell land, labour and capital to businesses in factor markets, and buy goods and services from them in product markets. Income from one is spent in the other.
+
+      - title: Demand and supply
+        id: nsw-eco-11-2-2
+        points:
+          - title: Individual and market demand
+            id: eco-individual-market-demand
+            brief: Effective demand is wanting a good and being able to pay for it. Market demand adds up every buyer's demand at each price, shown in a schedule and a graph.
           - title: The demand curve
             id: eco-demand-curve
             reuse: e-demand
+          - title: Shifts in demand
+            id: eco-shifts-demand
+            brief: A change in income, population, tastes, the prices of substitutes and complements, or expected future prices shifts the whole demand curve left or right.
+          - title: Individual and market supply
+            id: eco-individual-market-supply
+            brief: Effective supply is being willing and able to sell. Market supply adds up every seller's supply at each price, shown in a schedule and a graph.
           - title: The supply curve
             id: eco-supply-curve
             reuse: e-supply
+          - title: Shifts in supply
+            id: eco-shifts-supply
+            brief: A change in the cost of factors of production, expected future prices, the number of suppliers or technology shifts the whole supply curve left or right.
+
+      - title: Market equilibrium
+        id: nsw-eco-11-2-3
+        points:
           - title: Equilibrium price and quantity
             id: eco-equilibrium-price-quantity
             reuse: e-equilibrium
+          - title: Graphing changes in equilibrium
+            id: eco-graphing-changes-equilibrium
+            brief: Shifting the demand or supply curve on a graph shows the new equilibrium price and quantity, and the shortage or surplus on the way there.
+          - title: Equilibrium and efficiency
+            id: eco-equilibrium-efficiency
+            brief: At equilibrium, goods go to the buyers who value them most and are made by the sellers who can make them most cheaply, so resources are used efficiently.
+
+      - title: Price elasticity
+        id: nsw-eco-11-2-4
+        points:
           - title: Price elasticity of demand
             id: eco-price-elasticity-demand
             reuse: e-ped
+          - title: Degrees of price elasticity of demand
+            id: eco-degrees-price-elasticity-demand
+            brief: Demand can be perfectly elastic, relatively elastic, unit elastic, relatively inelastic or perfectly inelastic. Each has its own demand curve shape, from flat to vertical.
+          - title: Price elasticity of demand and business decisions
+            id: eco-price-elasticity-demand-business
+            brief: Businesses use elasticity to set prices, decide how much to produce and make their product seem different from rivals, which makes demand less elastic. Addictive goods have inelastic demand.
           - title: Price elasticity of supply
             id: eco-price-elasticity-supply
             reuse: e-pes
+          - title: Degrees of price elasticity of supply
+            id: eco-degrees-price-elasticity-supply
+            brief: Supply can be perfectly elastic, relatively elastic, unit elastic, relatively inelastic or perfectly inelastic, each with its own supply curve shape.
+          - title: Price elasticity of supply and business
+            id: eco-price-elasticity-supply-business
+            brief: Firms with spare capacity, goods that store well and resources that move easily can respond quickly to a price rise and gain from it. Others cannot.
 
-      - title: Market structures and intervention
-        id: nsw-eco-11-3-2
+      - title: Market structures
+        id: nsw-eco-11-2-5
         points:
+          - title: Competition in markets
+            id: eco-competition-markets
+            brief: Competition pushes firms to keep prices low and quality high. Markets range from many small sellers to a single seller.
           - title: Perfect competition
             id: eco-perfect-competition
-            brief: Many small firms selling identical products, with free entry and exit and full information, so no firm can set the price.
+            brief: Many small firms selling identical products, with free entry and exit, so no firm can set the price.
           - title: Monopolistic competition
             id: eco-monopolistic-competition
             brief: Many firms selling products that differ a little, such as cafés and hairdressers, each with a small amount of control over its price.
           - title: Oligopoly
             id: eco-oligopoly
-            brief: A few large firms dominate a market, such as Australian supermarkets or banks. Each watches the others, and prices tend to be stable.
+            brief: A few large firms dominate a market, such as Australian supermarkets or banks. High barriers keep others out, and each firm watches the others.
           - title: Monopoly
             id: eco-monopoly
-            brief: One firm supplies the whole market, with barriers stopping others entering. It can set higher prices and produce less than a competitive market would.
+            brief: One firm supplies the whole market, with barriers stopping others entering. It has the most pricing power of any market structure.
+          - title: Market concentration
+            id: eco-market-concentration
+            brief: When fewer firms hold more of a market, prices tend to rise, output and quality can fall, and profits grow, while innovation may slow.
+          - title: Digital platforms and market power
+            id: eco-digital-platforms-market-power
+            brief: Network effects make a platform more useful as more people join, and the first mover can lock in users. Both can give digital platforms great market power.
+
+      - title: Why markets fail
+        id: nsw-eco-11-2-6
+        points:
+          - title: Market failure
+            id: eco-market-failure
+            reuse: e-failure
+          - title: Limits of the price mechanism
+            id: eco-limits-price-mechanism
+            brief: Prices alone may not meet social goals such as fairness, a healthy environment or access to essentials for people on low incomes.
+          - title: Aboriginal and Torres Strait Islander businesses and access to markets
+            id: eco-aboriginal-businesses-access-markets
+            brief: Aboriginal and Torres Strait Islander businesses can find it harder to borrow money and reach customers, which holds back their growth.
+
+      - title: Externalities
+        id: nsw-eco-11-2-7
+        points:
+          - title: Externalities
+            id: eco-externalities
+            reuse: e-externality
+          - title: Externalities on a graph
+            id: eco-externalities-graph
+            brief: Graphs show a negative production externality as marginal social cost above marginal private cost, and a positive consumption externality as marginal social benefit above marginal private benefit.
+          - title: Property rights and common-pool resources
+            id: eco-property-rights-common-pool
+            brief: When nobody owns a resource, such as a fishery, each user takes as much as they can and it is overused. Clear property rights help prevent this.
+          - title: Merit goods and demerit goods
+            id: eco-merit-goods-demerit-goods
+            brief: Merit goods, such as education, are worth more to society than buyers think, so too little is used. Demerit goods, such as cigarettes, do more harm than buyers think, so too much is used.
+
+      - title: Public goods, power, information and inequality
+        id: nsw-eco-11-2-8
+        points:
+          - title: Public goods
+            id: eco-public-goods
+            reuse: e-public
+          - title: Abuse of market power
+            id: eco-abuse-market-power
+            brief: Firms with market power can fail the market through predatory pricing, which drives rivals out, and collusion, where rivals agree on prices.
+          - title: Asymmetric information
+            id: eco-asymmetric-information-adverse-selection
+            brief: When one side of a trade knows more, sellers may hide faults and the wrong buyers enter, as in used cars and health insurance. This is adverse selection.
+          - title: Income and wealth inequality as market failure
+            id: eco-income-wealth-inequality-market
+            brief: Markets can leave some people with very little income or wealth, shutting them out of work, study and community life. This is social exclusion.
+
+      - title: Government intervention in markets
+        id: nsw-eco-11-2-9
+        points:
+          - title: Why governments intervene in markets
+            id: eco-governments-intervene-markets
+            brief: When markets fail, governments step in to move output closer to what is best for society as a whole.
+          - title: Correcting externalities with taxes and subsidies
+            id: eco-correcting-externalities-taxes-subsidies
+            reuse: e-correct
+          - title: Direct provision of goods and services
+            id: eco-direct-provision-goods-services
+            brief: Governments can supply goods themselves, such as roads, schools and hospitals, paid for by taxes, when markets would provide too little.
+          - title: Quotas
+            id: eco-quotas
+            brief: A quota limits the quantity of a good that can be produced, caught or imported, such as a cap on a fish catch, which cuts supply and raises the price.
           - title: Maximum and minimum prices
             id: eco-maximum-minimum-prices
             reuse: e-maxmin
 
-  - title: Labour markets
-    chapters:
-      - title: How labour markets work
-        id: nsw-eco-11-4-1
+      - title: Limits of government intervention
+        id: nsw-eco-11-2-10
         points:
-          - title: The demand for labour
-            id: eco-demand-labour
-            brief: Labour is a derived demand, wanted for what it produces. Firms hire more when demand for their goods rises or when workers become more productive.
+          - title: Taxes on a demand and supply graph
+            id: eco-taxes-demand-supply-graph
+            reuse: e-taxsub
+          - title: Limits of government intervention
+            id: eco-limits-government-intervention
+            brief: Governments may lack the information to set a tax or price right, policies cost money to run and enforce, and results can take a long time.
+          - title: Government failure
+            id: eco-government-failure-rent-seeking
+            brief: Intervention can leave things worse, as when rent controls cause housing shortages or bans create black markets. Rent-seeking, lobbying for special favours, also wastes resources.
+
+  - title: Household and business sector
+    chapters:
+      - title: Households as consumers
+        id: nsw-eco-11-3-1
+        points:
+          - title: The role of households
+            id: eco-role-households
+            brief: Households buy most of the goods and services produced, supply labour and other resources to businesses, and save part of their income.
+          - title: Utility and diminishing marginal utility
+            id: eco-utility-diminishing-marginal-utility
+            brief: Consumers aim to get the most satisfaction from their income, choosing at the margin. Each extra unit of a good gives less satisfaction than the one before.
+          - title: Social and ethical consumers
+            id: eco-social-ethical-consumers
+            brief: Consumers also buy for reasons beyond their own satisfaction, such as shared values, culture, social norms and ethics, as with fair trade goods.
+          - title: Consumer sovereignty
+            id: eco-consumer-sovereignty
+            brief: The idea that consumers, through what they buy, decide what businesses produce. Marketing and sludges, design that makes choices harder, can weaken it.
+          - title: Normal, inferior and Veblen goods
+            id: eco-normal-inferior-veblen-goods
+            brief: As income rises, people buy more normal goods and fewer inferior goods. Veblen goods, such as luxury watches, are wanted more because they are dear.
+          - title: Consumption, income and wellbeing
+            id: eco-consumption-income-wellbeing
+            brief: Higher income and consumption can raise wellbeing, but health, relationships, leisure and security matter too, and the gains from extra income shrink.
+
+      - title: Saving and the supply of labour
+        id: nsw-eco-11-3-2
+        points:
+          - title: The marginal propensity to consume and save
+            id: eco-marginal-propensity-consume-save
+            brief: The MPC is the share of extra income spent and the MPS the share saved, so MPC plus MPS equals 1. MPC is the change in consumption divided by the change in income.
+          - title: Saving and dissaving
+            id: eco-saving-dissaving
+            brief: Saving is consumption put off until later. Dissaving is spending more than income, by drawing on past savings or borrowing.
+          - title: The paradox of thrift
+            id: eco-paradox-thrift
+            brief: If everyone saves more at once, spending and income fall, so total saving may not rise at all.
           - title: The supply of labour
             id: eco-supply-labour
-            brief: The supply of labour depends on the size and age of the population, the participation rate, wages and migration.
-          - title: Labour market indicators
-            id: eco-labour-market-indicators
-            brief: The participation rate, unemployment rate, underemployment rate and wage growth, measured monthly by the ABS, show the health of the labour market.
-          - title: Wage determination in Australia
-            id: eco-wage-determination-australia
-            brief: Wages are set by the Fair Work Commission's minimum wage and modern awards, by enterprise agreements and by individual contracts.
-          - title: Trends in the labour market
-            id: eco-trends-labour-market
-            brief: Australian work has shifted towards services, part-time and casual jobs, higher female participation and gig work.
+            brief: How much work households offer depends on wages and other benefits, working conditions, population, participation, skills and education, and how easily workers can change jobs or move.
+          - title: Barriers to workforce participation
+            id: eco-barriers-workforce-participation
+            brief: Rigid hours, workplace culture, poor leave entitlements and the cost or lack of child and aged care keep some people out of paid work.
 
-      - title: Labour market outcomes
-        id: nsw-eco-11-4-2
+      - title: Businesses and production
+        id: nsw-eco-11-3-3
         points:
-          - title: Wage differences between jobs
-            id: eco-wage-differences-between-jobs
-            brief: Pay differs with skills, education, risk, the demand for the work and how much bargaining power workers have.
-          - title: The gender pay gap
-            id: eco-gender-pay-gap
-            brief: Women in Australia earn less than men on average. Causes include the jobs and industries women work in, time out for caring and discrimination.
-          - title: Unemployment and the labour market
-            id: eco-unemployment-labour-market
-            brief: Unemployment occurs when the supply of labour exceeds the demand for it at the going wage.
-          - title: Government policy in the labour market
-            id: eco-government-policy-labour-market
-            brief: Governments set minimum wages, fund training, run employment services and make workplace laws that shape the labour market.
+          - title: The role of business in the economy
+            id: eco-role-business-economy
+            brief: Businesses combine resources to produce goods and services, provide jobs and incomes, and pay taxes.
+          - title: Economic profit and accounting profit
+            id: eco-economic-profit-accounting-profit
+            brief: Businesses aim to maximise profit. Accounting profit takes only money costs from revenue. Economic profit also takes away the opportunity cost of the owner's time and capital.
+          - title: Classifying businesses
+            id: eco-classifying-businesses
+            brief: Businesses are public enterprises owned by government or private enterprises owned by individuals and shareholders, and are grouped into industries by what they make.
+          - title: Productivity
+            id: eco-productivity
+            brief: Productivity is output per unit of input, such as output per hour worked. Higher productivity lifts profits and living standards.
+          - title: What raises productivity
+            id: eco-raises-productivity
+            brief: New technology, more capital for each worker (capital deepening) and better worker skills all raise how much a business can produce.
+          - title: Economies of scale
+            id: eco-economies-scale
+            brief: As a firm grows, its cost per unit can fall through bulk buying, specialisation and better technology. Past a point, diseconomies make it rise again. Economies can be internal or external to the firm.
+          - title: The long-run average cost curve
+            id: eco-long-run-average-cost
+            brief: The LRAC curve falls while economies of scale apply and rises with diseconomies. Its lowest point, the technical optimum, is the cheapest scale to produce at.
 
-  - title: Financial markets
+      - title: Businesses and income from work
+        id: nsw-eco-11-3-4
+        points:
+          - title: Wages and non-wage benefits
+            id: eco-wages-non-wage-benefits
+            brief: Workers earn wages and non-wage benefits such as superannuation, leave, training and flexible hours.
+          - title: The minimum wage
+            id: eco-minimum-wage
+            brief: The Fair Work Commission sets a national minimum wage each year, a floor on pay that protects the lowest-paid workers.
+          - title: Fair distribution of income from work
+            id: eco-fair-distribution-income-work
+            brief: Some argue pay should reward skill and effort as markets decide. Others argue for more equal pay to reduce poverty and share the gains from growth.
+          - title: The demand for labour
+            id: eco-demand-labour
+            brief: Businesses hire more workers when output and profits are rising, when labour is cheap compared with capital, and when government policy supports hiring.
+          - title: AI, automation and jobs
+            id: eco-ai-automation-jobs
+            brief: Artificial intelligence and automation let machines do tasks people did, reducing demand for some workers while creating new kinds of jobs.
+
+  - title: Financial sector
     chapters:
-      - title: Financial markets and institutions
-        id: nsw-eco-11-5-1
+      - title: The role of the financial sector
+        id: nsw-eco-11-4-1
         points:
           - title: The role of financial markets
             id: eco-role-financial-markets
-            brief: Financial markets move funds from savers to borrowers, so savings can be invested in businesses, homes and government projects.
-          - title: Financial institutions
+            brief: The financial sector moves funds from savers to borrowers, so savings can be invested in businesses, homes and government projects.
+          - title: Financial intermediaries
             id: eco-financial-institutions
-            brief: Banks take deposits and make loans. Non-bank institutions, such as superannuation funds, insurers and finance companies, also manage and lend money.
-          - title: The share market
-            id: eco-share-market
-            brief: Companies raise money by selling shares in the primary market. Existing shares are bought and sold on the ASX, the secondary market.
-          - title: Interest rates
-            id: eco-interest-rates
-            brief: The interest rate is the price of borrowing money. It rises when demand for funds is high or risk is greater.
-
-      - title: Regulating financial markets
-        id: nsw-eco-11-5-2
-        points:
+            brief: Banks take deposits and make loans, insurers pool risk and fund managers invest savings for others. They sit between savers and borrowers.
           - title: The Reserve Bank of Australia
             id: eco-reserve-bank-australia
             brief: The RBA is Australia's central bank. It sets the cash rate, issues banknotes and keeps the financial system stable.
-          - title: Regulators of the financial system
-            id: eco-regulators-financial-system
-            brief: APRA supervises banks, insurers and super funds so they stay sound. ASIC regulates companies, markets and financial advice.
-          - title: Global financial markets
-            id: eco-global-financial-markets
-            brief: Money flows freely between countries, so events overseas, such as the 2008 global financial crisis, quickly affect Australian markets.
-          - title: Financial risk and crises
-            id: eco-financial-risk-crises
-            brief: When borrowers cannot repay and asset prices fall, lenders can fail and credit dries up, which can drag the whole economy into recession.
+          - title: Superannuation
+            id: eco-superannuation
+            brief: Compulsory super contributions build a large pool of savings for retirement, which super funds invest in shares, bonds and property across the economy.
 
-  - title: Government and the economy
+      - title: Equity and debt markets
+        id: nsw-eco-11-4-2
+        points:
+          - title: Equity markets
+            id: eco-equity-markets
+            brief: In equity markets, investors buy shares, a part-ownership of a company, and earn dividends and gains in value, with the risk of losing money.
+          - title: The share market
+            id: eco-share-market
+            brief: Companies raise money by selling new shares in the primary market. Existing shares are traded on the ASX, the secondary market, which makes them easy to sell.
+          - title: Debt markets
+            id: eco-debt-markets
+            brief: In debt markets, borrowers raise money by taking loans or issuing bonds, and must repay the amount borrowed with interest.
+          - title: The bond market
+            id: eco-bond-market
+            brief: Governments and companies sell new bonds in the primary market to raise funds. Investors trade existing bonds in the secondary market, which sets their price and yield.
+
+      - title: Interest rates and loanable funds
+        id: nsw-eco-11-4-3
+        points:
+          - title: Interest rates
+            id: eco-interest-rates
+            brief: The interest rate is the price of money, the cost of credit for borrowers and the return to savers. Higher rates go with higher risk.
+          - title: The demand for funds
+            id: eco-demand-funds
+            brief: Borrowing rises when consumers and businesses feel confident, when there are good investment opportunities, and with government policies such as borrowing for projects.
+          - title: The supply of funds
+            id: eco-supply-funds
+            brief: Funds to lend come from domestic saving and foreign investment. Other places to invest and government policies change how much is available.
+          - title: The loanable funds model
+            id: eco-loanable-funds-model
+            brief: A graph of the demand for and supply of funds sets the interest rate. More demand raises the rate, and more supply lowers it.
+          - title: Interest rates and housing affordability
+            id: eco-interest-rates-housing-affordability
+            brief: Higher interest rates raise mortgage repayments, making homes harder to afford. Lower rates make borrowing cheaper but can push house prices up.
+
+  - title: Government sector
     chapters:
-      - title: Why governments intervene
-        id: nsw-eco-11-6-1
+      - title: The role of government
+        id: nsw-eco-11-5-1
         points:
           - title: The roles of government
             id: eco-roles-government
-            brief: Governments allocate resources, redistribute income and stabilise the economy, as well as setting the rules markets work within.
-          - title: Market failure
-            id: eco-market-failure
-            reuse: e-failure
-          - title: Externalities
-            id: eco-externalities
-            reuse: e-externality
-          - title: Public goods
-            id: eco-public-goods
-            reuse: e-public
-          - title: Equity and the distribution of income
-            id: eco-equity-distribution-income
-            brief: Markets alone can leave large gaps between rich and poor, so governments use taxes, welfare and services to make outcomes fairer.
+            brief: Governments redistribute income, reallocate resources, stabilise the economy and correct market failure.
+          - title: Aboriginal and Torres Strait Islander advisory bodies
+            id: eco-aboriginal-torres-strait-islander-advisory
+            brief: Advisory bodies of Aboriginal and Torres Strait Islander people give advice that shapes government policy on their economic outcomes, such as jobs and business.
+          - title: Governments and social welfare
+            id: eco-governments-social-welfare
+            brief: Governments aim to make society as well off as possible, not just to raise income, by improving quality of life through health, education and a safe environment.
+          - title: Regulation
+            id: eco-regulation
+            brief: Laws and rules limit or ban harmful business practices, such as negligence and environmental damage, to prevent or reduce harm.
+          - title: Nudges and incentives
+            id: eco-nudges-incentives
+            brief: Governments change behaviour without bans, using nudges such as default super options and incentives such as rebates, to steer households and businesses.
+          - title: Privatisation and nationalisation
+            id: eco-privatisation-nationalisation
+            brief: Privatisation sells government businesses to private owners, which may raise efficiency. Nationalisation brings them into public hands, which may protect essential services.
 
-      - title: Government revenue and spending
-        id: nsw-eco-11-6-2
+      - title: Taxation
+        id: nsw-eco-11-5-2
         points:
-          - title: The federal budget
-            id: eco-federal-budget
-            brief: Each year the Australian Government sets out its planned revenue and spending in the budget, which shows its policy priorities.
+          - title: Why governments tax
+            id: eco-governments-tax
+            brief: Taxes pay for government services, redistribute income, discourage harmful activity and help manage the economy.
+          - title: Sources of government revenue
+            id: eco-sources-government-revenue
+            brief: Most Australian Government revenue comes from personal income tax, followed by company tax and the GST.
+          - title: The tax base
+            id: eco-tax-base
+            brief: A tax base is what is taxed, such as income, wealth or consumption. A wide base lets lower rates raise the same revenue.
           - title: Types of taxes
             id: eco-types-taxes
-            brief: Direct taxes are on income, such as income tax. Indirect taxes are on spending, such as the GST.
-          - title: Progressive, proportional and regressive taxes
-            id: eco-progressive-proportional-regressive-taxes
-            brief: A progressive tax takes a larger share of higher incomes, a proportional tax the same share, and a regressive tax a larger share of lower incomes.
-          - title: Objectives of economic policy
-            id: eco-objectives-economic-policy
-            brief: Governments aim for sustainable growth, full employment, price stability, external stability, a fair distribution of income and a sustainable environment.
-          - title: Fiscal and monetary policy in brief
-            id: eco-fiscal-monetary-policy-brief
-            brief: The government uses its budget (fiscal policy) and the RBA uses interest rates (monetary policy) to steer the economy. Year 12 covers both in depth.
+            brief: Australia taxes personal income through PAYG, company profits through company tax, sales through the GST, and goods such as fuel through excise.
+          - title: Direct and indirect taxes
+            id: eco-direct-indirect-taxes
+            brief: A direct tax is paid by the person it falls on, such as income tax. An indirect tax is collected from sellers and passed on in prices, such as the GST.
+          - title: The incidence of a tax
+            id: eco-incidence-tax
+            brief: Legal incidence is who must pay the tax to government. Economic incidence is who really bears it, which depends on how much prices change.
+          - title: Features of a good tax
+            id: eco-features-good-tax
+            brief: A good tax is simple to understand and collect, fair to people with different incomes, and efficient, changing behaviour as little as possible.
+
+      - title: The Budget and government spending
+        id: nsw-eco-11-5-3
+        points:
+          - title: The federal Budget
+            id: eco-federal-budget
+            brief: Each year the Australian Government sets out its planned revenue and spending in the Budget. Taxes and transfer payments together move income from some groups to others.
+          - title: Recurrent and non-recurrent spending
+            id: eco-recurrent-non-recurrent-spending
+            brief: Recurrent spending repeats every year, such as transfer payments and wages for essential services. Non-recurrent spending is one-off, such as building infrastructure.
+          - title: Major areas of government spending
+            id: eco-major-areas-government-spending
+            brief: Social security and welfare is the largest area of Australian Government spending, followed by health, education and defence.
+          - title: Reforming the tax system
+            id: eco-reforming-tax-system
+            brief: Tax reform aims to make the system simpler, fairer or more efficient, such as cutting concessions on superannuation that cost revenue.
+          - title: Reforming government spending
+            id: eco-reforming-government-spending
+            brief: Spending reform aims for better value, such as targeting payments to those in need and cutting programs that no longer work.
+
+  - title: International sector
+    chapters:
+      - title: International trade
+        id: nsw-eco-11-6-1
+        points:
+          - title: Why countries trade
+            id: eco-countries-trade
+            brief: Trade is voluntary exchange that benefits both sides. Countries make what they do best and trade for the rest, so resources are used more efficiently.
+          - title: Australia's international trade
+            id: eco-australia-s-international-trade
+            brief: Australia's trade is described by its value, its direction (which countries it trades with) and its composition (which goods and services it trades).
+          - title: Aboriginal and Torres Strait Islander trade
+            id: eco-aboriginal-torres-strait-islander-trade
+            brief: Aboriginal and Torres Strait Islander peoples traded long before 1788, including with Macassan sailors, who traded for trepang and pearls along northern coasts.
+          - title: Trade balances
+            id: eco-trade-balances
+            brief: A trade surplus is when exports are worth more than imports, a deficit when imports are worth more, and balanced trade when they are equal.
+
+      - title: Investment, exchange rates and the balance of payments
+        id: nsw-eco-11-6-2
+        points:
+          - title: International investment flows
+            id: eco-international-investment-flows
+            brief: Money flows between countries as foreign debt, which is lending that must be repaid, and foreign equity, which is ownership of shares and businesses.
+          - title: Australia's international investment
+            id: eco-australia-s-international-investment
+            brief: Australia's investment flows are described by their value, their direction (to and from which countries) and their composition, such as debt or equity.
+          - title: The role of exchange rates
+            id: eco-role-exchange-rates
+            brief: An exchange rate is the price of one currency in another. It lets buyers and sellers in different countries trade and invest with each other.
+          - title: Bilateral exchange rates
+            id: eco-bilateral-exchange-rates
+            brief: A bilateral exchange rate compares the Australian dollar with one other currency, such as 65 US cents to the Australian dollar.
+          - title: The balance of payments
+            id: eco-balance-payments-record
+            reuse: e-bop
