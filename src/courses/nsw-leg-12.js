@@ -7,7 +7,7 @@ MADE_COURSES.push({
   "year": "Year 12",
   "name": "Legal Studies, Year 12",
   "short": "Legal Studies",
-  "note": "Follows the NSW Legal Studies syllabus. Not made or endorsed by NESA.",
+  "note": "Follows the NSW Legal Studies Stage 6 Syllabus (2009). A new Year 12 course starts in Term 4 2027. Not made or endorsed by NESA.",
   "place": "nsw",
   "kind": "standard",
   "years": [12],
