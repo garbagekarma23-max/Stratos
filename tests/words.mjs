@@ -1,7 +1,7 @@
 // The banned words in check_content.mjs, with no browser. They are a style rule, not a ban on subject vocabulary:
 // the names New Testament and Old Testament pass in any subject, landscape passes in Geography only, and the terms
-// dichotomous key and enhanced greenhouse effect pass in Science only. Every other
-// use is still caught. Each case runs check_content.mjs --json, the way content/pipeline.py does.
+// dichotomous key and enhanced greenhouse effect pass in Science only, and the lock and key model in Biology only.
+// Every other use is still caught. Each case runs check_content.mjs --json, the way content/pipeline.py does.
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
@@ -60,6 +60,13 @@ check(caught('A dichotomous key gave a key result.', 'Science'), 'a banned key i
 check(caught('Fertiliser can enhance growth.', 'Science'), 'enhance on its own is still caught in Science', R);
 check(caught('A dichotomous key sorts the invertebrates.', 'Biology'), 'dichotomous key is still caught outside Science', R);
 check(caught('The enhanced greenhouse effect warms the planet.', 'Geography'), 'enhanced greenhouse effect is still caught outside Science', R);
+
+// In Biology, the syllabus's lock and key model of enzyme action passes.
+check(passes('The lock and key model treats the active site as a rigid shape.', 'Biology'), 'lock and key passes in Biology', R);
+check(passes('Lock-and-key binding is a simpler model than induced fit.', 'Biology'), 'Lock-and-key with hyphens passes in Biology', R);
+check(caught('The key idea of the lock and key model is shape.', 'Biology'), 'a banned key is caught next to lock and key', R);
+check(caught('Temperature is a key factor for enzymes.', 'Biology'), 'key on its own is still caught in Biology', R);
+check(caught('The lock and key model explains enzyme action.', 'Science'), 'lock and key is still caught outside Biology', R);
 
 // The rest of the list is unchanged, Geography and Studies of Religion included.
 check(caught('This is a crucial step in erosion.', 'Geography'), 'other banned words are still caught in Geography', R);
