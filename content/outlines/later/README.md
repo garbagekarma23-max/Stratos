@@ -1,12 +1,14 @@
 # Outlines held back
 
-`run-many content/outlines` reads only the `.yaml` files directly in `content/outlines/`, so the outlines in this folder are never run with the rest. Move one up a folder when it is ready.
+`run-many content/outlines` reads only the `.yaml` files directly in `content/outlines/`, so an outline in this folder is never run with the rest. Move one up a folder when it is ready.
 
-## Redraft against the new syllabus first
+No outline waits here now.
 
-These six Year 11 outlines follow the syllabus taught in 2026. NESA replaces it for Year 11 from Term 1 2027, so redraft each one against the new syllabus before running it:
+## The NSW senior outlines moved up in December 2026
 
-| Outline | Follows now | Replaced for Year 11 by |
+Six NSW Year 11 outlines waited here because NESA replaces their syllabuses for Year 11 from Term 1 2027. Each was redrafted against its new syllabus on the NSW Curriculum website (curriculum.nsw.edu.au) and moved up:
+
+| Outline | Followed | Now follows |
 | --- | --- | --- |
 | `nsw-bio-11.yaml` | Biology Stage 6 (2017) | Biology 11-12 Syllabus (2025) |
 | `nsw-phys-11.yaml` | Physics Stage 6 (2017) | Physics 11-12 Syllabus (2025) |
@@ -15,11 +17,11 @@ These six Year 11 outlines follow the syllabus taught in 2026. NESA replaces it 
 | `nsw-mod-11.yaml` | Modern History Stage 6 (2017) | Modern History 11-12 Syllabus (2024) |
 | `nsw-anc-11.yaml` | Ancient History Stage 6 (2017) | Ancient History 11-12 Syllabus (2024) |
 
-The ids in them were written by a rough estimate only, and nothing is published, so a redraft can change or drop any of them.
+Each new syllabus starts in Year 12 in Term 4 2027, with the first HSC in 2028. Until then the published Year 12 courses (`nsw-bio-12`, `nsw-phys-12`, `nsw-eco-12`, `nsw-leg-12`, `nsw-mod-12` and `nsw-anc-12`) follow the old syllabuses, and their notes say a new Year 12 course starts in Term 4 2027. Redraft each against its new syllabus before then.
 
-## Run after English Advanced is published
+`nsw-eng-std-11.yaml` and `nsw-eng-std-12.yaml` waited here to run after English Advanced, since they share the `eng` bank and the matcher only finds published points. `nsw-eng-adv-11` and `nsw-eng-adv-12` are published now, so both moved up, checked against the English Standard 11-12 Syllabus (2024).
 
-`nsw-eng-std-11.yaml` and `nsw-eng-std-12.yaml` share the `eng` bank with English Advanced, and teach many of the same ideas. The matcher only finds points that are already published. Run and publish `nsw-eng-adv-11` and `nsw-eng-adv-12` first, then run these two, so their points can reuse Advanced ones.
+Chemistry is not on this list: the Chemistry 11-12 Syllabus (2025) starts in Year 11 in Term 1 2028, so `nsw-chem-11` follows the 2017 syllabus through 2027.
 
 ## No VCE outlines wait here
 

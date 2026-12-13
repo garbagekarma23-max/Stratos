@@ -7,7 +7,7 @@ MADE_COURSES.push({
   "year": "Year 12",
   "name": "Ancient History, Year 12",
   "short": "Ancient History",
-  "note": "Follows the NSW Ancient History syllabus. Not made or endorsed by NESA.",
+  "note": "Follows the NSW Ancient History Stage 6 Syllabus (2017). A new Year 12 course starts in Term 4 2027. Not made or endorsed by NESA.",
   "place": "nsw",
   "kind": "standard",
   "years": [12],

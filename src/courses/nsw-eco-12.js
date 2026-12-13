@@ -7,7 +7,7 @@ MADE_COURSES.push({
   "year": "Year 12",
   "name": "Economics, Year 12: Australia's economy",
   "short": "Economics",
-  "note": "Follows the NSW Economics syllabus. Not made or endorsed by NESA.",
+  "note": "Follows the NSW Economics Stage 6 Syllabus (2009). A new Year 12 course starts in Term 4 2027. Not made or endorsed by NESA.",
   "place": "nsw",
   "kind": "standard",
   "years": [12],
