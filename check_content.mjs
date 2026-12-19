@@ -13,6 +13,8 @@
 // Maths in a point is LaTeX between \( and \) (content/latex.mjs). Every piece must parse, a title has no maths, and a
 // maths point may not write maths as plain text anywhere (a slash as a fraction, a caret, log_, sqrt, <=, ² and the like,
 // PLAIN in latex.mjs). Every maths point is in LaTeX now, so this fails in the full check and in --json alike. Options are measured as they look on screen (shown in latex.mjs).
+// In any course, a line may not write ordered pairs both in maths and as plain text, such as (1, 2) beside \((1, 5)\),
+// and a set in braces is never plain text: it is one piece of maths, \(\{(1, 2), (3, 4)\}\) (pairProblems in latex.mjs).
 // A point's figures (cardFigs, q.fig and q.optFigs, see src/06-figure.js) must match the format and their data must agree
 // with itself (FIG.pointProblems). Their words go through the same word and maths checks as the rest of the point. A
 // question with graphs as its options shows no option text, so it is left out of the longest-option count.
@@ -25,7 +27,7 @@
 //                                          and prints the problems for each as JSON. content/pipeline.py uses this.
 import fs from 'fs';
 import { loadContent, allBankPoints, unitCourses } from './content/load.mjs';
-import { ready, latexProblems, plainMaths, shown, sameMaths, hasMaths } from './content/latex.mjs';
+import { ready, latexProblems, plainMaths, pairProblems, shown, sameMaths, hasMaths } from './content/latex.mjs';
 import { pictureEnv, folderProblems } from './content/pictures.mjs';
 await ready();
 const C = loadContent();
@@ -94,6 +96,7 @@ function checkPoint(id, p, tally, kind, subject) {
   for (const m of FIG.pointProblems(p, PIC_ENV)) problems.push(id + ' ' + m);
   for (const t of texts) wordCheck(id, t, subject);
   for (const t of texts) for (const m of latexProblems(t)) problems.push(id + ' ' + m);
+  for (const t of texts) for (const m of pairProblems(t)) problems.push(id + ' ' + m + ', in: ' + t);
   if (hasMaths(p.title)) problems.push(id + ' has maths in its title. Titles are words only: ' + p.title);
   if (kind === 'maths') {
     const found = texts.map(t => [t, plainMaths(t)]).filter(([, m]) => m.length);
