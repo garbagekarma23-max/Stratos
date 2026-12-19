@@ -209,6 +209,40 @@ export function plainMaths(text) {
   return PLAIN.filter(([, re]) => re.test(words)).map(([name]) => name);
 }
 
+/* Coordinates, ordered pairs and sets written half in maths and half as text. The safe swaps in convert_maths.py once
+   turned {(1, 2), (1, 5), (3, 4)} into {(1, 2), \((1, 5)\), (3, 4)}: one pair drawn as maths, the rest as text, in
+   another typeface. Two rules, for any course:
+     - a line may not write an ordered pair both inside \( \) and as plain text: (1, 2) beside \((1, 5)\);
+     - a set in braces is maths, so it may not be written as plain text: {(1, 2), (3, 4)}, {1, 2, 3}, or braces around
+       pairs in maths, {\((1, 2)\), \((3, 4)\)}. Write the whole set in one piece: \(\{(1, 2), (3, 4)\}\).
+   A plain-text pair is two or three numbers or single letters in round brackets, such as (3, -4) or (x, y). Words in
+   brackets, a citation (Smith, 2004), a list such as (1, 2 and 3) and a number on its own, (2), are not pairs. A
+   coordinate on its own in plain text, with no pair in maths in the same line, is still allowed (see PLAIN). */
+const ENTRY = String.raw`\s*[-−]?\s?(?:\d+(?:\.\d+)?|[A-Za-z])\s*`;
+const PLAIN_PAIR = new RegExp(String.raw`\(` + ENTRY + String.raw`(?:,` + ENTRY + String.raw`){1,2}\)`);
+/* An ordered pair inside a piece of maths: round brackets holding a comma, such as (1, 5), (1, \sqrt{3}) or P(2, -1). */
+const MATHS_PAIR = /\(([^()]*,[^()]*)\)/;
+const PAIR_MARK = '\u2063P\u2063', MATHS_MARK = '\u2063M\u2063';
+/* A set in plain-text braces: elements that are numbers, single letters, pairs or ..., joined by commas. A brace
+   straight after ^, _, } or a letter is LaTeX's, as in x^{2} or \frac{1}{x}, not a set. */
+const SET_ENTRY = String.raw`\s*(?:[-−]?\s?(?:\d+(?:\.\d+)?|[A-Za-z])|` + PLAIN_PAIR.source + '|' + PAIR_MARK + String.raw`|\.\.\.|…)\s*`;
+const PLAIN_SET = new RegExp(String.raw`(?<![\\^_}A-Za-z])\{` + SET_ENTRY + '(?:,' + SET_ENTRY + String.raw`)*\}`);
+export function pairProblems(text) {
+  if (typeof text !== 'string') return [];
+  const {parts, bad} = split(text);
+  if (bad) return [];
+  const isPair = s => MATHS_PAIR.test(s.replace(/\\(?:left|right)\b/g, ''));
+  const words = parts.map(p => p.maths ? (isPair(p.t) ? PAIR_MARK : MATHS_MARK) : p.t).join('');
+  const out = [];
+  const plainPair = parts.some(p => !p.maths && PLAIN_PAIR.test(p.t));
+  if (plainPair && parts.some(p => p.maths && isPair(p.t))) out.push('writes ordered pairs both in maths and as plain text, such as ' +
+    parts.find(p => !p.maths && PLAIN_PAIR.test(p.t)).t.match(PLAIN_PAIR)[0] + ' beside \\(' + parts.find(p => p.maths && isPair(p.t)).t + '\\). Write every pair in the line in LaTeX between \\( and \\)');
+  const set = words.match(PLAIN_SET);
+  if (set) out.push('writes a set in braces as plain text: ' + set[0].replace(new RegExp(PAIR_MARK, 'g'), '\\(...\\)') +
+    '. Write the whole set in one piece of LaTeX, with \\{ and \\}, such as \\(\\{(1, 2), (3, 4)\\}\\)');
+  return out;
+}
+
 /* LaTeX as it looks, roughly, one character for each character drawn: a fraction is as wide as its wider part, a
    command such as \pi or \le is one character, a function name such as \sin keeps its letters. */
 export function shownMaths(s) {

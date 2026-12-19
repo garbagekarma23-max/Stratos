@@ -7,28 +7,84 @@ MADE_BANKS.mat = {
     "card": [
       [
         "Relation",
-        "A relation is any rule or set of pairs that links inputs (\\(x\\) values) to outputs (\\(y\\) values). Example: {(1, 2), \\((1, 5)\\), (3, 4)}."
+        "A relation is any set of ordered pairs \\((x, y)\\) linking inputs to outputs. \\(\\{(1, 2), (1, 5), (3, 4)\\}\\) is a relation but not a function, because the input 1 has two outputs, 2 and 5."
       ],
       [
         "Function",
-        "A function is a relation where each input has exactly one output. Two different inputs may share the same output."
+        "A function is a relation where each input has exactly one output. \\(\\{(1, 2), (2, 5), (3, 2)\\}\\) is a function: 1, 2 and 3 each have one output, and two inputs may share the output 2."
       ],
-      "To check a set of pairs, look for an \\(x\\) value that appears twice with different \\(y\\) values. In the example above, \\(x = 1\\) gives both 2 and 5, so it is a relation but not a function.",
       [
         "Vertical line test",
-        "Draw vertical lines on a graph. If some vertical line cuts the graph more than once, it is not a function. If every vertical line cuts it at most once, it is a function."
-      ]
+        "If every vertical line cuts a graph at most once, the graph shows a function. \\(y = x^{2}\\) passes: each vertical line, such as \\(x = 1\\), cuts it once."
+      ],
+      "If some vertical line cuts a graph more than once, the graph does not show a function. The circle \\(x^{2} + y^{2} = 4\\) fails: \\(x = 1\\) cuts it at \\((1, \\sqrt{3})\\) and \\((1, -\\sqrt{3})\\)."
     ],
-    "remember": "A function never gives two different outputs for one input.",
+    "cardFigs": {
+      "3": {
+        "kind": "graph",
+        "alt": "The parabola \\(y = x^{2}\\) with the dashed vertical line \\(x = 1\\). The line cuts the parabola once, at \\((1, 1)\\), so it passes the vertical line test.",
+        "x": {"min": -3, "max": 3, "label": "\\(x\\)", "step": 2},
+        "y": {"min": -1, "max": 9, "label": "\\(y\\)", "step": 2},
+        "items": [
+          {
+            "type": "fn",
+            "id": "f",
+            "expr": "x^{2}",
+            "label": "\\(y = x^{2}\\)",
+            "labelAt": -2.5,
+            "pos": "above-right"
+          },
+          {
+            "type": "curve",
+            "id": "v",
+            "points": [[1, -1], [1, 9]],
+            "style": "dash",
+            "label": "\\(x = 1\\)",
+            "pos": "below-right"
+          },
+          {"type": "point", "at": [1, 1], "on": ["f", "v"], "is": "intersection"},
+          {"type": "text", "at": [1, 6.5], "label": "cuts once", "pos": "right"}
+        ]
+      },
+      "4": {
+        "kind": "graph",
+        "alt": "The circle \\(x^{2} + y^{2} = 4\\) with the dashed vertical line \\(x = 1\\). The line cuts the circle twice, at \\((1, \\sqrt{3})\\) and \\((1, -\\sqrt{3})\\), so it fails the vertical line test.",
+        "x": {"min": -3, "max": 3, "label": "\\(x\\)", "step": 1, "nums": false},
+        "y": {"min": -3, "max": 3, "label": "\\(y\\)", "step": 1, "nums": false},
+        "equal": true,
+        "items": [
+          {
+            "type": "circle",
+            "id": "c",
+            "centre": [0, 0],
+            "r": 2,
+            "label": "\\(x^{2} + y^{2} = 4\\)",
+            "pos": "above-left"
+          },
+          {
+            "type": "curve",
+            "id": "v",
+            "points": [[1, 3], [1, -3]],
+            "style": "dash",
+            "label": "\\(x = 1\\)",
+            "pos": "above-right"
+          },
+          {"type": "point", "at": [1, 1.732], "on": ["c", "v"], "is": "intersection"},
+          {"type": "point", "at": [1, -1.732], "on": ["c", "v"], "is": "intersection"},
+          {"type": "text", "at": [1, 2.55], "label": "cuts twice", "pos": "right"}
+        ]
+      }
+    },
+    "remember": "A function never gives two outputs for one input, so no vertical line cuts its graph twice.",
     "a": {
       "q": "Which set of pairs is a function?",
       "opts": [
-        "{(1, 4), \\((2, 4)\\), (3, 7)}",
-        "{(1, 4), \\((1, 7)\\), (2, 5)}",
-        "{(2, 3), \\((5, 1)\\), (2, 6)}",
-        "{(0, 1), \\((3, 2)\\), (0, 2)}"
+        "\\(\\{(1, 4), (2, 4), (3, 7)\\}\\)",
+        "\\(\\{(1, 4), (1, 7), (2, 5)\\}\\)",
+        "\\(\\{(2, 3), (5, 1), (2, 6)\\}\\)",
+        "\\(\\{(0, 1), (3, 2), (0, 2)\\}\\)"
       ],
-      "why": "In {(1, 4), \\((2, 4)\\), (3, 7)}, each \\(x\\) value (1, 2 and 3) has one output. Sharing the output 4 is allowed. Each other set repeats an \\(x\\) value with different \\(y\\) values, so that input has two outputs.",
+      "why": "In \\(\\{(1, 4), (2, 4), (3, 7)\\}\\), each input 1, 2 and 3 has one output. Sharing the output 4 is allowed. Each other set repeats an input with two different outputs, so it is not a function.",
       "clue": "Look for an \\(x\\) value that is repeated with different \\(y\\) values."
     },
     "b": {
@@ -37,7 +93,7 @@ MADE_BANKS.mat = {
       "opts": [
         "The circle is not the graph of a function",
         "The circle is the graph of a valid function",
-        "The circle is a function only when \\(x\\) is above 0",
+        "The circle is the graph of a function only when \\(x > 0\\)",
         "The circle is not a relation of \\(x\\) and \\(y\\) values"
       ],
       "why": "A vertical line that cuts the graph twice means one \\(x\\) value has two \\(y\\) values. So it fails the vertical line test and is not a function. It is still a relation, because it pairs \\(x\\) values with \\(y\\) values.",
@@ -13479,21 +13535,21 @@ MADE_BANKS.mat = {
       ],
       [
         "Notation",
-        "f(x) names the rule and its output. If \\(f(x) = 2x + 1\\), then \\(f(3) = 2 \\times 3 + 1 = 7\\)."
+        "\\(f(x)\\) names the rule and its output. If \\(f(x) = 2x + 1\\), then \\(f(3) = 2 \\times 3 + 1 = 7\\)."
       ],
       [
         "Domain and range",
-        "The domain is the set of allowed inputs. The range is the set of outputs that result. For {(1, 4), \\((2, 4)\\), (3, 5)}, the domain is {1, 2, 3} and the range is {4, 5}."
+        "The domain is the set of allowed inputs. The range is the set of outputs that result. For \\(\\{(1, 4), (2, 4), (3, 5)\\}\\), the domain is \\(\\{1, 2, 3\\}\\) and the range is \\(\\{4, 5\\}\\)."
       ]
     ],
-    "remember": "A function never sends one input to two outputs. f(x) is the output for input \\(x\\).",
+    "remember": "A function never sends one input to two outputs. \\(f(x)\\) is the output for input \\(x\\).",
     "a": {
       "q": "Which set of ordered pairs is a function?",
       "opts": [
-        "{(1, 2), \\((2, 2)\\), (3, 5)}",
-        "{(1, 2), \\((1, 3)\\), (2, 5)}",
-        "{(2, 1), \\((2, 4)\\), (3, 5)}",
-        "{(0, 3), \\((4, 1)\\), (4, 6)}"
+        "\\(\\{(1, 2), (2, 2), (3, 5)\\}\\)",
+        "\\(\\{(1, 2), (1, 3), (2, 5)\\}\\)",
+        "\\(\\{(2, 1), (2, 4), (3, 5)\\}\\)",
+        "\\(\\{(0, 3), (4, 1), (4, 6)\\}\\)"
       ],
       "why": "Each input appears once, so each \\(x\\) has one output. It is fine for two inputs to share an output, as 1 and 2 both give 2. The other sets pair one input with two outputs.",
       "clue": "Look for an x-value that appears twice."
