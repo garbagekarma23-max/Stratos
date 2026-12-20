@@ -33,6 +33,7 @@ h2.title{font-size:20px;margin:2px 0 4px}
 .where{color:var(--soft);font-size:13px}
 .card p{margin:6px 0}
 .remember{background:var(--wash);border-radius:8px;padding:8px 12px}
+.summary{margin:0 0 4px;font-size:16px;color:var(--soft)}
 .q{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:8px}
 .q .qt{font-weight:600}
 .opt{display:flex;gap:8px;padding:3px 0}
@@ -147,19 +148,20 @@ function pointHtml(p, base) {
       (p[k].optFigs && p[k].optFigs[i] ? '<span class="optfig">' + fig(p[k].optFigs[i], 'opt') + '</span>' : '') + t(o, base && base[k].opts[i]) + '</span></div>').join('') +
     '<p class="small"><b>Why:</b> ' + t(p[k].why, base && base[k].why) + '</p><p class="small"><b>Clue:</b> ' + t(p[k].clue, base && base[k].clue) + '</p></div>';
   return '<h2 class="title">' + t(p.title, base && base.title) + '</h2>' +
+    (p.summary || (base && base.summary) ? '<div class="label">Summary</div><p class="summary">' + t(p.summary || '', base && (base.summary || '')) + '</p>' : '') +
     '<div class="label">Card</div><div class="card">' + p.card.map((l, i) => '<p>' + (base ? diff(base.card[i] ? plain(base.card[i]) : '', plain(l)) : line(l)) + '</p>' +
       (p.cardFigs && p.cardFigs[i + 1] ? fig(p.cardFigs[i + 1], 'card') : '')).join('') + '</div>' +
     '<div class="label">Remember</div><div class="remember">' + t(p.remember, base && base.remember) + '</div>' + q('a') + q('b');
 }
 
 function formHtml(p) {
-  p = p || {title: '', card: ['', '', ''], remember: '', a: {q: '', opts: ['', '', '', ''], why: '', clue: ''}, b: {d: 2, q: '', opts: ['', '', '', ''], why: '', clue: ''}};
+  p = p || {title: '', summary: '', card: ['', '', ''], remember: '', a: {q: '', opts: ['', '', '', ''], why: '', clue: ''}, b: {d: 2, q: '', opts: ['', '', '', ''], why: '', clue: ''}};
   const card = p.card.map((l, i) => '<div class="row"><input data-f="label" data-i="' + i + '" placeholder="Label (optional)" value="' + esc(Array.isArray(l) ? l[0] : '') + '"><textarea data-f="line" data-i="' + i + '">' + esc(Array.isArray(l) ? l[1] : l) + '</textarea></div>').join('');
   const q = k => '<label>' + (k === 'a' ? 'Check question' : 'Practice question') + '</label><textarea data-f="' + k + '.q">' + esc(p[k].q) + '</textarea>' +
     (k === 'b' ? '<label>Difficulty</label><select data-f="b.d"><option value="2"' + (p.b.d === 2 ? ' selected' : '') + '>2</option><option value="3"' + (p.b.d === 3 ? ' selected' : '') + '>3</option></select>' : '') +
     p[k].opts.map((o, i) => '<label>' + (i ? 'Wrong option ' + i : 'Right option') + '</label><input data-f="' + k + '.opts" data-i="' + i + '" value="' + esc(o) + '">').join('') +
     '<label>Why</label><textarea data-f="' + k + '.why">' + esc(p[k].why) + '</textarea><label>Clue</label><input data-f="' + k + '.clue" value="' + esc(p[k].clue) + '">';
-  return '<form id="edit"><p class="small">Write maths in LaTeX between \\( and \\), such as \\(x = -\\frac{b}{2a}\\). The content check runs before saving.</p><label>Title</label><input data-f="title" value="' + esc(p.title) + '"><label>Card lines (3 or 4). Leave a line empty to drop it.</label>' + card +
+  return '<form id="edit"><p class="small">Write maths in LaTeX between \\( and \\), such as \\(x = -\\frac{b}{2a}\\). The content check runs before saving.</p><label>Title</label><input data-f="title" value="' + esc(p.title) + '"><label>Summary (one or two sentences, 30 words at most, on what the card covers)</label><textarea data-f="summary">' + esc(p.summary || '') + '</textarea><label>Card lines (3 or 4). Leave a line empty to drop it.</label>' + card +
     (p.card.length < 4 ? '<div class="row"><input data-f="label" data-i="' + p.card.length + '" placeholder="Label (optional)"><textarea data-f="line" data-i="' + p.card.length + '" placeholder="A fourth line (optional)"></textarea></div>' : '') +
     '<label>Remember</label><input data-f="remember" value="' + esc(p.remember) + '">' + q('a') + q('b') +
     '<label>Figures, as JSON: cardFigs (by card line, from 1), and a and b with fig or optFigs. Leave {} for none.</label><textarea class="figs" data-f="figs">' + esc(JSON.stringify(figs(p), null, 1)) + '</textarea></form>';
@@ -176,7 +178,7 @@ function readForm() {
   let fs;
   try { fs = JSON.parse(v('figs') || '{}'); } catch (e) { fs = {cardFigs: {1: {kind: 'graph', unreadable: e.message}}}; }
   const q = k => Object.assign({q: v(k + '.q'), opts: opts(k), why: v(k + '.why'), clue: v(k + '.clue')}, (fs && fs[k]) || {});
-  const out = {title: v('title'), card: card, remember: v('remember'), a: q('a'), b: Object.assign({d: +v('b.d')}, q('b'))};
+  const out = {title: v('title'), summary: v('summary'), card: card, remember: v('remember'), a: q('a'), b: Object.assign({d: +v('b.d')}, q('b'))};
   if (fs && fs.cardFigs && Object.keys(fs.cardFigs).length) out.cardFigs = fs.cardFigs;
   return out;
 }

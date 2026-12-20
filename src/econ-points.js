@@ -8,6 +8,7 @@
    or mark scheme. A teacher has not checked it yet, which is why the course marks its chapters as drafts.
 
    Each point has the same parts as in content.js:
+     summary   optional: one or two sentences on what the card covers, shown above it (check_content.mjs).
      card      the lines a student reads. A line written as [label, text] shows the label in bold.
      remember  one line to hold on to.
      a         the check question, asked straight after the card.
@@ -32,7 +33,7 @@ const ECON_POINTS = {
       why: 'The model assumed ceteris paribus. Dearer petrol pushed some drivers onto buses, which outweighed the effect of the fare. The model can still be right about the fare on its own.',
       clue: 'What else changed that month?'}},
 
-  'e-positive': {title: 'Positive and normative economics',
+  'e-positive': {title: 'Positive and normative economics', summary: 'The difference between positive statements, which evidence can test, and normative statements, which rest on value judgements, and the words that signal each.',
     card: [
       'A positive statement is about what is, was or will be. It can be tested against evidence, even if it turns out to be false.',
       'A normative statement is about what should be. It rests on a value judgement, so evidence alone cannot settle it.',
@@ -158,7 +159,7 @@ const ECON_POINTS = {
       why: 'Tastes changed, so more oats are wanted at the same price. That is a shift to the right. An extension of demand would need a fall in the price of oats.',
       clue: 'The price did not change.'}},
 
-  'e-ped': {title: 'Price elasticity of demand',
+  'e-ped': {title: 'Price elasticity of demand', summary: 'How price elasticity of demand measures the response of quantity to a price change, what makes demand elastic or inelastic, and how it affects total revenue.',
     card: [
       'Price elasticity of demand (PED) measures how much the quantity demanded responds to a change in price. PED = % change in quantity demanded ÷ % change in price.',
       'PED is negative, as price and quantity move in opposite directions. Ignoring the sign, above 1 is elastic, below 1 is inelastic, 1 is unitary and 0 is perfectly inelastic.',
@@ -344,7 +345,7 @@ const ECON_POINTS = {
       why: 'The people in Delhi are third parties. They have no part in the farmers\' choices but bear a cost. That is a negative externality.',
       clue: 'Who bears the cost, and were they part of the deal?'}},
 
-  'e-externality': {title: 'Externalities',
+  'e-externality': {title: 'Externalities', summary: 'How external costs and benefits fall on third parties, why markets make too much or too little as a result, and where the social optimum lies.',
     card: [
       'Private costs and benefits fall on the buyer and seller. External ones fall on third parties. Social cost = private cost + external cost, and social benefit works the same way.',
       ['Negative externality', 'an external cost, such as noise from an airport. The market makes more than the social optimum, because firms ignore the cost to others.'],

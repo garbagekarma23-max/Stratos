@@ -4,6 +4,7 @@
 MADE_BANKS.mat = {
   "mat-functions-relations": {
     "title": "Functions and relations",
+    "summary": "What makes a relation a function, with each input having exactly one output, and how the vertical line test shows whether a graph is a function.",
     "card": [
       [
         "Relation",
@@ -102,6 +103,7 @@ MADE_BANKS.mat = {
   },
   "mat-domain-range": {
     "title": "Domain and range",
+    "summary": "What domain and range mean, how square roots and fractions limit the domain, and how to read the range from the \\(y\\) values a graph reaches.",
     "card": [
       [
         "Domain",
@@ -142,6 +144,7 @@ MADE_BANKS.mat = {
   },
   "mat-function-notation": {
     "title": "Function notation",
+    "summary": "What \\(f(x)\\) means, how to evaluate a function at a number or an expression such as \\(f(a + 1)\\), and how to write a rule given in words as a function.",
     "card": [
       "f(x) is the output of the function \\(f\\) when the input is \\(x\\). It is read as \"\\(f\\) of \\(x\\)\". It does not mean \\(f\\) multiplied by \\(x\\).",
       "To evaluate f(3), replace every \\(x\\) in the rule with 3. If \\(f(x) = 2x^{2} - 5\\), then \\(f(3) = 2 \\times 3^{2} - 5 = 2 \\times 9 - 5 = 13\\).",
@@ -165,6 +168,7 @@ MADE_BANKS.mat = {
   },
   "mat-odd-even-functions": {
     "title": "Odd and even functions",
+    "summary": "How to tell whether a function is odd, even or neither by replacing \\(x\\) with \\(-x\\), and what the symmetry of each kind looks like on its graph.",
     "card": [
       [
         "Even",
@@ -245,6 +249,7 @@ MADE_BANKS.mat = {
   },
   "mat-linear-functions": {
     "title": "Linear functions",
+    "summary": "How to find a line's gradient from two points, write its equation from the gradient and a point or the y-intercept, and spot parallel and perpendicular lines from their gradients.",
     "card": [
       "The gradient \\(m\\) of a line is \\(\\frac{\\text{rise}}{\\text{run}}\\). For points \\((x_{1}, y_{1})\\) and \\((x_{2}, y_{2})\\), \\(m = \\frac{y_{2} - y_{1}}{x_{2} - x_{1}}\\).",
       [
@@ -302,6 +307,7 @@ MADE_BANKS.mat = {
   },
   "mat-quadratic-functions": {
     "title": "Quadratic functions",
+    "summary": "How the parts of \\(y = ax^{2} + bx + c\\) give a parabola's concavity, y-intercept, axis of symmetry, vertex and roots, with a worked example.",
     "card": [
       "A quadratic function is \\(y = ax^{2} + bx + c\\), with \\(a \\ne 0\\). Its graph is a parabola. If \\(a > 0\\) it is concave up. If \\(a < 0\\) it is concave down. The y-intercept is \\(c\\).",
       "The axis of symmetry is the line \\(x = -\\frac{b}{2a}\\). The vertex, the turning point, lies on this line. Put this \\(x\\) value into the function to get the \\(y\\) value of the vertex.",
@@ -438,6 +444,7 @@ MADE_BANKS.mat = {
   },
   "mat-discriminant": {
     "title": "The discriminant",
+    "summary": "How the discriminant \\(\\Delta = b^{2} - 4ac\\) tells you how many real roots a quadratic has, and whether a line cuts, touches or misses a parabola.",
     "card": [
       "For a quadratic \\(ax^{2} + bx + c = 0\\), the discriminant is \\(\\Delta = b^{2} - 4ac\\). It is the part under the square root in the quadratic formula.",
       "If \\(\\Delta > 0\\), there are two real roots. If \\(\\Delta = 0\\), there is one real root. If \\(\\Delta < 0\\), there are no real roots, so the parabola does not meet the x-axis.",
@@ -511,6 +518,7 @@ MADE_BANKS.mat = {
   },
   "mat-cubic-polynomial-graphs": {
     "title": "Cubic and polynomial graphs",
+    "summary": "How a cubic's factors give its roots and y-intercept, how the sign of the \\(x^{3}\\) term sets its ends, and what squared and cubed factors do at a root.",
     "card": [
       "A cubic such as \\(y = (x - 1)(x + 2)(x - 3)\\) has roots where each factor is zero: \\(x = 1\\), \\(-2\\) and \\(3\\). The graph crosses the x-axis at each of these single roots.",
       "For the y-intercept, put \\(x = 0\\). Here \\(y = (-1)(2)(-3) = 6\\), so the graph meets the y-axis at \\((0, 6)\\).",
@@ -591,6 +599,7 @@ MADE_BANKS.mat = {
   },
   "mat-reciprocal-functions": {
     "title": "Reciprocal functions",
+    "summary": "The hyperbola \\(y = \\frac{k}{x}\\): why both axes are its asymptotes, and how the sign of \\(k\\) decides which quadrants hold its two curves.",
     "card": [
       "A reciprocal function has the form \\(y = \\frac{k}{x}\\), where \\(k\\) is a number that is not zero. Its graph is a hyperbola, made of two separate curves.",
       "\\(x = 0\\) makes the fraction undefined, so the curve never meets the y-axis. A large \\(x\\) makes \\(y\\) very small, so the curve gets close to the x-axis but never touches it. These lines, \\(x = 0\\) and \\(y = 0\\), are the asymptotes.",
@@ -645,6 +654,7 @@ MADE_BANKS.mat = {
   },
   "mat-absolute-value-functions": {
     "title": "Absolute value functions",
+    "summary": "What \\(|x|\\) means as a distance from zero, the V shape of \\(y = |x|\\), and how to solve equations such as \\(|x - 3| = 4\\) using distance.",
     "card": [
       "The absolute value \\(|x|\\) is the distance of \\(x\\) from zero on the number line. It is never negative. So \\(|5| = 5\\) and \\(|-5| = 5\\).",
       "The graph of \\(y = |x|\\) is a V shape with its vertex at the origin. For \\(x \\ge 0\\) it is the line \\(y = x\\). For \\(x < 0\\) it is the line \\(y = -x\\).",
@@ -713,6 +723,7 @@ MADE_BANKS.mat = {
   },
   "mat-circles": {
     "title": "Circles",
+    "summary": "How to read the centre and radius from a circle's equation \\((x - h)^{2} + (y - k)^{2} = r^{2}\\), and how completing the square puts a general equation into that form.",
     "card": [
       "A circle with centre \\((h, k)\\) and radius \\(r\\) has the equation \\((x - h)^{2} + (y - k)^{2} = r^{2}\\). The right side is \\(r^{2}\\), not \\(r\\).",
       "Read the centre from the brackets and flip the signs. In \\((x - 3)^{2} + (y + 2)^{2} = 25\\), the centre is \\((3, -2)\\) and \\(r^{2} = 25\\), so \\(r = 5\\).",
@@ -770,6 +781,7 @@ MADE_BANKS.mat = {
   },
   "mat-vertical-translations": {
     "title": "Vertical translations",
+    "summary": "How adding \\(c\\) in \\(y = f(x) + c\\) moves a graph up or down by \\(c\\) units without changing its shape.",
     "card": [
       "A translation slides a graph without changing its shape or size. In \\(y = f(x) + c\\), the number \\(c\\) is added to every \\(y\\) value.",
       "If \\(c\\) is positive, the graph moves up by \\(c\\) units. If \\(c\\) is negative, it moves down by that many units. For example, \\(y = x^{2} + 3\\) is \\(y = x^{2}\\) moved up 3.",
@@ -831,6 +843,7 @@ MADE_BANKS.mat = {
   },
   "mat-horizontal-translations": {
     "title": "Horizontal translations",
+    "summary": "How \\(y = f(x + b)\\) moves a graph sideways, and why the shift goes the opposite way to the sign inside the brackets.",
     "card": [
       "The graph of \\(y = f(x + b)\\) is the graph of \\(y = f(x)\\) moved sideways by \\(b\\) units. The shape does not change, and only the position does.",
       "The shift goes the opposite way to the sign. \\(y = f(x + b)\\) with \\(b\\) positive moves the graph left by \\(b\\). \\(y = f(x - b)\\) moves it right by \\(b\\).",
@@ -899,6 +912,7 @@ MADE_BANKS.mat = {
   },
   "mat-vertical-dilations": {
     "title": "Vertical dilations",
+    "summary": "How \\(y = kf(x)\\) stretches or squashes a graph vertically by multiplying every \\(y\\) value by \\(k\\), and why the x-intercepts stay put.",
     "card": [
       "The graph of \\(y = kf(x)\\) is the graph of \\(y = f(x)\\) with every \\(y\\) value multiplied by \\(k\\). The graph is stretched away from the x-axis, or squashed towards it, in the vertical direction.",
       "If \\(k\\) is greater than 1, the graph stretches away from the x-axis. If \\(k\\) is between 0 and 1, it is squashed towards the x-axis. The \\(x\\) values do not change.",
@@ -967,6 +981,7 @@ MADE_BANKS.mat = {
   },
   "mat-horizontal-dilations": {
     "title": "Horizontal dilations",
+    "summary": "How \\(y = f(ax)\\) compresses or stretches a graph sideways by dividing every \\(x\\) value by \\(a\\), while the \\(y\\) values stay the same.",
     "card": [
       "The graph of \\(y = f(ax)\\) is the graph of \\(y = f(x)\\) squeezed or stretched sideways, towards or away from the y-axis. Every \\(x\\) value on the graph is divided by \\(a\\). The \\(y\\) values do not change.",
       "If \\(a\\) is greater than 1, the graph is compressed towards the y-axis. If \\(a\\) is between 0 and 1, the graph is stretched away from it.",
@@ -1024,6 +1039,7 @@ MADE_BANKS.mat = {
   },
   "mat-reflections": {
     "title": "Reflections",
+    "summary": "How \\(y = -f(x)\\) reflects a graph in the x-axis and \\(y = f(-x)\\) reflects it in the y-axis, and where each one moves a point.",
     "card": [
       "A reflection flips a graph over a line, like a mirror. The flipped graph has the same shape and size.",
       [
@@ -1085,6 +1101,7 @@ MADE_BANKS.mat = {
   },
   "mat-solving-equations-with-graphs": {
     "title": "Solving equations with graphs",
+    "summary": "How to solve \\(f(x) = g(x)\\) by drawing both graphs on the same axes, reading the \\(x\\) values where they meet, and counting the solutions from the meeting points.",
     "card": [
       "To solve \\(f(x) = g(x)\\), draw \\(y = f(x)\\) and \\(y = g(x)\\) on the same axes. At a point where the graphs meet, both functions give the same \\(y\\) value for that \\(x\\).",
       "The solutions are the \\(x\\) values of the intersection points. The \\(y\\) values are not the solutions.",
@@ -1149,6 +1166,7 @@ MADE_BANKS.mat = {
   },
   "mat-right-angled-trigonometry": {
     "title": "Right-angled trigonometry",
+    "summary": "How to name the hypotenuse, opposite and adjacent sides, and use sine, cosine and tangent to find a missing side or angle in a right-angled triangle.",
     "card": [
       "In a right-angled triangle, the hypotenuse is the longest side, opposite the right angle. For a chosen angle \\(\\theta\\), the opposite side is across from \\(\\theta\\). The adjacent side is the side next to \\(\\theta\\) that is not the hypotenuse.",
       "\\(\\sin \\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}\\). \\(\\cos \\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}\\). \\(\\tan \\theta = \\frac{\\text{opposite}}{\\text{adjacent}}\\).",
@@ -1177,6 +1195,7 @@ MADE_BANKS.mat = {
   },
   "mat-exact-values": {
     "title": "Exact values",
+    "summary": "How half a square and half an equilateral triangle give the exact values of sine, cosine and tangent for 30°, 45° and 60°.",
     "card": [
       [
         "45° triangle",
@@ -1209,6 +1228,7 @@ MADE_BANKS.mat = {
   },
   "mat-bearings-elevation": {
     "title": "Bearings and elevation",
+    "summary": "How to write true bearings and back bearings, measure angles of elevation and depression, and solve problems that use two right-angled triangles in turn.",
     "card": [
       [
         "True bearing",
@@ -1244,6 +1264,7 @@ MADE_BANKS.mat = {
   },
   "mat-radians": {
     "title": "Radians",
+    "summary": "What a radian is, why \\(\\pi\\) radians equals 180°, and how to convert between degrees and radians.",
     "card": [
       "One radian is the size of the angle at the centre of a circle when the arc length equals the radius. Radians are a way to measure angles, like degrees.",
       "The circumference is \\(2\\pi r\\), so a full turn is \\(2\\pi\\) radians. This means \\(\\pi \\text{ radians} = 180^{\\circ}\\).",
@@ -1273,6 +1294,7 @@ MADE_BANKS.mat = {
   },
   "mat-arcs-sectors": {
     "title": "Arcs and sectors",
+    "summary": "How to find the arc length \\(l = r\\theta\\) and the sector area \\(A = \\frac{1}{2}r^{2}\\theta\\) of a circle, with the angle \\(\\theta\\) in radians.",
     "card": [
       "An arc is part of the edge of a circle. A sector is the slice of the circle between two radii and an arc. The angle \\(\\theta\\) at the centre must be in radians.",
       ["Arc length", "\\(l = r\\theta\\). The length is the radius times the angle in radians."],
@@ -1299,6 +1321,7 @@ MADE_BANKS.mat = {
   },
   "mat-sine-rule": {
     "title": "The sine rule",
+    "summary": "How the sine rule links each side of any triangle to its opposite angle, how to find a side or an angle with it, and the ambiguous case.",
     "card": [
       "In any triangle, \\(\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}\\). Each side is opposite the angle with the same letter.",
       "Use it when you know an angle and the side opposite it, plus one more side or angle. Write two of the ratios, then solve for the unknown. Example: \\(A = 30^{\\circ}\\), \\(a = 5\\), \\(B = 90^{\\circ}\\) gives \\(b = 5 \\times \\sin 90^{\\circ} \\div \\sin 30^{\\circ} = 10\\).",
@@ -1322,6 +1345,7 @@ MADE_BANKS.mat = {
   },
   "mat-cosine-rule": {
     "title": "The cosine rule",
+    "summary": "How to use the cosine rule \\(c^{2} = a^{2} + b^{2} - 2ab \\cos C\\) to find a third side from two sides and the angle between them, or an angle from three sides.",
     "card": [
       "In any triangle, \\(c^{2} = a^{2} + b^{2} - 2ab \\cos C\\). Angle \\(C\\) is the angle between sides \\(a\\) and \\(b\\), and \\(c\\) is the side opposite it.",
       "Use it to find the third side when you know two sides and the angle between them. Example: \\(a = 5\\), \\(b = 7\\), \\(C = 60^{\\circ}\\) gives \\(c^{2} = 25 + 49 - 70 \\times 0.5 = 39\\), so \\(c = 6.2\\).",
@@ -1345,6 +1369,7 @@ MADE_BANKS.mat = {
   },
   "mat-area-any-triangle": {
     "title": "Area of any triangle",
+    "summary": "How to find the area of any triangle with \\(\\text{Area} = \\frac{1}{2}ab \\sin C\\), from two sides and the angle between them, and how to find that angle from a known area.",
     "card": [
       "\\(\\text{Area} = \\frac{1}{2}ab \\sin C\\). Here \\(a\\) and \\(b\\) are two sides, and \\(C\\) is the angle between them.",
       "It works for any triangle, because \\(a \\sin C\\) acts as the height. You do not need to measure the height.",
@@ -1373,6 +1398,7 @@ MADE_BANKS.mat = {
   },
   "mat-unit-circle": {
     "title": "The unit circle",
+    "summary": "How a point on the unit circle at angle \\(\\theta\\) has coordinates \\((\\cos \\theta, \\sin \\theta)\\), and how its quadrant gives the signs of cosine and sine.",
     "card": [
       "The unit circle has its centre at the origin and radius 1. Start at the point \\((1, 0)\\) and turn anticlockwise by an angle \\(\\theta\\). You land on a point \\(P\\) on the circle.",
       "The x-coordinate of \\(P\\) is \\(\\cos \\theta\\). The y-coordinate of \\(P\\) is \\(\\sin \\theta\\). So \\(P = (\\cos \\theta, \\sin \\theta)\\).",
@@ -1454,6 +1480,7 @@ MADE_BANKS.mat = {
   },
   "mat-angles-any-size": {
     "title": "Angles of any size",
+    "summary": "How to find the sine, cosine and tangent of any angle, using its related acute angle for the size and its quadrant for the sign.",
     "card": [
       "For an angle beyond 90°, find its related acute angle: the acute angle it makes with the x-axis. The trig ratio has the same size as the ratio of that acute angle.",
       "The quadrant gives the sign. In quadrant 1 all ratios are positive. In quadrant 2 only sin is positive. In quadrant 3 only tan is positive. In quadrant 4 only cos is positive.",
@@ -1477,6 +1504,7 @@ MADE_BANKS.mat = {
   },
   "mat-graphs-sine-cosine-tangent": {
     "title": "Graphs of sine, cosine and tangent",
+    "summary": "The graphs of sine and cosine, with their amplitude, period and starting points, and the graph of tangent, with its period and vertical asymptotes.",
     "card": [
       [
         "Sine and cosine",
@@ -1595,6 +1623,7 @@ MADE_BANKS.mat = {
   },
   "mat-reciprocal-ratios": {
     "title": "Reciprocal ratios",
+    "summary": "What cosecant, secant and cotangent are as reciprocals of sine, cosine and tangent, and the angles where each one is undefined.",
     "card": [
       "Three more trig ratios are the reciprocals (1 divided by the ratio) of the ones you know. They are cosecant, secant and cotangent.",
       [
@@ -1632,6 +1661,7 @@ MADE_BANKS.mat = {
   },
   "mat-pythagorean-identity": {
     "title": "The Pythagorean identity",
+    "summary": "Where \\(\\sin^{2} \\theta + \\cos^{2} \\theta = 1\\) comes from, how to rearrange it, how it leads to \\(\\tan^{2} \\theta + 1 = \\sec^{2} \\theta\\), and how to use it to simplify and prove identities.",
     "card": [
       "For any angle \\(\\theta\\), \\(\\sin^{2} \\theta + \\cos^{2} \\theta = 1\\). It comes from the unit circle: the point \\((\\cos \\theta, \\sin \\theta)\\) lies on a circle of radius 1, so \\(x^{2} + y^{2} = 1\\).",
       "Rearranged, it gives \\(\\sin^{2} \\theta = 1 - \\cos^{2} \\theta\\) and \\(\\cos^{2} \\theta = 1 - \\sin^{2} \\theta\\). If you take a square root, use the quadrant to choose the sign.",
@@ -1655,6 +1685,7 @@ MADE_BANKS.mat = {
   },
   "mat-solving-trigonometric-equations": {
     "title": "Solving trigonometric equations",
+    "summary": "How to solve equations such as \\(2 \\sin x = 1\\): get the ratio alone, find the related angle, place it with the quadrant signs, then use the period for the rest.",
     "card": [
       "First rearrange to get one trig ratio alone. For \\(2 \\sin x = 1\\), divide by 2 to get \\(\\sin x = \\frac{1}{2}\\).",
       "Find the related acute angle by ignoring the sign. Here \\(\\sin 30^{\\circ} = \\frac{1}{2}\\), so the related angle is 30°.",
@@ -1678,6 +1709,7 @@ MADE_BANKS.mat = {
   },
   "mat-average-rate-change": {
     "title": "Average rate of change",
+    "summary": "How to find the average rate of change of a function between two \\(x\\) values, and why it equals the gradient of the secant through those points.",
     "card": [
       "The average rate of change of \\(f(x)\\) from \\(x = a\\) to \\(x = b\\) is how much \\(f\\) changes for each 1 unit of \\(x\\), on average. It equals \\(\\frac{f(b) - f(a)}{b - a}\\).",
       "This is the gradient of the secant, the straight line through the points \\((a, f(a))\\) and \\((b, f(b))\\) on the curve.",
@@ -1745,6 +1777,7 @@ MADE_BANKS.mat = {
   },
   "mat-derivative-from-first-principles": {
     "title": "The derivative from first principles",
+    "summary": "How the secant gradient \\(\\frac{f(x + h) - f(x)}{h}\\) turns into the tangent gradient as \\(h\\) approaches 0, and how this limit defines the derivative \\(f'(x)\\).",
     "card": [
       "The gradient of a secant through \\((x, f(x))\\) and \\((x + h, f(x + h))\\) is \\(\\frac{f(x + h) - f(x)}{h}\\). Here \\(h\\) is the gap in \\(x\\) between the two points.",
       "As \\(h\\) gets closer to 0, the second point slides towards the first. The secant turns into the tangent at that point.",
@@ -1823,6 +1856,7 @@ MADE_BANKS.mat = {
   },
   "mat-power-rule": {
     "title": "The power rule",
+    "summary": "How to differentiate \\(x^{n}\\) with the power rule, including negative and fractional powers, constant multiples, constants on their own, and sums and differences of terms.",
     "card": [
       "The derivative of \\(x^{n}\\) is \\(nx^{n - 1}\\). Bring the power down in front, then reduce the power by 1. For example, the derivative of \\(x^{5}\\) is \\(5x^{4}\\).",
       "The rule works for negative and fractional powers too. Write roots and reciprocals as powers first: \\(\\sqrt{x} = x^{\\frac{1}{2}}\\) and \\(\\frac{1}{x^{2}} = x^{-2}\\).",
@@ -1846,6 +1880,7 @@ MADE_BANKS.mat = {
   },
   "mat-tangents-normals": {
     "title": "Tangents and normals",
+    "summary": "How to find the equation of the tangent to a curve at a point using \\(f'(a)\\), and the equation of the normal using the negative reciprocal gradient.",
     "card": [
       [
         "Tangent",
@@ -1907,6 +1942,7 @@ MADE_BANKS.mat = {
   },
   "mat-where-function-not-differentiable": {
     "title": "Where a function is not differentiable",
+    "summary": "Why a function has no derivative at a point where its graph has a sharp corner, a jump or a vertical tangent.",
     "card": [
       "A derivative at a point is the gradient of the tangent there. If no single tangent gradient exists, the function is not differentiable at that point.",
       [
@@ -1979,6 +2015,7 @@ MADE_BANKS.mat = {
   },
   "mat-product-rule": {
     "title": "The product rule",
+    "summary": "How to differentiate a product of two factors with the product rule, \\(\\frac{dy}{dx} = u'v + uv'\\), with a worked example checked by expanding.",
     "card": [
       "Use the product rule when a function is two factors multiplied together, such as \\(x^{2}(4x - 1)\\). Call the factors \\(u\\) and \\(v\\).",
       "The rule: if \\(y = uv\\), then \\(\\frac{dy}{dx} = u'v + uv'\\). Differentiate one factor at a time and leave the other alone, then add.",
@@ -2007,6 +2044,7 @@ MADE_BANKS.mat = {
   },
   "mat-quotient-rule": {
     "title": "The quotient rule",
+    "summary": "How to differentiate a fraction \\(\\frac{u}{v}\\) with the quotient rule, \\(\\frac{dy}{dx} = \\frac{u'v - uv'}{v^{2}}\\), and why the order on top matters.",
     "card": [
       "Use the quotient rule to differentiate a fraction \\(y = \\frac{u}{v}\\), where \\(u\\) and \\(v\\) are both functions of \\(x\\) and \\(v\\) is not zero.",
       "The rule is \\(\\frac{dy}{dx} = \\frac{u'v - uv'}{v^{2}}\\). Here \\(u'\\) and \\(v'\\) are the derivatives of \\(u\\) and \\(v\\).",
@@ -2040,6 +2078,7 @@ MADE_BANKS.mat = {
   },
   "mat-chain-rule": {
     "title": "The chain rule",
+    "summary": "How to differentiate a function inside another, such as \\((3x + 1)^{5}\\), with the chain rule, and the common mistake of leaving out the derivative of the inside.",
     "card": [
       "A composite function has one function inside another, such as \\((3x + 1)^{5}\\). The inner function is \\(3x + 1\\) and the outer function is the fifth power.",
       "The chain rule says: if \\(y = f(g(x))\\), then \\(\\frac{dy}{dx} = f'(g(x)) \\times g'(x)\\). Differentiate the outer function and leave the inside alone, then multiply by the derivative of the inside.",
@@ -2063,6 +2102,7 @@ MADE_BANKS.mat = {
   },
   "mat-derivatives-as-rates-context": {
     "title": "Derivatives as rates in context",
+    "summary": "How a derivative gives a rate of change with units, such as velocity from displacement, and how to find a rate at a given time.",
     "card": [
       "The derivative \\(\\frac{dy}{dx}\\) is the rate of change of \\(y\\) with respect to \\(x\\). Its units are the units of \\(y\\) per unit of \\(x\\).",
       "If \\(x(t)\\) is displacement in metres at time \\(t\\) seconds, then \\(x'(t)\\) is velocity in metres per second. A positive value means moving in the positive direction, and a negative value means moving the other way.",
@@ -2086,6 +2126,7 @@ MADE_BANKS.mat = {
   },
   "mat-exponential-functions": {
     "title": "Exponential functions",
+    "summary": "The graphs of \\(y = a^{x}\\) for growth and decay, and the features they share: the point \\((0, 1)\\) and the horizontal asymptote \\(y = 0\\).",
     "card": [
       "An exponential function has the form \\(y = a^{x}\\), where the base \\(a\\) is a positive number and \\(a \\ne 1\\). The variable \\(x\\) is the power.",
       [
@@ -2159,6 +2200,7 @@ MADE_BANKS.mat = {
   },
   "mat-number-e": {
     "title": "The number e",
+    "summary": "What the number \\(e\\) is, and what makes \\(y = e^{x}\\) special: its gradient at every point equals its \\(y\\) value, so its derivative is \\(e^{x}\\).",
     "card": [
       "\\(e\\) is a special number, about 2.718. It is irrational, so its decimal never ends or repeats.",
       "\\(y = e^{x}\\) is an exponential function with base \\(e\\). Like other exponentials with base above 1, it is always positive and rises as \\(x\\) increases.",
@@ -2182,6 +2224,7 @@ MADE_BANKS.mat = {
   },
   "mat-logarithm": {
     "title": "What a logarithm is",
+    "summary": "What a logarithm is: \\(\\log_{a}(x)\\) is the power of \\(a\\) that gives \\(x\\). How to work one out, and how to swap between \\(a^{y} = x\\) and \\(\\log_{a}(x) = y\\).",
     "card": [
       "\\(\\log_{a}(x)\\) is the power that \\(a\\) must be raised to, to give \\(x\\). The number \\(a\\) is called the base.",
       "Example: \\(2^{3} = 8\\), so \\(\\log_{2} 8 = 3\\). Read it as: 2 to what power gives 8? The answer is 3.",
@@ -2205,6 +2248,7 @@ MADE_BANKS.mat = {
   },
   "mat-logarithm-laws": {
     "title": "Logarithm laws",
+    "summary": "The product, quotient and power laws for logarithms, and the special values \\(\\log_{a}(1) = 0\\) and \\(\\log_{a}(a) = 1\\).",
     "card": [
       [
         "Product law",
@@ -2240,6 +2284,7 @@ MADE_BANKS.mat = {
   },
   "mat-change-base": {
     "title": "Change of base",
+    "summary": "How to work out a log in any base with the change of base rule and the \\(\\log\\) or \\(\\ln\\) button, and how to check the answer makes sense.",
     "card": [
       "Many calculators mainly offer two log buttons: \\(\\log\\) for base 10 and \\(\\ln\\) for base \\(e\\). To find a log in another base, you can change it to one of these.",
       "The rule: \\(\\log_{a}(x) = \\log_{b}(x) \\div \\log_{b}(a)\\). The new base \\(b\\) can be any valid base, such as 10 or \\(e\\). The base \\(a\\) goes in the bottom.",
@@ -2268,6 +2313,7 @@ MADE_BANKS.mat = {
   },
   "mat-solving-exponential-equations": {
     "title": "Solving exponential equations",
+    "summary": "How to solve equations with \\(x\\) in the power, such as \\(3^{x} = 20\\), by getting the power alone and taking logarithms of both sides, with \\(\\ln\\) for base \\(e\\).",
     "card": [
       "To solve an equation with \\(x\\) in the power, take logarithms of both sides. This brings the power down: \\(3^{x} = 20\\) becomes \\(x \\log 3 = \\log 20\\).",
       "Then divide: \\(x = \\log 20 \\div \\log 3 \\approx 2.73\\). Use the same base on both sides. A calculator's \\(\\log\\) or \\(\\ln\\) button both work.",
@@ -2291,6 +2337,7 @@ MADE_BANKS.mat = {
   },
   "mat-graphs-logarithmic-functions": {
     "title": "Graphs of logarithmic functions",
+    "summary": "How the graph of \\(y = \\log_{a}(x)\\) is the reflection of \\(y = a^{x}\\) in \\(y = x\\), and its features: the point \\((1, 0)\\) and the asymptote \\(x = 0\\).",
     "card": [
       "The graph of \\(y = \\log_{a}(x)\\) is the reflection of \\(y = a^{x}\\) in the line \\(y = x\\). Swapping \\(x\\) and \\(y\\) turns each point \\((p, q)\\) on one graph into \\((q, p)\\) on the other.",
       "The y-intercept of \\(y = a^{x}\\) is \\((0, 1)\\), so \\(y = \\log_{a}(x)\\) passes through \\((1, 0)\\). It has no y-intercept.",
@@ -2368,6 +2415,7 @@ MADE_BANKS.mat = {
   },
   "mat-sample-spaces-probability": {
     "title": "Sample spaces and probability",
+    "summary": "What sample spaces and events are, how to find a probability by counting equally likely outcomes, and how probabilities run from 0 for impossible to 1 for certain.",
     "card": [
       "A sample space is the list of all possible outcomes of an experiment. Rolling one die gives \\(\\{1, 2, 3, 4, 5, 6\\}\\).",
       "An event is a set of outcomes we care about, such as rolling an even number: \\(\\{2, 4, 6\\}\\).",
@@ -2391,6 +2439,7 @@ MADE_BANKS.mat = {
   },
   "mat-venn-diagrams-set-notation": {
     "title": "Venn diagrams and set notation",
+    "summary": "What union, intersection and complement mean in set notation and on a Venn diagram, and the rule \\(P(A \\cup B) = P(A) + P(B) - P(A \\cap B)\\).",
     "card": [
       [
         "Union",
@@ -2423,6 +2472,7 @@ MADE_BANKS.mat = {
   },
   "mat-conditional-probability": {
     "title": "Conditional probability",
+    "summary": "What \\(P(A \\mid B)\\) means, and how to find a conditional probability from the formula or from a table, using only the outcomes in \\(B\\) as the total.",
     "card": [
       "\\(P(A \\mid B)\\) is the probability of \\(A\\) given that \\(B\\) has happened. Knowing \\(B\\) has happened shrinks the sample space to just the outcomes in \\(B\\).",
       "Formula: \\(P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}\\). The bottom is the event we are given. The top is the part of it that is also \\(A\\).",
@@ -2446,6 +2496,7 @@ MADE_BANKS.mat = {
   },
   "mat-independent-events": {
     "title": "Independent events",
+    "summary": "What makes two events independent, how to find the probability that both happen by multiplying, and how to test a pair of events for independence.",
     "card": [
       "Two events are independent if knowing that one happened does not change the probability of the other. Flipping a coin and rolling a die are independent.",
       "For independent events \\(A\\) and \\(B\\), \\(P(A \\cap B) = P(A) \\times P(B)\\). This means both happen.",
@@ -2474,6 +2525,7 @@ MADE_BANKS.mat = {
   },
   "mat-multi-stage-experiments": {
     "title": "Multi-stage experiments",
+    "summary": "How to use a tree diagram for an experiment with two or more stages: multiply along a path, add across paths, and handle draws with and without replacement.",
     "card": [
       "A multi-stage experiment has two or more steps, such as drawing two counters or rolling a die twice. A tree diagram shows each stage as a set of branches, with the probability written on each branch.",
       "To find the probability of one path, multiply along its branches. To find the probability of an outcome that can happen by more than one path, add the path probabilities.",
@@ -2500,6 +2552,7 @@ MADE_BANKS.mat = {
   },
   "mat-types-data": {
     "title": "Types of data",
+    "summary": "How to sort data into categorical (nominal or ordinal) and numerical (discrete or continuous), and which displays suit each type.",
     "card": [
       [
         "Categorical",
@@ -2534,6 +2587,7 @@ MADE_BANKS.mat = {
   },
   "mat-measures-centre": {
     "title": "Measures of centre",
+    "summary": "How to find the mean, median and mode, and why the median is a better centre than the mean for skewed data or data with outliers.",
     "card": [
       ["Mean", "Add all the values, then divide by how many there are. Every value affects the mean."],
       [
@@ -2568,6 +2622,7 @@ MADE_BANKS.mat = {
   },
   "mat-measures-spread": {
     "title": "Measures of spread",
+    "summary": "How the range, interquartile range and standard deviation measure spread, how to find the IQR from the quartiles, and how extreme values affect each one.",
     "card": [
       [
         "Range",
@@ -2600,6 +2655,7 @@ MADE_BANKS.mat = {
   },
   "mat-shape-distribution": {
     "title": "Shape of a distribution",
+    "summary": "How to describe a distribution as symmetric, positively skewed or negatively skewed, and how to find outliers with the \\(1.5 \\times \\text{IQR}\\) rule.",
     "card": [
       ["Symmetric", "The two sides of the display mirror each other, with the mean and median close together."],
       [

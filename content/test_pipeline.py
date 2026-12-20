@@ -56,7 +56,7 @@ def check(ok, what):
 # ---------- the stand-in API ----------
 def fake_point(title, dash=False):
     words = ' '.join(title.lower().split()[:3])
-    return {'title': title,
+    return {'title': title, 'summary': 'What ' + title.lower() + ' means, with one short case to show it.',
             'card': [{'label': '', 'text': 'The first line teaches ' + title.lower() + '.', 'fig': ''},
                      {'label': 'Part', 'text': 'The second line is about ' + words + '.', 'fig': ''},
                      {'label': '', 'text': 'The third line ends the card.', 'fig': ''}],
@@ -169,7 +169,8 @@ class FakeAPI:
             ch = [{'part': 'title', 'text': 'Adapted ' + name},
                   {'part': 'a.q', 'text': aq if 'Rough' in title and not redo else 'In this state, ' + aq[0].lower() + aq[1:]},
                   {'part': 'b.q', 'text': 'Here, ' + bq[0].lower() + bq[1:]},
-                  {'part': 'card2', 'text': 'This state uses its own term for it.'}]
+                  {'part': 'card2', 'text': 'This state uses its own term for it.'},
+                  {'part': 'summary', 'text': 'How this state names and teaches ' + name.lower() + '.'}]
             # The stand-in checker finds the right option by its first word, so an Economics bank point's gets one.
             for k in 'ab':
                 right = re.search('^' + k + r'\.opt1: (.*) \(right\)$', text, re.M).group(1)
@@ -1682,6 +1683,43 @@ def picture_tests(tmp, repo, printed):
     for d in ('images', 'diagrams'): shutil.rmtree(os.path.join(repo, 'pictures', d))
     pipeline.write_json(os.path.join(repo, 'pictures', 'licences.json'), {'images': {}, 'diagrams': {}})
 
+def summary_tests(repo):
+    """A point's summary (the lead line above its card): the writer's shape asks for it, to_bank puts it under the title
+    and leaves out an empty one, to_claude gives it back, adapt can write it by name, the checker reads it, a Claude Code
+    answer without one is refused, a point just written fails the content check without one while an older point only
+    warns, and an edit on the review page keeps it."""
+    check('summary' in pipeline.POINT_SCHEMA['required'] and 'summary' in pipeline.ADAPT_PARTS and
+          'summary' in pipeline.CHECK_SCHEMA['properties']['problems']['items']['properties']['part']['enum'],
+          'summary: the writer must answer one, adapt can change it, and the checker can name it as a problem\'s part')
+    p = fake_point('Lead line')
+    b = pipeline.to_bank(p)
+    check(list(b)[:3] == ['title', 'summary', 'card'] and b['summary'] == p['summary'] and pipeline.to_claude(b)['summary'] == p['summary'],
+          'summary: to_bank puts it under the title, and to_claude gives it back')
+    bare = pipeline.to_bank(dict(p, summary='  '))
+    check('summary' not in bare and pipeline.to_claude(bare)['summary'] == '', 'summary: an empty one is left out of the bank\'s shape')
+    check('summary: (none yet)' in pipeline.parts(bare) and 'summary: ' + p['summary'] in pipeline.parts(b), 'summary: an adapt request shows it, or that there is none yet')
+    got, done = pipeline.adapted(bare, [{'part': 'summary', 'text': 'How the new course names it.'}])
+    check(got['summary'] == 'How the new course names it.' and done == ['summary'] and list(got)[:2] == ['title', 'summary'], 'summary: an adapt writes it by name')
+    del p['summary']
+    check(any('missing summary' in x for x in pipeline.fits(p, pipeline.POINT_SCHEMA)), 'summary: a Claude Code answer with none is not in the point\'s shape')
+    with tempfile.TemporaryDirectory() as tmp:
+        pts = {'tst-sum-none': pipeline.to_bank(dict(p, summary='')), 'tst-sum-ok': b,
+               'tst-sum-bad': dict(b, summary='This page will explore what a lead line is.')}
+        # One point a call, since the three share their questions.
+        loose = {k: pipeline.check_points({k: v}, 'standard', repo, tmp, 'Testing')[k] for k, v in pts.items()}
+        strict = {k: pipeline.check_points({k: v}, 'standard', repo, tmp, 'Testing', need_summary=True)[k] for k, v in pts.items()}
+    check(loose['tst-sum-none'] == [] and any('has no summary' in x for x in strict['tst-sum-none']), 'summary: a point just written needs one, and an older point does not fail without one')
+    check(strict['tst-sum-ok'] == [] and any('talking about the page' in x for x in loose['tst-sum-bad']), 'summary: a good one passes and a bad one fails either way')
+    course = {'subject': 'Testing', 'years': [9], 'about': 'Test topic', 'place': 'nsw',
+              'units': [{'title': 'U', 'chapters': [{'title': 'C', 'points': [{'title': 'Lead line', 'brief': 'A brief.'}]}]}]}
+    pt = {'id': 'tst-sum-ok', 'unit': 0, 'chapter': 0, 'title': 'Lead line', 'brief': 'A brief.', 'codes': []}
+    try: asked = pipeline.check_user(course, pt, {'id': 'tst-sum-ok', 'draft': b})
+    except (KeyError, TypeError): asked = ''
+    check('\nSummary: ' + b['summary'] + '\nCard:' in asked, 'summary: the checker reads it under the title')
+    rec = {'id': 'tst-sum-ok', 'stage': 'review', 'draft': b, 'log': []}
+    pipeline.decide_rec(rec, {'action': 'edit', 'point': dict(b, summary='What a lead line is, in one sentence.')}, 'owner', lambda x: [])
+    check(rec.get('final', {}).get('summary') == 'What a lead line is, in one sentence.', 'summary: an edit on the review page keeps it')
+
 def figure_tests(repo):
     """Figures (graphs stored as data, src/06-figure.js) through the pipeline: the writer answers each as JSON text, to_bank
     makes it data in the bank's shape and to_claude turns it back, text that is not JSON reaches the content check as a
@@ -1697,7 +1735,7 @@ def figure_tests(repo):
     p['a']['fig'] = json.dumps(card_fig)
     p['b']['optFigs'] = json.dumps(opts)
     b = pipeline.to_bank(p)
-    check(b['cardFigs'] == {'2': card_fig} and list(b)[:3] == ['title', 'card', 'cardFigs'] and b['a']['fig'] == card_fig and b['b']['optFigs'] == opts and
+    check(b['cardFigs'] == {'2': card_fig} and list(b)[:4] == ['title', 'summary', 'card', 'cardFigs'] and b['a']['fig'] == card_fig and b['b']['optFigs'] == opts and
           'fig' not in b['b'] and 'optFigs' not in b['a'] and b['card'][1] == ['Part', 'The second line is about graphs here.'],
           'a figure written as JSON text goes into the bank as data: under its card line in cardFigs, on the question, and on the options')
     check(pipeline.to_bank(pipeline.to_claude(b)) == b and pipeline.to_claude(b)['card'][0]['fig'] == '' and pipeline.to_bank(fake_point('No graphs')) == pipeline.to_bank(pipeline.to_claude(pipeline.to_bank(fake_point('No graphs')))),
@@ -2111,6 +2149,7 @@ def main():
     feedback_tests(tmp, printed)
 
     figure_tests(repo)
+    summary_tests(repo)
 
     # ---------- Claude Code instead of the API ----------
     claude_code_tests(tmp, printed, api)
