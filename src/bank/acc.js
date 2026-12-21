@@ -4,6 +4,7 @@
 MADE_BANKS.acc = {
   "acc-people-start-business": {
     "title": "Why people start a business",
+    "summary": "Why people start a business, from being their own boss and earning a profit to using a skill or meeting a need, and why many have more than one reason.",
     "card": [
       "People start a business for different reasons. Many have more than one.",
       ["Independence", "being their own boss. The owner decides what to sell, when to work and how to run things."],
@@ -43,6 +44,7 @@ MADE_BANKS.acc = {
   },
   "acc-financing-new-business": {
     "title": "Financing a new business",
+    "summary": "What a new business needs before it can trade, the difference between internal and external finance, and what outside lenders and investors expect in return.",
     "card": [
       "A new business needs money and other resources before it can trade. It may need equipment, stock, a vehicle or a shop to rent.",
       [
@@ -77,6 +79,7 @@ MADE_BANKS.acc = {
   },
   "acc-small-businesses-succeed-or": {
     "title": "Why small businesses succeed or fail",
+    "summary": "Why many small businesses close in their first few years, and what good records, cash management, planning and market knowledge each do to help one last.",
     "card": [
       "Many small businesses close within their first few years. The reasons are often in how the owner runs the business, not only in bad luck.",
       "Good records show what the business earns, spends, owes and is owed. The owner can then see problems early and make decisions using facts.",
@@ -110,6 +113,7 @@ MADE_BANKS.acc = {
   },
   "acc-help-from-professionals": {
     "title": "Help from professionals",
+    "summary": "What accountants, business advisers and professional bodies each do for a business owner, and why the owner still makes the final decisions.",
     "card": [
       [
         "Accountant",
@@ -142,6 +146,7 @@ MADE_BANKS.acc = {
   },
   "acc-other-ways-invest": {
     "title": "Other ways to invest",
+    "summary": "The other places an owner could invest, such as a bank account, shares or property, and why a business must earn more than them to be worth its risk.",
     "card": [
       "An owner who puts money into a business could have invested it elsewhere. Common choices are a bank account, shares or property.",
       ["Bank", "savings in a bank earn interest. The return is usually low, but the risk is usually low too."],
@@ -178,6 +183,7 @@ MADE_BANKS.acc = {
   },
   "acc-types-business-ownership": {
     "title": "Types of business ownership",
+    "summary": "How sole traders, partnerships and companies differ in who owns them, who is liable for their debts and who pays tax on the profit.",
     "card": [
       [
         "Sole trader",
@@ -220,6 +226,7 @@ MADE_BANKS.acc = {
   },
   "acc-accounting": {
     "title": "What accounting is",
+    "summary": "What accounting is, and what happens at each of its stages: recording, reporting, analysing and advising on financial information.",
     "card": [
       "Accounting is the process of recording, reporting, analysing and advising on financial information. Owners use it to make decisions about their business.",
       [
@@ -254,6 +261,7 @@ MADE_BANKS.acc = {
   },
   "acc-assets-liabilities-owner-s": {
     "title": "Assets, liabilities and owner's equity",
+    "summary": "What assets, liabilities and owner's equity are, and how they fit together in the accounting equation, with a worked example.",
     "card": [
       [
         "Asset",
@@ -291,6 +299,7 @@ MADE_BANKS.acc = {
   },
   "acc-revenue-expenses": {
     "title": "Revenue and expenses",
+    "summary": "How revenue increases owner's equity and expenses decrease it, when revenue counts as earned, and why the owner's own money in or out is neither.",
     "card": [
       [
         "Revenue",
@@ -330,6 +339,7 @@ MADE_BANKS.acc = {
   },
   "acc-current-non-current-items": {
     "title": "Current and non-current items",
+    "summary": "How to sort assets and liabilities as current or non-current by whether they will be used, received or paid within 12 months of the report.",
     "card": [
       [
         "Current",
@@ -369,6 +379,7 @@ MADE_BANKS.acc = {
   },
   "acc-setting-price": {
     "title": "Setting a price",
+    "summary": "How to set a price from the recommended retail price, a percentage mark-up on cost, or the number of sales needed to cover costs, and how to work out each.",
     "card": [
       [
         "Recommended retail price",
@@ -401,6 +412,7 @@ MADE_BANKS.acc = {
   },
   "acc-ethics-accounting": {
     "title": "Ethics in accounting",
+    "summary": "What ethics means in accounting: recording transactions honestly, keeping financial information private, and weighing a decision's effects on people and the environment as well as profit.",
     "card": [
       "Ethics are the standards of right and wrong that guide how people act. In accounting, owners and accountants are expected to act ethically when they handle financial information.",
       [
@@ -443,6 +455,7 @@ MADE_BANKS.acc = {
   },
   "acc-entity-assumption": {
     "title": "Assumptions and qualitative characteristics",
+    "summary": "The accounting entity and going concern assumptions, and the qualities of relevance and faithful representation that make accounting information useful and true.",
     "card": [
       [
         "Accounting entity",
@@ -488,6 +501,7 @@ MADE_BANKS.acc = {
   },
   "acc-source-documents": {
     "title": "Source documents",
+    "summary": "What a source document is and why every entry needs one, with receipts, invoices, cheque butts and bank statements as examples.",
     "card": [
       "A source document is the first record of a transaction. It proves the transaction happened and gives the details to record, such as the date, amount and who was involved.",
       [
@@ -520,6 +534,7 @@ MADE_BANKS.acc = {
   },
   "acc-cash-credit-transactions": {
     "title": "Cash and credit transactions",
+    "summary": "The difference between cash and credit transactions, and how credit creates accounts receivable when a business sells and accounts payable when it buys.",
     "card": [
       [
         "Cash transaction",
@@ -559,6 +574,7 @@ MADE_BANKS.acc = {
   },
   "acc-accounting-equation": {
     "title": "The accounting equation",
+    "summary": "What assets, liabilities and owner's equity are, and how the twofold effect of every transaction keeps the accounting equation in balance.",
     "card": [
       [
         "Assets",
@@ -593,6 +609,7 @@ MADE_BANKS.acc = {
   },
   "acc-cash-receipts-cash-payments": {
     "title": "Special journals",
+    "summary": "What a special journal is, and which transactions and source documents go in the sales, purchases, cash receipts and cash payments journals.",
     "card": [
       "A journal is the book of original entry, where each transaction is first recorded. A special journal lists only one kind of transaction, in date order, so similar entries sit together.",
       [
@@ -635,6 +652,7 @@ MADE_BANKS.acc = {
   },
   "acc-internal-controls": {
     "title": "Internal controls",
+    "summary": "How internal controls such as separating duties, banking cash daily and checking records against bank statements protect a business's assets and records.",
     "card": [
       "Internal controls are steps a business sets up to protect its assets and records. They help prevent theft, fraud and honest mistakes, and they help catch problems early.",
       [
@@ -677,6 +695,7 @@ MADE_BANKS.acc = {
   },
   "acc-profit-cash-basis": {
     "title": "The income statement",
+    "summary": "What an income statement reports, how net profit or net loss is found from revenue and expenses, and what the statement leaves out.",
     "card": [
       "An income statement reports the revenue and expenses of a business for a period of time, such as a month or a year.",
       "Revenue is the income earned from the services the business provides. Expenses are the costs of running the business in that period, such as wages and rent.",
@@ -700,6 +719,7 @@ MADE_BANKS.acc = {
   },
   "acc-cash-profit": {
     "title": "Cash and profit",
+    "summary": "Why profit and cash can differ when revenue is earned before it is paid, and how a profitable business can still run short of cash.",
     "card": [
       [
         "Profit",
@@ -739,6 +759,7 @@ MADE_BANKS.acc = {
   },
   "acc-measuring-performance": {
     "title": "Measuring performance",
+    "summary": "How financial and non-financial indicators measure a business's performance, how graphs show them over time, and why using both gives a fuller view.",
     "card": [
       ["Financial indicator", "a measure in dollars, such as net profit, revenue or expenses."],
       [
@@ -770,6 +791,7 @@ MADE_BANKS.acc = {
   },
   "acc-characteristics-trading-business": {
     "title": "Characteristics of a trading business",
+    "summary": "What a trading business is, and how it differs from a manufacturer and a service business in the way it earns its income.",
     "card": [
       "A trading business buys finished goods and resells them at a higher price. It does not make the goods itself.",
       [
@@ -812,6 +834,7 @@ MADE_BANKS.acc = {
   },
   "acc-inventory": {
     "title": "What inventory is",
+    "summary": "What inventory is, why it is a current asset, which items a business uses but does not count as inventory, and why it is usually the largest current asset.",
     "card": [
       "Inventory is the goods a trading business buys so that it can sell them for a profit. It is also called stock.",
       "Inventory is a current asset, because the business expects to sell it within the next 12 months.",
@@ -845,6 +868,7 @@ MADE_BANKS.acc = {
   },
   "acc-cost-price-inventory": {
     "title": "The cost price of inventory",
+    "summary": "What goes into the cost price of inventory, such as freight in, and why GST and costs after the goods are ready for sale are left out.",
     "card": [
       "Inventory is recorded at its cost price. This is what the business paid to buy the goods and get them ready for sale.",
       "Costs of getting the goods ready for sale are added to the invoice price. Freight in, which is the cost of delivering the goods to the business, is one example.",
@@ -873,6 +897,7 @@ MADE_BANKS.acc = {
   },
   "acc-perpetual-inventory-records": {
     "title": "Perpetual inventory records",
+    "summary": "How a perpetual inventory system updates an inventory card at every purchase, sale and return, and how the balances are checked against a stock count.",
     "card": [
       "A perpetual inventory system keeps an inventory card for each item the business stocks. The card shows the quantity and cost of that item on hand.",
       "The card is updated every time there is a purchase, a sale or a return. Each change is recorded when it happens, not at the end of the period.",
@@ -906,6 +931,7 @@ MADE_BANKS.acc = {
   },
   "acc-first-first-out-method": {
     "title": "The first in, first out method",
+    "summary": "How the first in, first out method costs inventory bought at different prices, with a worked example of cost of sales and the stock left on hand.",
     "card": [
       "First in, first out (FIFO) is a way to cost inventory when the same item is bought at different prices. It assumes the oldest stock is sold first.",
       "So when a sale is made, the cost of sales uses the earliest purchase prices still on hand. Cost of sales is the cost of the goods sold.",
@@ -939,6 +965,7 @@ MADE_BANKS.acc = {
   },
   "acc-identified-cost-method": {
     "title": "The identified cost method",
+    "summary": "How the identified cost method values each item sold, with a worked example of two used cars, and why it suits cars and jewellery but not bags of rice.",
     "card": [
       "The identified cost method tracks each item of inventory at its own cost. When an item is sold, the cost of sales is the actual cost of that exact item.",
       "It works when each item can be told apart from the others, for example by a serial number. Cars, boats and pieces of jewellery are like this.",
@@ -972,6 +999,7 @@ MADE_BANKS.acc = {
   },
   "acc-other-inventory-movements": {
     "title": "Other inventory movements",
+    "summary": "How returns, the owner taking goods for private use, and stock used for advertising change the inventory card even when no sale is made.",
     "card": [
       "Inventory is not only bought and sold. Some other events also change the units and value on the inventory card.",
       [
@@ -1006,6 +1034,7 @@ MADE_BANKS.acc = {
   },
   "acc-stocktakes-inventory-losses": {
     "title": "Stocktakes and inventory losses",
+    "summary": "What a stocktake is, what causes an inventory loss or gain when the count differs from the records, and why the records are adjusted to the count.",
     "card": [
       "A stocktake is a physical count of the inventory a business has on hand. The count is compared with the quantity shown in the inventory records.",
       [
@@ -1045,6 +1074,7 @@ MADE_BANKS.acc = {
   },
   "acc-cost-sales-gross-profit": {
     "title": "Cost of sales and gross profit",
+    "summary": "What sales revenue, cost of sales and gross profit mean, and in which reports unsold inventory and cash paid for inventory appear.",
     "card": [
       ["Sales revenue", "the amount earned from selling goods to customers."],
       ["Cost of sales", "the cost to the business of the goods it sold, not of all goods it bought."],
@@ -1073,6 +1103,7 @@ MADE_BANKS.acc = {
   },
   "acc-inventory-management": {
     "title": "Inventory management",
+    "summary": "Why holding inventory has costs, and how regular counts, set stock levels, rotating stock, stocking goods that sell together and strong controls help manage it.",
     "card": [
       "Holding inventory ties up cash, and stock can go missing or go out of date. Good management reduces these problems.",
       "Regular counts compare stock on the shelves with the records, so losses are found early. Setting expected levels shows when to reorder and warns of too much or too little stock.",
@@ -1106,6 +1137,7 @@ MADE_BANKS.acc = {
   },
   "acc-credit-sales-accounts-receivable": {
     "title": "Credit sales and accounts receivable",
+    "summary": "How a credit sale counts as revenue on the day and creates accounts receivable, and what happens to the asset when the customer pays.",
     "card": [
       "A credit sale is when a business gives goods to a customer now and the customer agrees to pay later. No cash is received on the day of the sale.",
       "The amount the customer owes is called accounts receivable. It is an asset, because the business expects to receive money from it.",
@@ -1139,6 +1171,7 @@ MADE_BANKS.acc = {
   },
   "acc-credit-purchases-accounts-payable": {
     "title": "Credit purchases and accounts payable",
+    "summary": "How a credit purchase of inventory creates accounts payable, a liability, and what happens to cash and the debt when the supplier is paid.",
     "card": [
       "A credit purchase is when a business takes goods now and agrees to pay the supplier later. No cash leaves the business on the day of the purchase.",
       [
@@ -1175,6 +1208,7 @@ MADE_BANKS.acc = {
   },
   "acc-returns-bad-debts-discounts": {
     "title": "Returns, bad debts and discounts",
+    "summary": "How sales returns, purchase returns, bad debts and discounts for paying early each change what is owed between a business, its customers and its suppliers.",
     "card": [
       [
         "Sales return",
@@ -1215,6 +1249,7 @@ MADE_BANKS.acc = {
   },
   "acc-receivables-payables-reports": {
     "title": "Receivables and payables in the reports",
+    "summary": "Where accounts receivable and payable, credit transactions, bad debts and discounts appear in the balance sheet, the cash flow statement and the income statement.",
     "card": [
       "The balance sheet shows what a business owns and owes on one date. Accounts receivable are a current asset, and accounts payable are a current liability.",
       "The cash flow statement shows cash that actually moved in and out. A credit sale or credit purchase appears only when the cash is received or paid.",
@@ -1248,6 +1283,7 @@ MADE_BANKS.acc = {
   },
   "acc-managing-accounts-receivable": {
     "title": "Managing accounts receivable",
+    "summary": "How a business gets customers to pay on time, with credit checks, clear terms, prompt invoices, an ageing list and spreadsheets to compare options.",
     "card": [
       "Accounts receivable are amounts customers owe the business. A business manages them so customers pay on time and cash does not run short.",
       [
@@ -1287,6 +1323,7 @@ MADE_BANKS.acc = {
   },
   "acc-managing-accounts-payable": {
     "title": "Managing accounts payable",
+    "summary": "What credit terms such as net 30 mean, and what a business gains or loses by paying a supplier late, early, or on or just before the due date.",
     "card": [
       "Managing accounts payable means choosing when to pay each supplier. Suppliers set credit terms, such as 'net 30', which means pay within 30 days of the invoice date.",
       "Paying within the terms keeps a good credit record. Suppliers are then more willing to sell on credit again, and they may offer better terms.",
@@ -1320,6 +1357,7 @@ MADE_BANKS.acc = {
   },
   "acc-non-financial-factors-credit": {
     "title": "Non-financial factors in credit",
+    "summary": "What customer goodwill, supplier reliability and reputation are, with examples of how each can change a credit decision that the numbers alone would make.",
     "card": [
       "Credit decisions use numbers, such as the amount owed and the days to pay. They also use non-financial factors, which are things that cannot be measured in dollars straight away.",
       [
@@ -1362,6 +1400,7 @@ MADE_BANKS.acc = {
   },
   "acc-cost-non-current-asset": {
     "title": "Valuing a non-current asset",
+    "summary": "How a non-current asset is recorded at its purchase price plus every cost to get it ready for use, and which running costs are left out.",
     "card": [
       "A non-current asset is something a business owns and expects to use for more than one year, such as a machine, a vehicle or a shop fitout.",
       "It is recorded at its cost. Cost is the purchase price plus every other amount paid to get the asset ready for use.",
@@ -1390,6 +1429,7 @@ MADE_BANKS.acc = {
   },
   "acc-depreciation": {
     "title": "Depreciation",
+    "summary": "What depreciation is, why assets lose value through wear and obsolescence, and how depreciation matches an asset's cost to the years it helps earn revenue.",
     "card": [
       "A non-current asset, such as a delivery van, is used by a business for more than one year. It helps earn revenue over many years.",
       "Depreciation spreads the cost of the asset as an expense over its useful life. Useful life is the time the business expects to use the asset.",
@@ -1423,6 +1463,7 @@ MADE_BANKS.acc = {
   },
   "acc-straight-line-depreciation": {
     "title": "Straight-line depreciation",
+    "summary": "How to work out straight-line depreciation from an asset's cost, residual value and useful life, with a worked example.",
     "card": [
       "Straight-line depreciation charges the same amount of depreciation expense in every year of an asset's useful life.",
       "Residual value is the amount the business expects the asset to be worth at the end of its useful life. The depreciable amount is cost less residual value.",
@@ -1446,6 +1487,7 @@ MADE_BANKS.acc = {
   },
   "acc-reducing-balance-depreciation": {
     "title": "Reducing balance depreciation",
+    "summary": "How reducing balance depreciation applies a fixed rate to a falling carrying amount each year, so the expense is largest in the first year.",
     "card": [
       "Reducing balance depreciation charges a fixed percentage each year. The percentage is applied to the asset's carrying amount at the start of that year.",
       "Depreciation expense = carrying amount at start of year × depreciation rate. The rate stays the same, but the carrying amount falls each year.",
@@ -1474,6 +1516,7 @@ MADE_BANKS.acc = {
   },
   "acc-choosing-depreciation-method": {
     "title": "Choosing a depreciation method",
+    "summary": "How to choose between straight-line and reducing balance depreciation by matching the method to when an asset does most of its work or loses most value.",
     "card": [
       "A business picks the depreciation method that best matches how an asset gives its benefit over its life. The choice changes how much expense is recorded each year.",
       [
@@ -1513,6 +1556,7 @@ MADE_BANKS.acc = {
   },
   "acc-carrying-amount": {
     "title": "Carrying amount",
+    "summary": "What accumulated depreciation and carrying amount are, how to work out the carrying amount, and which reports show depreciation and the carrying amount.",
     "card": [
       "Accumulated depreciation is the total depreciation charged on an asset since it was bought. It grows each year the asset is used.",
       "Carrying amount = cost less accumulated depreciation. It is the part of the asset's cost not yet written off as an expense.",
@@ -1546,6 +1590,7 @@ MADE_BANKS.acc = {
   },
   "acc-accounting-decisions-assets": {
     "title": "Managing non-current assets",
+    "summary": "What an asset register records about each non-current asset, and how it helps a business find, maintain, insure and replace its assets.",
     "card": [
       "A business may own many non-current assets, such as vehicles, machines and shop fittings. It needs a record of each one.",
       ["Asset register", "a list that records each asset's cost, date of purchase, location and depreciation."],
@@ -1579,6 +1624,7 @@ MADE_BANKS.acc = {
   },
   "acc-qualitative-characteristics": {
     "title": "Qualitative characteristics",
+    "summary": "The two fundamental qualitative characteristics, relevance and faithful representation, and the four that make information better: comparability, verifiability, timeliness and understandability.",
     "card": [
       "Qualitative characteristics describe what makes financial information useful. Two are fundamental: information must be relevant and a faithful representation.",
       [
@@ -1608,6 +1654,7 @@ MADE_BANKS.acc = {
   },
   "acc-assumptions-accounting": {
     "title": "Assumptions of accounting",
+    "summary": "The entity, going concern, period, accrual basis and monetary unit assumptions, and how each decides what is recorded and when.",
     "card": [
       "The entity assumption treats the business as separate from its owner. Only the business's transactions are recorded, not the owner's personal ones.",
       "The going concern assumption treats the business as continuing to operate into the foreseeable future, rather than being about to close down.",
@@ -1636,6 +1683,7 @@ MADE_BANKS.acc = {
   },
   "acc-elements-financial-reports": {
     "title": "Elements of financial reports",
+    "summary": "How assets, liabilities, owner's equity, revenue and expenses are defined, how current and non-current items differ, and why buying equipment is not an expense.",
     "card": [
       "An asset is a resource the business controls that is expected to bring future economic benefits, such as cash or equipment. A liability is a present obligation to give up economic benefits, such as a loan or accounts payable.",
       "Assets and liabilities are current if expected to be used, sold or paid within 12 months, and non-current if longer. Owner's equity is the owner's claim: assets minus liabilities.",
@@ -1670,6 +1718,7 @@ MADE_BANKS.acc = {
   },
   "acc-ethical-considerations": {
     "title": "Ethical considerations",
+    "summary": "How ethics goes beyond what the law allows, with examples from reporting truthfully, paying staff and suppliers fairly, and a business's effects through waste, pollution and jobs.",
     "card": [
       "Ethics is about what is right and fair, not only what the law allows. Business owners and accountants make decisions that affect many people.",
       [
@@ -1707,6 +1756,7 @@ MADE_BANKS.acc = {
   },
   "acc-double-entry-accounting": {
     "title": "Double entry accounting",
+    "summary": "How double entry records each transaction with debits and credits of equal total, including entries with more than two parts, and why this keeps the ledger in balance.",
     "card": [
       "Every transaction affects at least two accounts. A business records each one with at least one debit and at least one credit.",
       "The total of the debits must equal the total of the credits for every transaction. The two sides are always equal in value.",
@@ -1740,6 +1790,7 @@ MADE_BANKS.acc = {
   },
   "acc-debit-credit-rules": {
     "title": "Debit and credit rules",
+    "summary": "Which accounts a debit increases and which a credit increases, with entries for a cash sale and for paying wages as examples.",
     "card": [
       "Every account has a debit side (left) and a credit side (right). Whether a debit raises or lowers an account depends on the type of account.",
       ["Debit increases", "assets and expenses. A credit decreases them."],
@@ -1773,6 +1824,7 @@ MADE_BANKS.acc = {
   },
   "acc-general-journal": {
     "title": "The general journal",
+    "summary": "How the general journal records each transaction first, in date order, including drawings, stock used for advertising and corrections, before it is posted to the ledger.",
     "card": [
       "The general journal is the book of original entry: each transaction is recorded here first, in date order, before it is posted to the ledger. Each entry shows the date, the accounts debited and credited, the amounts and a short narration.",
       "In Unit 3, every transaction is recorded in the general journal. This includes cash and credit sales and purchases, returns, drawings, stock used for advertising, assets the owner contributes and corrections.",
@@ -1806,6 +1858,7 @@ MADE_BANKS.acc = {
   },
   "acc-special-journals-ledger": {
     "title": "The general ledger",
+    "summary": "What the general ledger is, how journal entries are posted to its T accounts, and how each account is balanced and carried into the next period.",
     "card": [
       "The general ledger is the book that holds a separate account for each item, such as Cash at Bank, Inventory, Sales or Rent Expense. Each account is drawn as a T, with debits on the left and credits on the right.",
       "Posting means copying each line of a journal entry into the ledger. The debit goes to the left side of one account and the credit goes to the right side of another. The journal is where the entry is first recorded.",
@@ -1834,6 +1887,7 @@ MADE_BANKS.acc = {
   },
   "acc-recording-gst": {
     "title": "Recording GST",
+    "summary": "How GST collected on sales and GST paid on purchases are recorded in the GST Clearing account, and what a credit or debit balance in it means.",
     "card": [
       "GST is a 10% tax added to most goods and services in Australia. A business collects it from customers and pays it on its own purchases.",
       [
@@ -1873,6 +1927,7 @@ MADE_BANKS.acc = {
   },
   "acc-trial-balance": {
     "title": "The trial balance",
+    "summary": "What a trial balance is, what unequal totals tell you, and the errors that equal totals cannot reveal.",
     "card": [
       "A trial balance is a list of every ledger account and its balance, taken at one date. Debit balances go in one column and credit balances in the other.",
       "Each column is added up. If every transaction was recorded with equal debits and credits, the two totals are the same.",
@@ -1906,6 +1961,7 @@ MADE_BANKS.acc = {
   },
   "acc-inventory-ledger": {
     "title": "Inventory in the ledger",
+    "summary": "How the Inventory account in the ledger and the inventory cards record the same stock, why their totals must agree, and how a stock loss changes both.",
     "card": [
       "With a perpetual system, the Inventory account in the ledger is updated with every purchase and sale. The balance shows the cost of stock that should be on hand.",
       "An inventory card backs up the ledger. There is one card for each item, showing units and cost in, out and on hand. FIFO or identified cost is used to value each sale.",
@@ -1939,6 +1995,7 @@ MADE_BANKS.acc = {
   },
   "acc-product-period-costs": {
     "title": "Product and period costs",
+    "summary": "The difference between product costs, which go into inventory until the goods are sold, and period costs, which are expensed as they occur, including freight in and freight out.",
     "card": [
       [
         "Product cost",
@@ -1973,6 +2030,7 @@ MADE_BANKS.acc = {
   },
   "acc-lower-cost-net-realisable": {
     "title": "Lower of cost and net realisable value",
+    "summary": "How inventory is reported at the lower of cost and net realisable value, how NRV is worked out, and how a write-down is recorded.",
     "card": [
       "Inventory is reported at the lower of its cost and its net realisable value (NRV). This stops inventory being shown at more than the business can expect to recover.",
       [
@@ -2009,6 +2067,7 @@ MADE_BANKS.acc = {
   },
   "acc-allowance-doubtful-debts": {
     "title": "Allowance for doubtful debts",
+    "summary": "How a business estimates the debts it will not collect, records doubtful debts expense and the allowance for doubtful debts, and shows net accounts receivable.",
     "card": [
       "Some customers who buy on credit will not pay. At the end of the period, the business estimates how much of its accounts receivable will not be collected.",
       "The estimate is recorded as an expense, called doubtful debts expense. This matches the cost to the period in which the credit sales were made.",
@@ -2042,6 +2101,7 @@ MADE_BANKS.acc = {
   },
   "acc-writing-off-bad-debts": {
     "title": "Writing off bad debts",
+    "summary": "How a bad debt is written off against the allowance for doubtful debts, why it is not a new expense, and why net receivables stay the same.",
     "card": [
       "In the next period, a customer may be known to be unable to pay. The business then writes off that debt as a bad debt, using the allowance for doubtful debts made at the end of the last period.",
       "The write-off debits Allowance for doubtful debts and credits Accounts receivable (and the customer's account).",
@@ -2075,6 +2135,7 @@ MADE_BANKS.acc = {
   },
   "acc-turnover-indicators": {
     "title": "Turnover indicators",
+    "summary": "What inventory, receivables and payables turnover each measure in days, and which results a business wants for stock, customers and suppliers.",
     "card": [
       [
         "Inventory turnover",
@@ -2117,6 +2178,7 @@ MADE_BANKS.acc = {
   },
   "acc-managing-inventory-credit": {
     "title": "Managing inventory and credit",
+    "summary": "How internal controls, non-financial information, and strategies for credit terms and stock control help a business manage its inventory and the credit it gives customers.",
     "card": [
       "Internal controls are checks that protect assets and keep records reliable. Examples are regular stocktakes, separate people for ordering and receiving stock, and credit checks on new customers.",
       "Non-financial information is not measured in dollars. Examples are customer complaints, late deliveries, stock damaged in storage and how long customers wait for service. It can show problems that the financial reports do not.",
@@ -2150,6 +2212,7 @@ MADE_BANKS.acc = {
   },
   "acc-balancing-ledger": {
     "title": "Balancing the ledger",
+    "summary": "How to balance a ledger account at the end of the period with Balance c/d and Balance b/d, and the normal balance for assets, liabilities and owner's equity.",
     "card": [
       "At the end of the period, each asset, liability and owner's equity account in the general ledger is balanced. This means finding the difference between the debit side and the credit side.",
       "Add up both sides. Put the difference on the smaller side as the balancing figure, so both totals are equal. Label it Balance c/d (carried down).",
@@ -2183,6 +2246,7 @@ MADE_BANKS.acc = {
   },
   "acc-closing-entries": {
     "title": "Closing entries",
+    "summary": "Why revenue and expense accounts are temporary, and the closing entries for them, for a profit and for drawings, using the Profit and Loss Summary and Capital accounts.",
     "card": [
       "Revenue and expense accounts are temporary. At the end of the period they are closed, so each starts the next period at zero.",
       "Each revenue account is debited and each expense account is credited, for its balance. The matching entries go to the Profit and Loss Summary account.",
@@ -2216,6 +2280,7 @@ MADE_BANKS.acc = {
   },
   "acc-balance-sheet": {
     "title": "The balance sheet",
+    "summary": "What the balance sheet reports at one date, and how its assets and liabilities are split into current and non-current, including a loan repaid in instalments.",
     "card": [
       "The balance sheet reports assets, liabilities and owner's equity at one date, not over a period. Assets equal liabilities plus owner's equity.",
       ["Current", "expected to be used, sold or paid within 12 months, such as cash, inventory and accounts payable."],
@@ -2249,6 +2314,7 @@ MADE_BANKS.acc = {
   },
   "acc-classifying-cash-flows": {
     "title": "Classifying cash flows",
+    "summary": "How to sort cash flows into operating, investing and financing activities by what the cash was for, including interest paid and loan repayments.",
     "card": [
       [
         "Operating",
@@ -2286,6 +2352,7 @@ MADE_BANKS.acc = {
   },
   "acc-cash-profit-compared": {
     "title": "Cash and profit compared",
+    "summary": "Why profit and cash differ under accrual accounting, through credit sales, inventory purchases and depreciation, so a profitable business can still be short of cash.",
     "card": [
       [
         "Profit",
@@ -2322,6 +2389,7 @@ MADE_BANKS.acc = {
   },
   "acc-buying-non-current-asset": {
     "title": "Buying a non-current asset",
+    "summary": "How a non-current asset is recorded at cost, and how buying it with cash differs from buying it with a loan.",
     "card": [
       "A non-current asset is something a business owns and expects to use for more than one year, such as a van or a machine.",
       "It is recorded at cost. Cost is the price paid plus any amount needed to get the asset ready for use, such as delivery and installation.",
@@ -2356,6 +2424,7 @@ MADE_BANKS.acc = {
   },
   "acc-depreciation-adjustments": {
     "title": "Depreciation adjustments",
+    "summary": "How the end of period adjusting entry for depreciation is recorded, with the straight-line and reducing balance formulas and the role of accumulated depreciation.",
     "card": [
       "Depreciation spreads the cost of a non-current asset over its useful life. At the end of each period, an adjusting entry records that period's share.",
       [
@@ -2390,6 +2459,7 @@ MADE_BANKS.acc = {
   },
   "acc-depreciation-methods-compared": {
     "title": "Depreciation methods compared",
+    "summary": "How straight-line and reducing balance depreciation differ year by year, how each affects profit and carrying amount, and when both give the same total depreciation.",
     "card": [
       [
         "Straight-line",
@@ -2429,6 +2499,7 @@ MADE_BANKS.acc = {
   },
   "acc-disposing-non-current-asset": {
     "title": "Disposing of a non-current asset",
+    "summary": "How to find a gain or loss on disposal by comparing the sale price with the carrying amount, and the steps to record the sale, including GST.",
     "card": [
       "Carrying amount = cost - accumulated depreciation. When a business sells an asset, it compares the sale price with the carrying amount.",
       "If the asset sells for more than its carrying amount, the difference is a gain on disposal, which is revenue. If it sells for less, the difference is a loss on disposal, which is an expense.",
@@ -2462,6 +2533,7 @@ MADE_BANKS.acc = {
   },
   "acc-adjustments-are-made": {
     "title": "Why adjustments are made",
+    "summary": "Why balance day adjustments are made, so revenue and expenses are matched to the period they relate to, and profit, assets and liabilities are reported correctly.",
     "card": [
       "A business reports its profit for a set period, such as a year. Revenue and expenses must be matched to the period they relate to.",
       "Cash does not always move in the same period as the revenue or expense. A bill may be paid early, or paid late, or money may arrive after the work is done.",
@@ -2495,6 +2567,7 @@ MADE_BANKS.acc = {
   },
   "acc-prepaid-expenses": {
     "title": "Prepaid expenses",
+    "summary": "How a prepaid expense is recorded as an asset when paid, and how the part used up is moved to an expense on balance day.",
     "card": [
       "A prepaid expense is an expense paid in cash before the business has used it. Insurance paid for the next 12 months is an example.",
       "When the payment is made, the unused part is recorded as an asset, Prepaid insurance. The business has paid for a benefit it will receive later.",
@@ -2528,6 +2601,7 @@ MADE_BANKS.acc = {
   },
   "acc-accrued-expenses": {
     "title": "Accrued expenses",
+    "summary": "How an expense incurred but not yet paid is recorded on balance day with a liability, and how the payment in the next period clears it.",
     "card": [
       "An accrued expense is an expense that has been used or incurred in the period but has not yet been paid. Wages owing at balance day is a common example.",
       "On balance day, the business records the expense, which reduces profit for the period. It also records a liability, such as accrued wages, for the amount owing.",
@@ -2561,6 +2635,7 @@ MADE_BANKS.acc = {
   },
   "acc-accrued-revenue": {
     "title": "Accrued revenue",
+    "summary": "How revenue earned but not yet received is recorded on balance day as an asset, and how the cash arriving in the next period clears it.",
     "card": [
       "Accrued revenue is revenue a business has earned by balance day but has not yet received in cash. The service has been done, but the money has not arrived.",
       "On balance day, record the revenue in the period it was earned. Debit Accrued revenue, a current asset account, and credit the revenue account.",
@@ -2594,6 +2669,7 @@ MADE_BANKS.acc = {
   },
   "acc-unearned-revenue": {
     "title": "Unearned revenue",
+    "summary": "Why cash received before goods or services are provided is a liability, and how the earned part moves to revenue on balance day.",
     "card": [
       "Unearned revenue is money received before the business has provided the goods or services. The business has the cash, but it has not yet earned the revenue.",
       "The business owes the customer the goods or services, or a refund. So the amount is recorded as a liability, not as revenue.",
@@ -2627,6 +2703,7 @@ MADE_BANKS.acc = {
   },
   "acc-adjusted-trial-balance": {
     "title": "The adjusted trial balance",
+    "summary": "What the adjusted trial balance shows after balance day adjustments are posted, why its columns should still be equal, and how its balances feed the reports.",
     "card": [
       "A trial balance lists every ledger account balance in a debit column and a credit column. If the records are correct, the totals are equal, but equal totals do not prove there are no errors.",
       "An adjusted trial balance is prepared after the balance day adjustments have been posted to the ledger. It shows each account's balance once the adjustments are included.",
@@ -2660,6 +2737,7 @@ MADE_BANKS.acc = {
   },
   "acc-businesses-budget": {
     "title": "Why businesses budget",
+    "summary": "What a budget is, and how it turns goals into targets, warns of a cash shortfall in time to act, and is compared with actual results after the period.",
     "card": [
       "A budget is a plan that states expected figures for a future period, such as the next quarter or year. It turns the owner's goals into numbers.",
       "Budgets set targets. Managers and staff can aim for a sales figure or a limit on spending, and they know what is expected of them.",
@@ -2693,6 +2771,7 @@ MADE_BANKS.acc = {
   },
   "acc-budgeted-cash-flow-statement": {
     "title": "The budgeted cash flow statement",
+    "summary": "How a budgeted cash flow statement estimates cash in and out by operating, investing and financing activities, and how its closing balance warns of a shortfall.",
     "card": [
       "A budgeted cash flow statement estimates the cash a business will receive and pay out in a future period. It counts cash only, so a credit sale appears when the customer pays, even though it counts towards profit when the sale is made.",
       "Cash flows are grouped by activity. Operating activities are day-to-day trading, such as cash from customers and payments to suppliers and for wages.",
@@ -2726,6 +2805,7 @@ MADE_BANKS.acc = {
   },
   "acc-budgeted-income-statement": {
     "title": "The budgeted income statement",
+    "summary": "How a budgeted income statement estimates profit on the accrual basis, and which cash items, such as buying equipment, are not income statement items.",
     "card": [
       "A budgeted income statement estimates a business's revenue and expenses for the coming period. The difference is the budgeted profit or loss.",
       "It is built on the accrual basis. Revenue is counted in the period it is earned, and expenses in the period they are incurred, whether or not cash changes hands.",
@@ -2759,6 +2839,7 @@ MADE_BANKS.acc = {
   },
   "acc-budgeted-balance-sheet": {
     "title": "The budgeted balance sheet",
+    "summary": "How a budgeted balance sheet is built from the last balance sheet and the other two budgets, and why the accounting equation must still hold.",
     "card": [
       "A budgeted balance sheet estimates the assets, liabilities and owner's equity a business expects to have on one date, the end of the coming period.",
       "It starts from the closing balances of the last actual balance sheet. The budgeted cash flow statement and budgeted income statement then show the changes to each item.",
@@ -2787,6 +2868,7 @@ MADE_BANKS.acc = {
   },
   "acc-variance-reports": {
     "title": "Variance reports",
+    "summary": "How a variance report compares budgeted and actual figures, how to tell a favourable variance from an unfavourable one, and what a manager does with them.",
     "card": [
       "A variance report compares budgeted figures with actual figures. The variance is the difference between them, shown in dollars and often as a percentage of the budget.",
       [
@@ -2826,6 +2908,7 @@ MADE_BANKS.acc = {
   },
   "acc-profitability": {
     "title": "Profitability",
+    "summary": "How profitability differs from profit, by comparing profit with sales, assets or the owner's investment, and why a larger profit can mean lower profitability.",
     "card": [
       "Profit is a dollar amount. Profitability asks how good that profit is, by comparing it with something else the business has or earns.",
       "Profit can be compared with sales, with the assets the business uses, and with the money the owner has put in.",
@@ -2859,6 +2942,7 @@ MADE_BANKS.acc = {
   },
   "acc-profitability-ratios": {
     "title": "Profitability ratios",
+    "summary": "How to calculate and read the gross profit margin, net profit margin, return on assets and return on owner's investment.",
     "card": [
       [
         "Gross profit margin",
@@ -2894,6 +2978,7 @@ MADE_BANKS.acc = {
   },
   "acc-liquidity": {
     "title": "Liquidity",
+    "summary": "What liquidity is, how to calculate the working capital ratio and quick asset ratio, and why the quick asset ratio leaves out inventory, prepaid expenses and the overdraft.",
     "card": [
       "Liquidity is a business's ability to pay its debts as they fall due. A business can be profitable and still run short of cash to pay bills on time.",
       [
@@ -2928,6 +3013,7 @@ MADE_BANKS.acc = {
   },
   "acc-efficiency-ratios": {
     "title": "Efficiency ratios",
+    "summary": "How to calculate and read asset turnover and the inventory, accounts receivable and accounts payable turnover ratios, and which way is better for each.",
     "card": [
       [
         "Asset turnover",
@@ -2973,6 +3059,7 @@ MADE_BANKS.acc = {
   },
   "acc-non-financial-information": {
     "title": "Non-financial information",
+    "summary": "Four kinds of non-financial information, such as customer satisfaction and staff turnover, how each is measured, and how they explain results and guide decisions.",
     "card": [
       "Non-financial information is information that is not measured in dollars in the financial reports. Four common examples are customer satisfaction, staff turnover, product quality and reputation.",
       "Customer satisfaction can be found from surveys, reviews and complaints. Staff turnover is the share of employees who leave in a period. Product quality can be tracked by the rate of returns or faults. Reputation is how the public views the business.",
@@ -3006,6 +3093,7 @@ MADE_BANKS.acc = {
   },
   "acc-comparing-performance": {
     "title": "Comparing performance",
+    "summary": "Three ways to compare a ratio, against past results, the budget and similar businesses, and how different methods, periods and one-off events can distort the comparison.",
     "card": [
       "A ratio on its own says little. A net profit margin of 8% is neither good nor bad until it is compared with something.",
       "Three useful comparisons are past results of the same business, the budget (what the business planned), and similar businesses in the same industry.",
@@ -3039,6 +3127,7 @@ MADE_BANKS.acc = {
   },
   "acc-strategies-improve-performance": {
     "title": "Strategies to improve performance",
+    "summary": "How changing prices or costs, managing inventory, collecting debts faster and selling idle assets each affect profit or cash, and what each one risks.",
     "card": [
       "A business can lift profit by raising prices or cutting costs. Higher prices raise revenue per sale, but customers may buy less. Lower costs raise profit if quality and sales hold up.",
       "Managing inventory means holding enough stock to meet sales and no more. Less stock ties up less cash and cuts storage costs and the risk of stock going out of date.",

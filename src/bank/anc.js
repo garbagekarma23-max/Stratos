@@ -4,6 +4,7 @@
 MADE_BANKS.anc = {
   "anc-setting-pompeii-herculaneum": {
     "title": "The setting of Pompeii and Herculaneum",
+    "summary": "Where Pompeii and Herculaneum lay on the Bay of Naples beside Vesuvius, how the two towns differed, and why the fertile soil drew farms close to the volcano.",
     "card": [
       "Pompeii and Herculaneum were Roman towns on the Bay of Naples, in Campania, on the west coast of Italy. Both lay close to Mount Vesuvius, a volcano.",
       [
@@ -40,6 +41,7 @@ MADE_BANKS.anc = {
   },
   "anc-eruption-ad-79": {
     "title": "The eruption of AD 79",
+    "summary": "How the eruption of Vesuvius in AD 79 buried Pompeii under pumice and ash and Herculaneum under pyroclastic flows, and how this shaped what survived in each town.",
     "card": [
       "Mount Vesuvius erupted in AD 79. The eruption lasted about two days and buried both Pompeii and Herculaneum.",
       [
@@ -79,6 +81,7 @@ MADE_BANKS.anc = {
   },
   "anc-pliny-younger-s-letters": {
     "title": "Pliny the Younger's letters",
+    "summary": "Who Pliny the Younger was, what his two letters to Tacitus describe, including his uncle's death, and the limits of the only surviving eyewitness written account.",
     "card": [
       "Pliny the Younger was a Roman writer and official. He was about 17 and at Misenum, across the Bay of Naples, when Vesuvius erupted in AD 79.",
       "Years later, the historian Tacitus asked him for an account. Pliny replied in two letters: one on the death of his uncle, Pliny the Elder, and one on his own experience.",
@@ -112,6 +115,7 @@ MADE_BANKS.anc = {
   },
   "anc-history-excavation": {
     "title": "The history of excavation",
+    "summary": "How digging at Herculaneum and Pompeii began as a hunt for treasure, and how Giuseppe Fiorelli's recording, layer by layer digging and plaster casts changed it.",
     "card": [
       "Digging at Herculaneum began in 1738 and at Pompeii in 1748, under the Bourbon rulers of Naples. The diggers wanted statues, paintings and other treasures for royal collections.",
       "These early digs were poorly recorded. Finds were often taken away from where they lay, so the evidence of how a room or house was used was lost.",
@@ -145,6 +149,7 @@ MADE_BANKS.anc = {
   },
   "anc-human-remains-as-evidence": {
     "title": "Human remains as evidence",
+    "summary": "What the skeletons found in Herculaneum's boat sheds reveal through bones, teeth and chemical tests about the health, diet and ages of ordinary people.",
     "card": [
       "In the 1980s and 1990s, archaeologists found hundreds of skeletons in the boat sheds at Herculaneum's shoreline. People had sheltered there from the eruption and were killed by the surge of hot gas and ash.",
       "Bones and teeth record a person's life. Age at death, height, injuries and signs of disease can be read from them.",
@@ -178,6 +183,7 @@ MADE_BANKS.anc = {
   },
   "anc-economy": {
     "title": "The economy",
+    "summary": "What Pompeii and Herculaneum made and sold, such as wine, garum and cloth, the shops, bakeries, fulleries and inns on their streets, and the evidence for their trade.",
     "card": [
       "Pompeii and Herculaneum were busy trading towns. Their people made and sold goods such as wine, garum and cloth.",
       "Garum was a fish sauce made in workshops. Pompeii was known for it, and it was sold beyond the town to other parts of the Roman world.",
@@ -211,6 +217,7 @@ MADE_BANKS.anc = {
   },
   "anc-social-structure": {
     "title": "Social structure",
+    "summary": "The ranks of society in Pompeii and Herculaneum: elite families, freedmen, slaves and women, and how a freed slave could rise to wealth and influence.",
     "card": [
       [
         "Elite families",
@@ -256,6 +263,7 @@ MADE_BANKS.anc = {
   },
   "anc-local-politics": {
     "title": "Local politics",
+    "summary": "How Pompeii's local officials were elected, what painted election notices on walls show historians, and what they cannot tell us.",
     "card": [
       "Pompeii and Herculaneum were Roman towns with their own local officials. Pompeii's magistrates included duoviri, who were the two senior officials, and aediles, who looked after public buildings, streets and markets.",
       "Candidates advertised on walls. Painted notices, called dipinti, were written in red or black paint on house fronts and tomb walls, often by professional sign writers.",
@@ -289,6 +297,7 @@ MADE_BANKS.anc = {
   },
   "anc-religion": {
     "title": "Religion in the towns",
+    "summary": "What the towns' temples to Roman gods, Pompeii's temple to the Egyptian goddess Isis, and the household shrines called lararia tell us about worship.",
     "card": [
       "Both towns had public temples to Roman gods. Pompeii had temples to gods such as Jupiter and Apollo, and Herculaneum had its own sacred area, which included Venus. Public worship took place at these temples.",
       "Pompeii also had a temple to Isis, an Egyptian goddess. Her cult shows that gods from outside Rome were worshipped alongside the Roman ones.",
@@ -325,6 +334,7 @@ MADE_BANKS.anc = {
   },
   "anc-houses-daily-life": {
     "title": "Houses and daily life",
+    "summary": "How houses such as the House of the Faun, with their wall paintings, mosaics and gardens, show their owners' wealth, and what graffiti record about everyday life.",
     "card": [
       "Houses in Pompeii and Herculaneum show how wealthy their owners were. The House of the Faun in Pompeii was one of the largest and richest homes in the town.",
       [
@@ -367,6 +377,7 @@ MADE_BANKS.anc = {
   },
   "anc-leisure": {
     "title": "Leisure",
+    "summary": "The public places of Pompeii and Herculaneum where people met for rest and entertainment, such as baths, theatres and Pompeii's amphitheatre.",
     "card": [
       "Pompeii and Herculaneum had public places where people met for rest and entertainment. These were centres of social life.",
       [
@@ -406,6 +417,7 @@ MADE_BANKS.anc = {
   },
   "anc-conserving-sites": {
     "title": "Conserving the sites",
+    "summary": "How weather, visitors, concrete repairs and poor upkeep have damaged Pompeii and Herculaneum, including the 2010 collapse of the House of the Gladiators, and what conservation needs.",
     "card": [
       "Pompeii and Herculaneum were buried in AD 79 and have been open to the weather since excavation. Rain, sun and plant growth slowly damage walls, paint and floors. Visitors' feet add wear too.",
       "Some past restorations did harm. Early repairs used materials such as concrete, which can trap water and damage the ancient fabric.",
@@ -439,6 +451,7 @@ MADE_BANKS.anc = {
   },
   "anc-tourism-sites": {
     "title": "Tourism and the sites",
+    "summary": "How ticket money pays for excavation, repair and local jobs at Pompeii and Herculaneum, the wear visitors cause, and the limits and paths managers use to protect the sites.",
     "card": [
       "Pompeii and Herculaneum attract millions of visitors each year. Pompeii is among the most visited sites in Italy.",
       [
@@ -478,6 +491,7 @@ MADE_BANKS.anc = {
   },
   "anc-changing-interpretations": {
     "title": "Changing interpretations",
+    "summary": "How new excavations and technology change views of Pompeii and Herculaneum, with the redating of the eruption and the use of scans and DNA as examples.",
     "card": [
       "What historians think about Pompeii and Herculaneum is not fixed. New excavations and new technology add evidence, and views change as a result.",
       "Example: for a long time the eruption was dated to 24 August AD 79, from medieval copies of a letter by Pliny the Younger. A charcoal inscription found at Pompeii in 2018 suggests a date later in the year, probably in October.",
@@ -511,6 +525,7 @@ MADE_BANKS.anc = {
   },
   "anc-geography-sparta": {
     "title": "The geography of Sparta",
+    "summary": "How Sparta's fertile Eurotas valley, its ring of mountains and its conquest of Messenia gave it food and protection, and a large territory to control.",
     "card": [
       "Sparta lay in Laconia, in the south of the Peloponnese. It sat in the valley of the Eurotas river, where the soil was fertile.",
       "Mountains ringed the valley: the Taygetus range to the west and the Parnon range to the east. They made Sparta hard to attack and cut it off from other regions.",
@@ -544,6 +559,7 @@ MADE_BANKS.anc = {
   },
   "anc-spartiates-perioikoi-helots": {
     "title": "Spartiates, perioikoi and helots",
+    "summary": "The three groups in Spartan society, the Spartiates, perioikoi and helots, and the work, freedom and rights of each.",
     "card": [
       [
         "Spartiates",
@@ -581,6 +597,7 @@ MADE_BANKS.anc = {
   },
   "anc-government-sparta": {
     "title": "The government of Sparta",
+    "summary": "How Sparta's government shared power among its two kings, the Gerousia, the five ephors and the assembly, and what each one did.",
     "card": [
       [
         "Two kings",
@@ -621,6 +638,7 @@ MADE_BANKS.anc = {
   },
   "anc-agoge": {
     "title": "The agoge",
+    "summary": "What the agoge was: the state training Spartan boys entered at about seven, its harsh conditions, and its aims of obedience, endurance and skill in fighting.",
     "card": [
       "The agoge was the state training system for Spartan boys. At about seven, a boy left his family and joined a group of boys in the care of the state.",
       "The training was harsh. Boys went with little food and clothing, and were punished for failing.",
@@ -654,6 +672,7 @@ MADE_BANKS.anc = {
   },
   "anc-women-sparta": {
     "title": "Women in Sparta",
+    "summary": "How Spartan women trained, owned land and ran households, and how the sources, mostly written by men from outside Sparta, compare their freedom with that of women in Athens.",
     "card": [
       "Spartan girls were encouraged to exercise. Ancient writers say they trained in running, wrestling and throwing, so that they would be strong and healthy.",
       "Spartan women could own land. Ancient writers say that over time women came to hold a large share of Spartan land, and they could pass property on to their children.",
@@ -687,6 +706,7 @@ MADE_BANKS.anc = {
   },
   "anc-spartan-army": {
     "title": "The Spartan army",
+    "summary": "How a hoplite was armed, how the phalanx worked, and why full-time training from boyhood gave Sparta better drill and discipline than most Greek armies.",
     "card": [
       [
         "Hoplite",
@@ -726,6 +746,7 @@ MADE_BANKS.anc = {
   },
   "anc-fear-helot-revolt": {
     "title": "Fear of helot revolt",
+    "summary": "Why Spartans feared a helot revolt, the Messenian revolts that gave the fear a basis, and how it helped shape military training and the harsh control of helots.",
     "card": [
       "Helots were the enslaved workers who farmed the land for Spartan citizens. Most were Laconian or Messenian Greeks, and they greatly outnumbered the Spartans.",
       "Spartans lived with the fear that helots would rise in revolt. A large Messenian revolt in the 600s BC and another around 465 BC showed that the fear had a real basis.",
@@ -759,6 +780,7 @@ MADE_BANKS.anc = {
   },
   "anc-religion-festivals": {
     "title": "Religion and festivals",
+    "summary": "How religion shaped Spartan life through festivals such as the Karneia and the Hyakinthia, and why Sparta sometimes delayed going to war to finish them.",
     "card": [
       "Religion was part of daily life in Sparta. The state held many festivals in honour of the gods, and Spartans took part as a duty to them.",
       [
@@ -798,6 +820,7 @@ MADE_BANKS.anc = {
   },
   "anc-battle-leuctra": {
     "title": "The Battle of Leuctra",
+    "summary": "How Epaminondas and the Thebans defeated Sparta at Leuctra in 371 BC, and why the loss of Spartiates and of Messenia ended Sparta's old power.",
     "card": [
       "In 371 BC a Theban army led by Epaminondas defeated Sparta at Leuctra, a village in Boeotia. Sparta had long been seen as unbeatable on land.",
       "Epaminondas made the left wing of his phalanx very deep, about 50 men, and put his best troops there. He faced it against the Spartan right, where the Spartan king Cleombrotus stood.",
@@ -831,6 +854,7 @@ MADE_BANKS.anc = {
   },
   "anc-hatshepsut-s-family-background": {
     "title": "Hatshepsut's family background",
+    "summary": "Hatshepsut's family in the 18th Dynasty, her marriage to Thutmose II, and how she came to rule as regent for the young Thutmose III.",
     "card": [
       "Hatshepsut lived in Egypt's 18th Dynasty, in the New Kingdom. She was the daughter of the pharaoh Thutmose I and his queen, Ahmose.",
       "She married her half-brother, Thutmose II, who became pharaoh after their father. This made her the king's wife, with the title Great Royal Wife.",
@@ -864,6 +888,7 @@ MADE_BANKS.anc = {
   },
   "anc-becoming-pharaoh": {
     "title": "Becoming pharaoh",
+    "summary": "How Hatshepsut moved from regent to pharaoh around the seventh year of Thutmose III's reign, taking a pharaoh's full titles, and how the two ruled as co-regents.",
     "card": [
       "Thutmose II died while his son Thutmose III was still a young child. At first, Hatshepsut served as the boy's regent.",
       "Within a few years, around the seventh year of Thutmose III's reign, she took the full titles of a pharaoh. These included the royal names and the title King of Upper and Lower Egypt.",
@@ -897,6 +922,7 @@ MADE_BANKS.anc = {
   },
   "anc-claiming-legitimacy": {
     "title": "Claiming legitimacy",
+    "summary": "What legitimacy means, why Hatshepsut as a female ruler needed it, and how statues of her as a male king and the story that Amun was her father supported it.",
     "card": [
       "Legitimacy means a widely accepted right to rule. Hatshepsut was a woman who took the throne, so she had to show that her rule was proper.",
       [
@@ -936,6 +962,7 @@ MADE_BANKS.anc = {
   },
   "anc-building-at-deir-el": {
     "title": "Building at Deir el-Bahri",
+    "summary": "Hatshepsut's mortuary temple at Deir el-Bahri: its terraces, ramps and colonnades, its carved reliefs of her reign such as the Punt expedition, and its chapels to Amun.",
     "card": [
       "Deir el-Bahri is a site on the west bank of the Nile at Thebes. Hatshepsut built her mortuary temple there, where offerings would be made to her after death.",
       "The temple was built in terraces, rising in levels against the cliffs. Long ramps and colonnades (rows of columns) joined the levels.",
@@ -969,6 +996,7 @@ MADE_BANKS.anc = {
   },
   "anc-expedition-punt": {
     "title": "The expedition to Punt",
+    "summary": "What the reliefs at Deir el-Bahri show of Hatshepsut's trading expedition to Punt, the goods it brought back, and how she used it to show her success.",
     "card": [
       "Punt was a land known to the Egyptians for trade, most likely to the south-east of Egypt along the Red Sea. Its exact location is still debated by historians.",
       "In Hatshepsut's reign, a trading expedition sailed to Punt. It is shown in reliefs (carved scenes) on the walls of her temple at Deir el-Bahri.",
@@ -1002,6 +1030,7 @@ MADE_BANKS.anc = {
   },
   "anc-erasure-evaluation": {
     "title": "Erasure and evaluation",
+    "summary": "How Hatshepsut's images and names were destroyed about twenty years after her death, the two explanations historians give, and how her building and the Punt expedition weigh against it.",
     "card": [
       "Late in the reign of Thutmose III, many images and names of Hatshepsut were chiselled out or hacked down at sites such as Deir el-Bahri. Some statues were smashed and buried.",
       "Historians disagree about why. Some argue it was personal anger. Others argue it was meant to protect the line of kings who followed, so that no later claim could be built on a female ruler.",
@@ -1035,6 +1064,7 @@ MADE_BANKS.anc = {
   },
   "anc-octavian-after-caesar-s": {
     "title": "Octavian after Caesar's death",
+    "summary": "How Octavian, named Caesar's heir in 44 BC, used Caesar's name, the loyalty of his veterans and a private army to win a place among Rome's leaders.",
     "card": [
       "Julius Caesar was assassinated in March 44 BC. His will named his great-nephew Octavian, then aged 18, as his adopted son and main heir.",
       "Octavian took the name Gaius Julius Caesar. The name mattered because many Romans, especially Caesar's veterans and soldiers, were loyal to Caesar's memory.",
@@ -1068,6 +1098,7 @@ MADE_BANKS.anc = {
   },
   "anc-second-triumvirate": {
     "title": "The Second Triumvirate",
+    "summary": "Who formed the Second Triumvirate in 43 BC, how the Lex Titia made it legal, what proscriptions were, and what the victory at Philippi achieved.",
     "card": [
       "In 43 BC Octavian, Mark Antony and Lepidus formed the Second Triumvirate. A triumvirate is a group of three men who share power.",
       "Unlike the informal pact of Caesar, Pompey and Crassus, this one was made legal by a law, the Lex Titia. It gave the three men wide powers for five years to reorganise the state.",
@@ -1101,6 +1132,7 @@ MADE_BANKS.anc = {
   },
   "anc-battle-actium": {
     "title": "The Battle of Actium",
+    "summary": "How the rivalry between Octavian and Mark Antony led to the Battle of Actium in 31 BC, and how Antony's defeat and death left Octavian with no rival.",
     "card": [
       "By 32 BC Octavian and Mark Antony were rivals. Antony was allied with Cleopatra VII, queen of Egypt, and Rome declared war on her.",
       "Octavian held overall command, and his friend and general Agrippa led the fleet. At Actium, off the west coast of Greece, Agrippa's blockade cut Antony's supplies, and hunger and disease weakened his forces.",
@@ -1134,6 +1166,7 @@ MADE_BANKS.anc = {
   },
   "anc-settlements-27-23-bc": {
     "title": "The settlements of 27 and 23 BC",
+    "summary": "What Augustus gave up and received in the settlements of 27 and 23 BC, and how his powers gave him control while the Republic seemed restored.",
     "card": [
       [
         "27 BC",
@@ -1173,6 +1206,7 @@ MADE_BANKS.anc = {
   },
   "anc-powers-augustus": {
     "title": "The powers of Augustus",
+    "summary": "Why Augustus avoided the title of king, what tribunician power and his command of the armies gave him, and how he held control while the Senate still existed.",
     "card": [
       "Augustus avoided the title of king, which Romans hated. He called himself princeps, meaning first citizen, and said he had restored the Republic.",
       [
@@ -1212,6 +1246,7 @@ MADE_BANKS.anc = {
   },
   "anc-social-moral-reform": {
     "title": "Social and moral reform",
+    "summary": "How Augustus's laws pushed the upper classes to marry and have children, made adultery a public crime judged more strictly for wives, and why they were hard to enforce.",
     "card": [
       "Augustus believed Rome's upper classes had grown selfish and were having too few children. Laws passed in 18 BC and AD 9 aimed to rebuild these families, which supplied Rome's senators and officers.",
       [
@@ -1251,6 +1286,7 @@ MADE_BANKS.anc = {
   },
   "anc-building-propaganda": {
     "title": "Building and propaganda",
+    "summary": "What propaganda is, and how the Ara Pacis, the Forum of Augustus, coins across the empire and Virgil's Aeneid spread Augustus's message after years of civil war.",
     "card": [
       "Propaganda is the spread of ideas to shape what people think. Augustus used it to present his rule as the start of a new, peaceful age after years of civil war.",
       [
@@ -1293,6 +1329,7 @@ MADE_BANKS.anc = {
   },
   "anc-problem-succession": {
     "title": "The problem of succession",
+    "summary": "Why princeps was not an office Augustus could hand down, the deaths of Marcellus, Lucius and Gaius, and how his adopted stepson Tiberius became the next princeps.",
     "card": [
       "Princeps was not a legal office that could be handed down, so Augustus could not simply name an heir as a king would. He had to prepare a successor in other ways.",
       "He groomed family members with honours and commands, but they died. Marcellus, his nephew and son-in-law, died in 23 BC, then his adopted grandsons Lucius in AD 2 and Gaius in AD 4.",
@@ -1326,6 +1363,7 @@ MADE_BANKS.anc = {
   },
   "anc-evaluating-augustus": {
     "title": "Evaluating Augustus",
+    "summary": "How Tacitus, Suetonius and modern historians judge Augustus differently, and the debate over whether he restored the Republic or ended it.",
     "card": [
       "Historians judge Augustus by weighing the ancient sources and asking what each writer wanted to say. No single source gives a neutral view.",
       [
