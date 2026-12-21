@@ -4,6 +4,7 @@
    Not included yet: the case study of an economy other than Australia, and questions that use diagrams or tables of data.
 
    How a point is stored:
+     summary   optional: one or two sentences on what the card covers, shown above it (check_content.mjs).
      card      the lines a student reads. A line written as [label, text] shows the label in bold.
      remember  one line to hold on to.
      a         the check question, asked straight after the card.

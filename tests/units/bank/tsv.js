@@ -4,6 +4,7 @@
 MADE_BANKS.tsv = {
   "tsv-twice-plain-one": {
     "title": "Twice plain one",
+    "summary": "What twice plain one means, with one short case to show it.",
     "card": [
       "The first line teaches twice plain one.",
       ["Part", "The second line is about twice plain one."],
@@ -26,6 +27,7 @@ MADE_BANKS.tsv = {
   },
   "tsv-adapt-dash-one": {
     "title": "Adapted Dash one",
+    "summary": "How this state names and teaches dash one.",
     "card": [
       "The first line teaches dash one.",
       ["Part", "This state uses its own term for it."],
@@ -48,6 +50,7 @@ MADE_BANKS.tsv = {
   },
   "tsv-rough-flag-one": {
     "title": "Rough flag one",
+    "summary": "What rough flag one means, with one short case to show it.",
     "card": [
       "The first line teaches rough flag one.",
       ["Part", "The second line is about rough flag one."],
@@ -70,6 +73,7 @@ MADE_BANKS.tsv = {
   },
   "tsv-doubtful-nature": {
     "title": "Adapted The nature of economics",
+    "summary": "How this state names and teaches the nature of economics.",
     "card": [
       "Economics is the study of how people, firms and governments choose to use limited resources to meet their wants.",
       "This state uses its own term for it.",
@@ -103,6 +107,7 @@ MADE_BANKS.tsv = {
   },
   "tsv-fresh-scarcity": {
     "title": "Fresh scarcity",
+    "summary": "What fresh scarcity means, with one short case to show it.",
     "card": [
       "The first line teaches fresh scarcity.",
       ["Part", "The second line is about fresh scarcity."],
@@ -125,6 +130,7 @@ MADE_BANKS.tsv = {
   },
   "tsv-lonely-tide-pools": {
     "title": "Lonely tide pools",
+    "summary": "What lonely tide pools means, with one short case to show it.",
     "card": [
       "The first line teaches lonely tide pools.",
       ["Part", "The second line is about lonely tide pools."],
@@ -147,6 +153,7 @@ MADE_BANKS.tsv = {
   },
   "tsv-mirage-supply-curve": {
     "title": "Mirage supply curve",
+    "summary": "What mirage supply curve means, with one short case to show it.",
     "card": [
       "The first line teaches mirage supply curve.",
       ["Part", "The second line is about mirage supply curve."],
@@ -169,6 +176,7 @@ MADE_BANKS.tsv = {
   },
   "tsv-later-ripples": {
     "title": "Later ripples",
+    "summary": "What later ripples means, with one short case to show it.",
     "card": [
       "The first line teaches later ripples.",
       ["Part", "The second line is about later ripples."],
@@ -191,6 +199,7 @@ MADE_BANKS.tsv = {
   },
   "tsv-later-echoes": {
     "title": "Later echoes",
+    "summary": "What later echoes means, with one short case to show it.",
     "card": [
       "The first line teaches later echoes.",
       ["Part", "The second line is about later echoes."],

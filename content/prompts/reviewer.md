@@ -23,6 +23,7 @@ Look for what the checker looks for, in the version you would clear:
 - a term that belongs to another point in the chapter, defined or explained here instead of only mentioned
 - a definition that contradicts another point in the chapter
 - a remember line that sorts or splits the ideas more neatly than the card does, or says something the card contradicts
+- a summary (the point's lead line above its card) that is vague, adds something the card does not teach, contradicts the card, or opens by talking about the page ("This page will", "Learn about")
 - "forces", "always", "must", "never" or "only" where the card says "can" or "may"
 - an em dash or en dash, or one of the banned words in the writer's rules
 - a graph (given as data) that shows something other than its card line, question, right answer or why says, an option's text that does not describe its own graph, or an alt that does not say what the graph shows. Work out what each graph shows from its data before you clear a point with one

@@ -547,6 +547,15 @@ makes the safe swaps (each run of maths is read back as plain text and must matc
 
 The first chapter converted by hand is Mathematics Advanced, Year 11, Families of graphs (`nsw-mat-adv-11-1-2`). Every maths point written before this rule is converted now, so `py content/convert_maths.py` reports 0 to convert. The script stays for any maths point found in plain text later.
 
+## Summaries
+
+Every point has a summary: one or two sentences, 30 words at most, shown above its card as a lead line. It names what the card covers in plain words ("How to find the domain and range of a function from its graph, and how the vertical line test shows whether a relation is a function") and adds nothing the card does not teach. It starts with the content, never "In this page", "This page will" or "Learn about".
+
+- The writer answers it as `summary`, and `cc-write` answers must have it too: import refuses an answer without the field. The adapter writes one by the part name `summary` when the bank point has none, and changes it when the card changes.
+- The content check (`check_content.mjs`) holds it to its rules: length, sentences, the full stop, the opening, the banned words and the maths rules. A point just written or adapted fails without one. An older point without one is only counted, in a warning, until every course has its summaries.
+- The checker reads it under the title and can name it as a problem's part. The review page shows it and its edit form has a box for it.
+- Older points get theirs by hand in Claude Code sessions, one course at a time, as the pilot (Mathematics Advanced, Year 11) did: write each from the point's card into `final` in its file, with `summary_added` and a log line, check them with `node check_content.mjs --json`, have a fresh subagent read a sample against their cards, then publish the course.
+
 ## 13. Graphs and charts
 
 A point can show graphs, stored as data with the point and drawn by the app as SVG, in its own colours, light and dark. There are no pictures of graphs. The format is at the top of `src/06-figure.js`, and `content/prompts/figures.md` tells the writer and the adapter when a graph helps and how to write one.

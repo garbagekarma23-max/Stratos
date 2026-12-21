@@ -343,7 +343,7 @@ function indexEntry(p) {
     return {p: p, title: p.title.toLowerCase(), lines: lines, body: lines.join(' ').toLowerCase(), qs: ex.text.toLowerCase()};
   }
   /* A made maths point's LaTeX is searched as plain characters (plainTx), so a search for frac finds nothing. */
-  const lines = p.card.map(l => Array.isArray(l) ? l[0] + ': ' + l[1] : l).concat([p.remember]);
+  const lines = (p.summary ? [p.summary] : []).concat(p.card.map(l => Array.isArray(l) ? l[0] + ': ' + l[1] : l), [p.remember]);
   return {p: p, title: p.title.toLowerCase(), lines: lines, body: plainTx(lines.join(' ')).toLowerCase(), qs: plainTx([p.a.q, p.b.q, p.a.opts[0], p.b.opts[0]].join(' ')).toLowerCase()};
 }
 /* Words to try in Search, for each subject. A made course (made.js) brings its own, as chips. */

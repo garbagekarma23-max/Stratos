@@ -3,6 +3,9 @@ const lineHtml = l => '<p>' + (Array.isArray(l) ? '<b>' + tx(l[0]) + ':</b> ' + 
 /* A figure (a graph, see 06-figure.js) drawn with the app's maths and its words read aloud. size is 'card' or 'opt'. */
 const figHtml = (f, size) => FIG.html(f, size, {tx: tx, say: spoken});
 /* A point's card lines, each with the figure that goes under it, if any (cardFigs counts lines from 1). */
+/* A point's summary (one or two sentences on what the point covers), shown as a quiet lead line above its card, on Learn
+   cards and the point sheet. A point with no summary yet shows nothing in its place. */
+const leadHtml = p => p.summary ? '<p class="lead">' + tx(p.summary) + '</p>' : '';
 const cardHtml = p => p.card.map((l, i) => lineHtml(l) + (p.cardFigs && p.cardFigs[i + 1] ? figHtml(p.cardFigs[i + 1], 'card') : '')).join('');
 /* New messages from the sample friends, friend requests waiting (75-friends.js), unread messages and message requests
    (77-messages.js), and challenges to play and new results (78-challenges.js). */
@@ -107,7 +110,7 @@ ACT.learnpoint = b => { closeSheet(); openLearn(PT[b.dataset.p].ch, {only: b.dat
 function pointSheet(pid) {
   const p = PT[pid], st = statusOf(pid);
   if (p.sub === 'maths') { mathsSheet(p, st); return; }
-  openSheet(p.title,
+  openSheet(p.title, leadHtml(p) +
     '<p class="statusline"><i class="st ' + st + '"></i><span>' + STATUS[st] + '. ' + STATUS_MEANS[st] + '</span></p>' +
     '<div class="lines">' + cardHtml(p) + '</div>' +
     '<p class="rem"><b>Remember</b>' + tx(p.remember) + '</p>' +

@@ -3,7 +3,8 @@
 // lay text out the same, so it runs in light. A piece of maths at the
 // end of a line reaches 3 px past its words (math-span.mx in src/style.css), and a card line is a grid item that would
 // grow to its widest piece of maths, so without the rule for point text the sheet scrolled sideways. The test also
-// opens the page with that rule taken out, to show it would catch a sheet that scrolls.
+// opens the page with that rule taken out, to show it would catch a sheet that scrolls. A point's summary (the lead line
+// above its card) is one of the blocks the rule covers.
 // Run: node point-sheets.mjs
 import { open, check } from './lib.mjs';
 import { loadContent } from '../content/load.mjs';
@@ -17,7 +18,7 @@ for (const cr of C.MADE_COURSES) for (const u of cr.units) for (const ch of u.ch
   if (!byCourse.has(cr.id)) byCourse.set(cr.id, []);
   byCourse.get(cr.id).push(id);
 }
-const RULE = /\.lines > p,\.rem,\.qtext,\.opt \.txt,\.note p,\.res \.snip\{min-width:0;overflow-x:clip\}/;
+const RULE = /\.lines > p,\.lead,\.rem,\.qtext,\.opt \.txt,\.note p,\.res \.snip\{min-width:0;overflow-x:clip\}/;
 const noRule = ctx => ctx.route(/\/v2\.html/, async r => {
   const res = await r.fetch(), body = await res.text();
   if (!RULE.test(body)) throw new Error('the rule for point text is not in v2.html');

@@ -239,12 +239,14 @@ def dump(repo):
     """The content in src/ as it stands: the banks, the made courses, and the ids already taken (content/dump.mjs)."""
     return json.loads(node([os.path.join('content', 'dump.mjs')], repo))
 
-def check_points(points, kind, repo, work_dir, subject=None):
+def check_points(points, kind, repo, work_dir, subject=None, need_summary=False):
     """Runs check_content.mjs on some points. Returns {id: [problems]}. The subject lets through its own terms that
-    share a word with a banned one, such as landscape in Geography."""
+    share a word with a banned one, such as landscape in Geography. need_summary makes a missing summary a problem, for
+    points just written or adapted: every new version gets one. Elsewhere it is only a warning, until every older point
+    has one."""
     if not points: return {}
     path = os.path.join(work_dir, 'check-input.json')
-    write_json(path, {'kind': kind, 'subject': subject, 'points': points})
+    write_json(path, dict({'kind': kind, 'subject': subject, 'points': points}, **({'needSummary': True} if need_summary else {})))
     try:
         return json.loads(node(['check_content.mjs', '--json', path], repo))
     finally:
@@ -424,12 +426,13 @@ QUESTION = obj({'q': STR, 'opts': {'type': 'array', 'items': STR}, 'why': STR, '
 PRACTICE = obj({'d': {'type': 'integer', 'enum': [2, 3]}, 'q': STR, 'opts': {'type': 'array', 'items': STR}, 'why': STR, 'clue': STR, 'fig': STR, 'optFigs': STR})
 # pictures is the writer's list of pictures it cannot draw itself (diagrams and images), as JSON text, or "" for none:
 # each says where it goes, the kind, what it shows and why. They become the point's wants, for the cc-picture step.
-POINT_SCHEMA = obj({'title': STR, 'card': {'type': 'array', 'items': obj({'label': STR, 'text': STR, 'fig': STR})}, 'remember': STR, 'a': QUESTION, 'b': PRACTICE,
+# summary is the point's lead line: one or two sentences, 30 words at most, on what the card covers (check_content.mjs).
+POINT_SCHEMA = obj({'title': STR, 'summary': STR, 'card': {'type': 'array', 'items': obj({'label': STR, 'text': STR, 'fig': STR})}, 'remember': STR, 'a': QUESTION, 'b': PRACTICE,
                     'pictures': STR})
 PICK = obj({'best': STR, 'also_right': {'type': 'array', 'items': STR}})
 CHECK_SCHEMA = obj({
     'a': PICK, 'b': PICK,
-    'problems': {'type': 'array', 'items': obj({'part': {'type': 'string', 'enum': ['title', 'card', 'remember', 'a', 'b']},
+    'problems': {'type': 'array', 'items': obj({'part': {'type': 'string', 'enum': ['title', 'summary', 'card', 'remember', 'a', 'b']},
                                                  'kind': {'type': 'string', 'enum': ['fact', 'wording', 'level', 'other']}, 'detail': STR})},
     'sure': {'type': 'string', 'enum': ['high', 'medium', 'low']},
     'sensitive': {'type': 'string', 'enum': ['none', 'mental-health', 'drugs', 'sexual-health', 'first-nations', 'set-text', 'other-sensitive']},
@@ -438,7 +441,7 @@ MATCH_SCHEMA = obj({'verdict': {'type': 'string', 'enum': ['reuse', 'adapt', 'ne
                     'sure': {'type': 'string', 'enum': ['high', 'medium', 'low']}, 'reason': STR})
 # The parts of a point an adapt can change, by name. card1 is the first card line's text, card1 label its label, card1 fig
 # the figure under it, as JSON text ("" takes it out). a.fig is the figure under question a, a.optFigs its options' graphs.
-ADAPT_PARTS = (['title'] + [f'card{i}' + x for i in range(1, 5) for x in ('', ' label', ' fig')] + ['remember'] +
+ADAPT_PARTS = (['title', 'summary'] + [f'card{i}' + x for i in range(1, 5) for x in ('', ' label', ' fig')] + ['remember'] +
                [k + '.' + x for k in 'ab' for x in ['q', 'opt1', 'opt2', 'opt3', 'opt4', 'why', 'clue', 'fig', 'optFigs']])
 ADAPT_SCHEMA = obj({'changes': {'type': 'array', 'items': obj({'part': {'type': 'string', 'enum': ADAPT_PARTS}, 'text': STR})}})
 WRONG = obj({'wrong': {'type': 'array', 'items': STR}})
@@ -465,9 +468,13 @@ def to_bank(p):
         if fig is not None: out['fig'] = fig
         if figs is not None: out['optFigs'] = figs
         return out
-    out = {'title': p['title'].strip(), 'card': card, 'remember': p['remember'].strip(), 'a': q(p['a']), 'b': q(p['b'], True)}
+    # The summary goes under the title, and only when there is one: "" is none, and the content check warns about it.
+    out = {'title': p['title'].strip(), **({'summary': p['summary'].strip()} if (p.get('summary') or '').strip() else {}),
+           'card': card, 'remember': p['remember'].strip(), 'a': q(p['a']), 'b': q(p['b'], True)}
     figs = {str(i): fig_data(l.get('fig')) for i, l in enumerate(p['card'], 1) if fig_data(l.get('fig')) is not None}
-    if figs: out = dict(list(out.items())[:2] + [('cardFigs', figs)] + list(out.items())[2:])
+    if figs:
+        at = list(out).index('card') + 1
+        out = dict(list(out.items())[:at] + [('cardFigs', figs)] + list(out.items())[at:])
     wants = fig_data(p.get('pictures'))
     if wants is not None and wants != []: out['wants'] = wants if isinstance(wants, list) or 'unreadable' not in wants else {'unreadable': wants['unreadable']}
     return out
@@ -478,12 +485,12 @@ def to_claude(p):
     card = [dict({'label': l[0], 'text': l[1]} if isinstance(l, list) else {'label': '', 'text': l}, fig=fig_text(figs.get(str(i))))
             for i, l in enumerate(p['card'], 1)]
     q = lambda x: dict({k: v for k, v in x.items() if k not in ('fig', 'optFigs')}, fig=fig_text(x.get('fig')), optFigs=fig_text(x.get('optFigs')))
-    return {'title': p['title'], 'card': card, 'remember': p['remember'], 'a': q(p['a']), 'b': q(p['b']),
+    return {'title': p['title'], 'summary': p.get('summary', ''), 'card': card, 'remember': p['remember'], 'a': q(p['a']), 'b': q(p['b']),
             'pictures': json.dumps(p['wants'], ensure_ascii=False) if p.get('wants') else ''}
 
 def parts(p):
     """A bank point as named parts, one a line, for an adapt request: title, card1, card1 label, ..., b.clue."""
-    out = ['title: ' + p['title']]
+    out = ['title: ' + p['title'], 'summary: ' + (p.get('summary') or '(none yet)')]
     figs = p.get('cardFigs') or {}
     for i, l in enumerate(p['card'], 1):
         if isinstance(l, list): out.append(f'card{i} label: ' + l[0])
@@ -512,7 +519,7 @@ def adapted(src, changes):
             p['card'][i]['label' if m.group(2) == ' label' else 'fig' if m.group(2) == ' fig' else 'text'] = text
         elif re.fullmatch(r'[ab]\.opt[1-4]', part): p[part[0]]['opts'][int(part[-1]) - 1] = text
         elif re.fullmatch(r'[ab]\.(q|why|clue|fig|optFigs)', part): p[part[0]][part[2:]] = text
-        elif part in ('title', 'remember'): p[part] = text
+        elif part in ('title', 'summary', 'remember'): p[part] = text
         else: continue
         done.append(part)
     return to_bank(p), list(dict.fromkeys(done))
@@ -601,7 +608,7 @@ def check_user(course, pt, rec):
             if figs: opts.append('  Its graph, as data: ' + fig_text(figs[n]))
         lead = ['The options are graphs. Each option\'s text is its description for screen readers: check that it describes its graph.'] if figs else []
         return '\n'.join(['Question ' + k + ': ' + x['q']] + q_figs(x) + lead + opts + ['Clue: ' + x['clue']])
-    return '\n'.join([context(course, pt), '', 'Check this point.', '', 'Title: ' + p['title'], 'Card:', card, 'Remember: ' + p['remember'], '', q('a'), '', q('b'),
+    return '\n'.join([context(course, pt), '', 'Check this point.', '', 'Title: ' + p['title'], 'Summary: ' + (p.get('summary') or '(none)'), 'Card:', card, 'Remember: ' + p['remember'], '', q('a'), '', q('b'),
                       '', 'The writer\'s explanations, which name the intended answers. Decide best and also_right before you read them.',
                       'Why (a): ' + p['a']['why'], 'Why (b): ' + p['b']['why']])
 
@@ -625,7 +632,7 @@ def match_user(course, pt, cands, d):
         card = card_md(p)
         q = lambda k: ['Question ' + k + ': ' + p[k]['q']] + q_figs(p[k]) + ['- ' + o + (' (right)' if n == 0 else '') for n, o in enumerate(p[k]['opts'])] + \
             (['Its options are graphs: ' + fig_text(p[k]['optFigs'])] if p[k].get('optFigs') is not None else [])
-        lines += ['', 'Id: ' + i, 'Used in: ' + used_text(d, i), 'Title: ' + p['title'], 'Card:'] + card + ['Remember: ' + p['remember']] + q('a') + q('b')
+        lines += ['', 'Id: ' + i, 'Used in: ' + used_text(d, i), 'Title: ' + p['title']] + (['Summary: ' + p['summary']] if p.get('summary') else []) + ['Card:'] + card + ['Remember: ' + p['remember']] + q('a') + q('b')
     return '\n'.join(lines)
 
 def adapter_system(course):
@@ -994,7 +1001,7 @@ def collect(work, course, d, batch, results, repo, cfg, at_now=False):
         else:
             retry(rec, stage, 'the batch ' + kind); work.put(rec)
     # The content check, for everything written here at once.
-    problems = check_points({pid: p for pid, (p, _) in written.items()}, course['kind'], repo, work.dir, course['subject'])
+    problems = check_points({pid: p for pid, (p, _) in written.items()}, course['kind'], repo, work.dir, course['subject'], need_summary=True)
     for pid, (p, stage) in written.items():
         rec, probs = work.load(pid), problems.get(pid, [])
         if stage != 'fix': rec.pop('written_by', None)   # written by the API this time, not by Claude Code
@@ -2888,7 +2895,8 @@ def decide_rec(rec, body, by='owner', content_check=None):
             # The figures come along when there are any (cardFigs, and fig or optFigs on a question): the content check
             # holds them to the format like the rest.
             q = lambda x, ks: dict({k: x[k] for k in ks}, **{k: x[k] for k in ('fig', 'optFigs') if x.get(k) is not None})
-            p = dict({'title': p['title'], 'card': p['card']}, **({'cardFigs': p['cardFigs']} if p.get('cardFigs') else {}),
+            p = dict({'title': p['title']}, **({'summary': p['summary'].strip()} if (p.get('summary') or '').strip() else {}), card=p['card'],
+                     **({'cardFigs': p['cardFigs']} if p.get('cardFigs') else {}),
                      remember=p['remember'], a=q(p['a'], ['q', 'opts', 'why', 'clue']), b=q(p['b'], ['d', 'q', 'opts', 'why', 'clue']))
         except (KeyError, TypeError):
             return {'ok': False, 'message': 'The edited point is missing a part.'}
@@ -3112,7 +3120,7 @@ def cc_read(path):
 
 def point_md(p, right=True):
     """A point as plain text lines, with the right option marked, for a review task."""
-    out = ['Title: ' + p['title'], 'Card:'] + card_md(p) + ['Remember: ' + p['remember']]
+    out = ['Title: ' + p['title']] + (['Summary: ' + p['summary']] if p.get('summary') else []) + ['Card:'] + card_md(p) + ['Remember: ' + p['remember']]
     for k in 'ab':
         q = p[k]
         out += ['', 'Question ' + k + (' (difficulty ' + str(q['d']) + ')' if 'd' in q else '') + ': ' + q['q']] + q_figs(q)
@@ -3196,6 +3204,8 @@ def cc_export(args, repo):
                 if step == 'write':
                     text = '\n'.join(['# Write a point: ' + pt['title'], '', 'Course: ' + meta['name'] + '. Point id: ' + rec['id'] + '.', '',
                                       'The writer\'s rules and examples are in _writer.md, in this folder. Follow them exactly: they are what the API writer is told.',
+                                      'Every point has a summary, the lead line above its card: one or two sentences, at most 30 words, on what the card covers '
+                                      '(Summary in _writer.md). Import refuses an answer without one.',
                                       '', '## The request', '', user, ''] +
                                      answer_md(shown(answer), POINT_SCHEMA, 'The point, in the JSON shape the rules describe. The right answer is always the first option.')) + '\n'
                 else:
@@ -3296,7 +3306,7 @@ def cc_moved(step, pt, rec, meta, d, task):
 def cc_import_write(work, meta, repo, got, dry):
     """Each new version gets the content check. One that fails is written once more, as the API writer's is. The rest go
     to the Claude Code check, never to the API."""
-    probs = check_points({pid: data for pid, (_, _, data, _) in got.items()}, meta['kind'], repo, work.dir, meta.get('subject'))
+    probs = check_points({pid: data for pid, (_, _, data, _) in got.items()}, meta['kind'], repo, work.dir, meta.get('subject'), need_summary=True)
     out, n, again = [], 0, []
     for pid, (rec, pt, p, _) in got.items():
         pr = probs.get(pid, [])

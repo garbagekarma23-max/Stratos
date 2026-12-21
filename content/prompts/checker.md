@@ -10,7 +10,7 @@ You are not told which option the writer meant as right: the options are in a ra
 
 ## Then
 
-- problems: each real problem, with its part (title, card, remember, a or b) and its kind. An empty list when there are none.
+- problems: each real problem, with its part (title, summary, card, remember, a or b) and its kind. An empty list when there are none.
   - fact: something false, out of date, or not true in Australia.
   - wording: ambiguous or confusing, or a question whose wording or grammar gives the answer away.
   - level: too hard or too easy for the years, or a question that needs more than the card teaches.
@@ -20,6 +20,7 @@ You are not told which option the writer meant as right: the options are in a ra
   - an example that clashes with the category it shows, such as a school described as large given as a medium business (fact)
   - a term that belongs to another point in the chapter, defined or explained here instead of only mentioned (other)
   - a remember line that sorts or splits the ideas more neatly than the card does, or says something the card contradicts (other)
+  - the point's summary (its lead line, given under the title) that is vague instead of naming what the card covers, says or implies a fact, example or term the card does not teach, contradicts the card, or opens by talking about the page or the student, such as "This page will" or "Learn about" (other)
   - a definition that contradicts another point in the chapter, such as calling location external when it is something the business chooses (fact)
   - "forces", "always", "must", "never" or "only" in the remember line, a question, an option or a why, where the card says "can" or "may" (wording)
   - a question whose right option stands out from the others: clearly the longest, or the only one with a qualifier or a precise detail, so a student could pick it without knowing the idea. Give the question as its part (wording)
@@ -44,6 +45,6 @@ You are not told which option the writer meant as right: the options are in a ra
   - first-nations: Aboriginal and Torres Strait Islander histories, cultures or peoples
   - set-text: facts about a particular book, play, poem or film
   - other-sensitive: violence, death, self-harm, or discrimination as people live it
-- summary: one or two plain sentences for the owner, who reviews flagged points. Say what is wrong, or "No problems found."
+- summary: your own note, not the point's summary: one or two plain sentences for the owner, who reviews flagged points. Say what is wrong, or "No problems found."
 
 Answer with JSON only, in the shape asked for.

@@ -4,6 +4,7 @@
 MADE_BANKS.tst = {
   "tst-plain-one": {
     "title": "Plain one",
+    "summary": "What plain one means, with one short case to show it.",
     "card": [
       "The first line teaches plain one.",
       ["Part", "The second line is about plain one."],
@@ -26,6 +27,7 @@ MADE_BANKS.tst = {
   },
   "tst-dash-one": {
     "title": "Dash one",
+    "summary": "What dash one means, with one short case to show it.",
     "card": [
       "The first line teaches dash one.",
       ["Part", "The second line is about dash one."],
@@ -48,6 +50,7 @@ MADE_BANKS.tst = {
   },
   "tst-flag-one": {
     "title": "Flag one",
+    "summary": "What flag one means, with one short case to show it.",
     "card": [
       "The first line teaches flag one.",
       ["Part", "The second line is about flag one."],
@@ -70,6 +73,7 @@ MADE_BANKS.tst = {
   },
   "tst-error-one": {
     "title": "Error one",
+    "summary": "What error one means, with one short case to show it.",
     "card": [
       "The first line teaches error one.",
       ["Part", "The second line is about error one."],
@@ -92,6 +96,7 @@ MADE_BANKS.tst = {
   },
   "tst-expire-one": {
     "title": "Expire one",
+    "summary": "What expire one means, with one short case to show it.",
     "card": [
       "The first line teaches expire one.",
       ["Part", "The second line is about expire one."],
@@ -114,6 +119,7 @@ MADE_BANKS.tst = {
   },
   "tst-refuse-one": {
     "title": "Refuse one",
+    "summary": "What refuse one means, with one short case to show it.",
     "card": [
       "The first line teaches refuse one.",
       ["Part", "The second line is about refuse one."],
@@ -136,6 +142,7 @@ MADE_BANKS.tst = {
   },
   "tst-unsure-one": {
     "title": "Unsure one",
+    "summary": "What unsure one means, with one short case to show it.",
     "card": [
       "The first line teaches unsure one.",
       ["Part", "The second line is about unsure one."],

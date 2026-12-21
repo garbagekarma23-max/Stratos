@@ -254,12 +254,12 @@ svg{display:block;flex:none}
    to match their height. A long expression scrolls sideways inside its own box, so it never makes the page wider. */
 .mxw{white-space:nowrap}
 math-span.mx{color:inherit;font-size:1.06em;display:inline-block;max-width:calc(100% + 6px);padding:0 3px;margin:0 -3px;overflow-x:auto;overflow-y:hidden;vertical-align:middle;scrollbar-width:thin}
-/* Every block of a point's text: a card line, the Remember line, a question, an option, the Why and the clue, and a
+/* Every block of a point's text: the summary's lead line, a card line, the Remember line, a question, an option, the Why and the clue, and a
    Search result's line. The maths box above reaches 3 px past its words on each side, so a piece of maths at the end
    of a line would poke out of its block and make the sheet or the slide scroll sideways. So each block clips its own
    sides (overflow-x: clip leaves the height alone and makes no scroll box). A card line is a grid item, which would
    otherwise grow to fit its widest piece of maths, so each is held to its column too (min-width: 0). */
-.lines > p,.rem,.qtext,.opt .txt,.note p,.res .snip{min-width:0;overflow-x:clip}
+.lines > p,.lead,.rem,.qtext,.opt .txt,.note p,.res .snip{min-width:0;overflow-x:clip}
 @keyframes pop{0%{transform:scale(.96)}55%{transform:scale(1.035)}100%{transform:scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}60%{transform:translateX(4px)}85%{transform:translateX(-2px)}}
 
@@ -295,6 +295,10 @@ math-span.mx{color:inherit;font-size:1.06em;display:inline-block;max-width:calc(
 .seg.cur{background:var(--ink-3)}
 #learnFeed{--s-top:88px}
 .card .ctitle{font:700 26px/1.15 var(--f);letter-spacing:-.01em;text-wrap:balance}
+/* A point's summary above its card (leadHtml in 40-home.js): a touch larger than the card lines, in the quieter ink, set
+   apart from the card by a little space. No label: it reads as the opening line. */
+.lead{margin:-2px 0 6px;font-size:18px;line-height:1.4;color:var(--ink-2);text-wrap:pretty;-webkit-user-select:text;user-select:text}
+.panel .lead{margin:0;font-size:17px}
 .lines{display:grid;gap:12px;margin-top:2px;font-size:17px;line-height:1.45;-webkit-user-select:text;user-select:text}
 .lines b{font-weight:700}
 .rem{padding-top:12px;border-top:1px solid var(--line);font-size:15px;line-height:1.45;color:var(--ink-2);-webkit-user-select:text;user-select:text}
@@ -766,6 +770,7 @@ button.bubble.ms{border:0}
   .opt{min-height:44px;padding:7px 12px;font-size:15px}
   .note{font-size:14px}
   .lines{font-size:16px;gap:10px}
+  .lead{font-size:17px}
   .card .ctitle{font-size:23px}
   .s-hero{margin-top:6vh}
 }

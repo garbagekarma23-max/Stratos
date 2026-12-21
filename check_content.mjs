@@ -22,8 +22,13 @@
 // A diagram or image must have its file in pictures/, a record in pictures/licences.json (an image with its creator, an
 // allowed licence and its source), a file under the size limit, and, for a diagram, nothing a diagram may not hold
 // (content/pictures.mjs reads the files). Every picture file must have a record, and every record a point that shows it.
+// A point's summary (summary, the lead line above its card) is one or two sentences, 30 words at most, ending with a full
+// stop, starting with the content itself, never "In this page", "This page will" or "Learn about". It goes through the
+// same word and maths checks as the rest of the point (summaryProblems). A point with no summary yet is only counted, in
+// a warning: most points get theirs in later sessions.
 //   node check_content.mjs                 checks everything in src/
-//   node check_content.mjs --json FILE     checks only the points in FILE ({"kind": ..., "subject": ..., "points": {id: point}})
+//   node check_content.mjs --json FILE     checks only the points in FILE ({"kind": ..., "subject": ..., "points": {id: point}},
+//                                          and "needSummary": true to fail a point with no summary)
 //                                          and prints the problems for each as JSON. content/pipeline.py uses this.
 import fs from 'fs';
 import { loadContent, allBankPoints, unitCourses } from './content/load.mjs';
@@ -67,6 +72,27 @@ const longQuote = t => (t.match(/"[^"]*"|“[^”]*”|‘[^’]*’/g) || []).f
    longer than their average. content/pipeline.py uses the same rule (clearly_longest) to pick the questions to rebalance. */
 const LONG_MARGIN = 5;
 const clearlyLongest = len => len[0] > Math.max(...len.slice(1)) && len[0] - (len[1] + len[2] + len[3]) / 3 >= LONG_MARGIN;
+/* A point's summary: what the point covers, in one or two sentences of at most SUMMARY_MOST words, a piece of maths
+   counting as one word. It starts with the content, so it never opens by talking about the page or the student
+   (SUMMARY_OPENING), and never names the page, card, lesson or section anywhere (SUMMARY_SELF). It must not repeat the
+   remember line. Its words and maths are checked with the rest of the point's text in checkPoint. */
+const SUMMARY_MOST = 30;
+const SUMMARY_OPENING = /^(?:(?:in|on|with|for|across|throughout)\s+(?:this|the|today's|today’s)\s+(?:page|point|card|lesson|section|topic|chapter)\b|(?:this|the|today's|today’s)\s+(?:page|point|card|lesson|section|topic|chapter)\b|(?:learn|learning|discover|discovering|explore|exploring|explores|find out|understand|understanding|see|let's|let’s|lets|here|today|welcome|get to know|dive|you|we|an?\s+(?:introduction|overview|look|guide|summary))\b|(?:introduces?|introducing|covers?|covering|looks?\s+at|looking\s+at|overview|summary|about)\b)/i;
+const SUMMARY_SELF = /\b(?:this|the next|today's|today’s)\s+(?:page|card|lesson|section)\b/i;
+const mathsAsWord = t => t.replace(/\\\(.*?\\\)/g, ' M ');
+function summaryProblems(p) {
+  const s = p.summary;
+  if (typeof s !== 'string' || !s.trim()) return ['has a summary that is empty or not text'];
+  const out = [], plain = mathsAsWord(s).trim(), words = plain.split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
+  const sentences = (plain.match(/[.!?](?=\s|$)/g) || []).length;
+  if (words > SUMMARY_MOST) out.push('has a summary of ' + words + ' words. Keep it to ' + SUMMARY_MOST + ': ' + s);
+  if (!/\.$/.test(plain)) out.push('has a summary that does not end with a full stop: ' + s);
+  if (sentences > 2) out.push('has a summary of ' + sentences + ' sentences. Keep it to one or two: ' + s);
+  if (SUMMARY_OPENING.test(plain.replace(/^["“‘']+/, ''))) out.push('has a summary that starts by talking about the page or the student. Start with the content itself: ' + s);
+  else if (SUMMARY_SELF.test(plain)) out.push('has a summary that talks about the page. Say what it covers instead: ' + s);
+  if (typeof p.remember === 'string' && sameText(s) === sameText(p.remember)) out.push('has a summary that repeats its remember line. Say what the point covers: ' + s);
+  return out;
+}
 /* One point with a card and two questions. tally counts its questions and how often the right answer is longest.
    kind is the made course's kind (english, maths, theory or standard), for the rules that only some subjects have.
    subject is the course's subject, for the subject terms the banned words let through (ALLOWED_IN). */
@@ -76,7 +102,9 @@ function checkPoint(id, p, tally, kind, subject) {
   if (!Array.isArray(p.card) || p.card.length < 3 || p.card.length > 4) { problems.push(id + ' card has ' + (p.card || []).length + ' lines'); if (!Array.isArray(p.card)) return; }
   if (!p.remember) problems.push(id + ' has no remember line');
   p.card.forEach(l => { if (Array.isArray(l) && (l.length !== 2 || !l[0] || !l[1])) problems.push(id + ' has a card line with a label that is not [label, text]'); });
-  const texts = [p.title, p.remember, ...p.card.flat()];
+  if (p.summary === undefined) tally.bare.push(id);
+  else for (const m of summaryProblems(p)) problems.push(id + ' ' + m);
+  const texts = [p.title, ...(typeof p.summary === 'string' ? [p.summary] : []), p.remember, ...p.card.flat()];
   for (const k of ['a', 'b']) {
     const q = p[k]; tally.qs++;
     if (!q || !q.q || !q.why || !q.clue) { problems.push(id + k + ' is missing a part'); continue; }
@@ -128,13 +156,14 @@ const warnings = [];
 const report = (name, t, id) => {
   console.log(name + ':', t.pts, 'points,', t.qs, 'questions');
   console.log('  correct option is the longest in', t.longest, 'of', t.qs, '(chance is about', Math.round(t.qs / 4) + '), clearly the longest in', t.clear);
+  if (t.bare.length) console.log('  points with no summary yet:', t.bare.length, 'of', t.pts);
   console.log('  largest margins:', t.margins.sort((a, b) => b[1] - a[1]).slice(0, 8).map(m => m[0] + ' +' + m[1] + ' [' + m[2] + ']').join('\n    '));
   const chance = t.qs / 4, sd = Math.sqrt(t.qs * 3 / 16);
   if (t.qs >= 20 && t.longest >= chance + 2 * sd)
     warnings.push(name + (id ? ' (' + id + ')' : '') + ': the correct option is the longest in ' + t.longest + ' of ' + t.qs + ' questions, well above chance (about ' +
       Math.round(chance) + '). ' + t.clear + ' are clearly the longest. ' + (id ? 'Run: py content/pipeline.py rebalance content/outlines/' + id + '.yaml --dry-run' : 'Make the wrong options as long and detailed as the right one.'));
 };
-const tally = () => ({pts: 0, qs: 0, longest: 0, clear: 0, margins: []});
+const tally = () => ({pts: 0, qs: 0, longest: 0, clear: 0, margins: [], bare: []});
 
 /* Two questions share the same text when they match ignoring capitals, spaces and the mark at the end. asked() lists
    every question of NSW Economics and every bank, by its text, as [id, a or b], leaving out the points in skip. */
@@ -158,7 +187,10 @@ if (process.argv[2] === '--json') {
   for (const [id, p] of Object.entries(input.points)) if (p && typeof p === 'object') qs.add(id, p);
   for (const [id, p] of Object.entries(input.points)) {
     problems = [];
-    try { checkPoint(id, p, tally(), input.kind, input.subject); } catch (e) { problems.push(id + ' could not be checked: ' + e.message); }
+    const t = tally();
+    try { checkPoint(id, p, t, input.kind, input.subject); } catch (e) { problems.push(id + ' could not be checked: ' + e.message); }
+    // A point just written or adapted must have a summary (needSummary, from content/pipeline.py). An older point only warns.
+    if (input.needSummary && t.bare.length) problems.push(id + ' has no summary. Write one or two sentences, at most ' + SUMMARY_MOST + ' words, on what the card covers');
     for (const k of ['a', 'b']) {
       const q = p && p[k] && p[k].q, same = typeof q === 'string' ? twins(qs.map, id, k, p[k]) : [];
       if (same.length) problems.push(id + k + ' asks the same question, word for word, as ' + same.join(' and ') + ': ' + q.trim() + ' Word it differently.');
@@ -189,7 +221,7 @@ for (const [name, points] of Object.entries(C.MADE_BANKS)) {
     seen.add(id);
   }
 }
-const courseIds = new Set();
+const courseIds = new Set(), courseBare = [];
 for (const c of COURSES) {
   const t = tally(), isMade = c !== C.EDEXCEL;
   if (!c.id || !c.course || !c.year || !c.name || !c.note) problems.push((c.id || 'a course') + ' is missing its id, course, year, name or note');
@@ -220,6 +252,7 @@ for (const c of COURSES) {
       }
     }
   }
+  courseBare.push(...t.bare);
   report(c.course + ', ' + c.year, t, isMade && c.id);
 }
 for (const [id, p] of Object.entries(BANK)) if (p.wants !== undefined) problems.push(id + ' has wants in the bank. Publish leaves them out: publish its course again');
@@ -232,6 +265,10 @@ for (const m of folderProblems(shownPics)) problems.push(m);
 for (const id of [...TOPIC.chapters.map(c => c.id), ...MATHS.chapters.map(c => c.id)]) if (ids.has(id)) problems.push(id + ' clashes with a course chapter id');
 for (const id of ids) if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) problems.push(id + ' is not a chapter id: lower-case letters and numbers joined by dashes');
 
+/* Points with no summary yet: a warning, not a failure, until every course has them. A point listed by several courses
+   is counted once. */
+const bare = new Set([...nsw.bare, ...bank.bare, ...courseBare]);
+if (bare.size) warnings.push(bare.size + ' points have no summary yet. Each course above says how many of its points are missing one.');
 let mpts = 0, mforms = 0;
 for (const ch of MATHS.chapters) for (const p of ch.points) {
   mpts++; mforms += p.forms.length;

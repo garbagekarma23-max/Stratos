@@ -151,7 +151,7 @@ function cardEl(i) {
   sec.className = 'slide card'; sec.dataset.i = i;
   sec.innerHTML =
     '<p class="meta"><span>Point ' + (p.pi + 1) + ' of ' + ch.points.length + '</span>' + (isDraft(ch) ? DRAFT : '') + '</p>' +
-    '<h2 class="ctitle">' + esc(p.title) + '</h2>' +
+    '<h2 class="ctitle">' + esc(p.title) + '</h2>' + leadHtml(p) +
     '<div class="lines">' + cardHtml(p) + '</div>' +
     '<p class="rem"><b>Remember</b>' + tx(p.remember) + '</p>' +
     '<div class="foot"><button class="next" type="button" data-act="nextslide">Check it' + IC.down + '</button>' + fbLink(p.id, 'card') + '</div>';
