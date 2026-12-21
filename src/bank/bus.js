@@ -4,6 +4,7 @@
 MADE_BANKS.bus = {
   "bus-business": {
     "title": "What a business is",
+    "summary": "What a business is, the resources it brings together to provide goods or services, why most aim for profit, and how not-for-profit organisations differ.",
     "card": [
       "A business is an organisation that provides goods or services to customers. Businesses are the focus of this course.",
       "To do this, a business brings together resources: people, money, materials, equipment and premises (the buildings it works from).",
@@ -37,6 +38,7 @@ MADE_BANKS.bus = {
   },
   "bus-goods-services": {
     "title": "Goods and services",
+    "summary": "How goods differ from services, how a café sells both, and a simple question for telling them apart, including a service done on something the customer already owns.",
     "card": [
       [
         "Goods",
@@ -76,6 +78,7 @@ MADE_BANKS.bus = {
   },
   "bus-profit": {
     "title": "Profit",
+    "summary": "How profit is worked out from revenue and expenses, what it does for owners and the business, and why a business cannot keep making losses.",
     "card": [
       "Revenue is the money a business earns from selling its goods or services. Expenses are the costs of running the business, such as wages, rent and stock.",
       "Profit is revenue minus expenses. It is what is left over once every expense has been paid out of revenue.",
@@ -104,6 +107,7 @@ MADE_BANKS.bus = {
   },
   "bus-business-economy": {
     "title": "Business in the economy",
+    "summary": "How wages from businesses support other jobs, how company tax pays for services such as schools, why more output usually lifts living standards, and how pollution can affect people nearby.",
     "card": [
       [
         "Jobs and incomes",
@@ -149,6 +153,7 @@ MADE_BANKS.bus = {
   },
   "bus-entrepreneurship-innovation": {
     "title": "Entrepreneurship and innovation",
+    "summary": "What makes someone an entrepreneur, why innovation need not be a world first, and how one business's new product or method pushes rivals to improve or lose customers.",
     "card": [
       [
         "Entrepreneur",
@@ -188,6 +193,7 @@ MADE_BANKS.bus = {
   },
   "bus-size-business": {
     "title": "Size of a business",
+    "summary": "How the ABS groups businesses as small, medium or large by the number of people they employ, with an example of each size.",
     "card": [
       "Businesses can be grouped by size. The Australian Bureau of Statistics (ABS) sorts them by how many people they employ, not by their sales or profit.",
       [
@@ -224,6 +230,7 @@ MADE_BANKS.bus = {
   },
   "bus-industry-sectors": {
     "title": "Industry sectors",
+    "summary": "How businesses are grouped into primary, secondary, tertiary, quaternary and quinary sectors by what they do, and how one product such as bread passes through several.",
     "card": [
       "Businesses can be grouped into industry sectors by what they do. Primary businesses take natural resources from the environment, such as farming, fishing, forestry and mining.",
       "Secondary businesses turn raw materials into goods, such as manufacturing, food processing and construction. Tertiary businesses sell services, such as retail, banking and hairdressing.",
@@ -247,6 +254,7 @@ MADE_BANKS.bus = {
   },
   "bus-local-national-global-businesses": {
     "title": "Local, national and global businesses",
+    "summary": "How businesses are grouped as local, national or global by their geographic reach rather than where their customers come from, with an example of each.",
     "card": [
       "Businesses can be grouped by their geographic reach: the area where they sell and operate. Where their customers happen to come from does not decide it.",
       [
@@ -289,6 +297,7 @@ MADE_BANKS.bus = {
   },
   "bus-sole-traders-partnerships": {
     "title": "Sole traders and partnerships",
+    "summary": "What makes a business unincorporated, how sole traders and partnerships are owned and run, why both are easy to start, and what unlimited liability puts at risk.",
     "card": [
       "An unincorporated business is not a legal entity separate from its owners. In law, the owners and the business are treated as the same.",
       [
@@ -328,6 +337,7 @@ MADE_BANKS.bus = {
   },
   "bus-companies-limited-liability": {
     "title": "Companies and limited liability",
+    "summary": "What a company can do as a legal entity separate from its owners, what limited liability means for shareholders, and how private (Pty Ltd) and public (Ltd) companies differ.",
     "card": [
       "An incorporated business, or company, is a legal entity separate from its owners. It can own property, sign contracts, and sue or be sued in its own name.",
       "The owners of a company are its shareholders. Their liability is limited: if the company fails, they can lose only the money they put in, not their own homes or savings.",
@@ -367,6 +377,7 @@ MADE_BANKS.bus = {
   },
   "bus-government-enterprises": {
     "title": "Government enterprises",
+    "summary": "What a government enterprise is, such as Australia Post, the services it provides, why a profit does not change that, and how it differs from a public company.",
     "card": [
       "A government enterprise is a business owned by a government. This can be the federal, a state or a local government. Australia Post, owned by the Australian Government, is one example.",
       "It exists to provide a service the government wants provided, such as mail, water or public transport. It often serves everyone, even places where a private business might not make money.",
@@ -400,6 +411,7 @@ MADE_BANKS.bus = {
   },
   "bus-external-environment": {
     "title": "The external environment",
+    "summary": "What the external environment is, how its general and market parts differ, and how a business responds to forces it cannot control, such as a new law.",
     "card": [
       "The external environment is made up of forces outside a business that it cannot control. Because it cannot change them, a business must respond to them.",
       [
@@ -439,6 +451,7 @@ MADE_BANKS.bus = {
   },
   "bus-economic-financial-influences": {
     "title": "Economic and financial influences",
+    "summary": "How growth and recession, inflation, the value of the Australian dollar and interest rates each affect a business and its customers, including what a stronger dollar does to trade.",
     "card": [
       [
         "Growth and recession",
@@ -484,6 +497,7 @@ MADE_BANKS.bus = {
   },
   "bus-social-legal-political-influences": {
     "title": "Social, legal and political influences",
+    "summary": "How changing tastes and values, an ageing population, the laws a business must follow and government policies affect how it operates, and how a policy differs from a law.",
     "card": [
       "Some influences come from society and government. A business cannot control them, so it must change how it operates to fit them.",
       [
@@ -526,6 +540,7 @@ MADE_BANKS.bus = {
   },
   "bus-technological-geographic-institutional-influences": {
     "title": "Technological, geographic and institutional influences",
+    "summary": "How new technology, distance and climate, and rule-setting bodies such as the ATO and the ACCC influence a business from outside, from online ordering to demand for sunscreen.",
     "card": [
       "These three influences come from outside a business. It cannot control them, but it must respond to them.",
       [
@@ -568,6 +583,7 @@ MADE_BANKS.bus = {
   },
   "bus-customers-suppliers-competitors": {
     "title": "Customers, suppliers and competitors",
+    "summary": "What the market environment is, and how a business's customers, suppliers and competitors each affect it directly.",
     "card": [
       "The market environment, also called the operating environment, is the part of the external environment closest to a business. It is made up of its customers, suppliers and competitors, and it affects that business directly.",
       [
@@ -610,6 +626,7 @@ MADE_BANKS.bus = {
   },
   "bus-internal-environment": {
     "title": "The internal environment",
+    "summary": "What the internal environment is, and the factors inside a business that owners and managers control: products and location, resources, and management and culture.",
     "card": [
       "The internal environment is the set of factors inside a business that its owners and managers can control. Customers, suppliers and competitors sit outside the business, so they are not part of it.",
       [
@@ -652,6 +669,7 @@ MADE_BANKS.bus = {
   },
   "bus-establishment-growth": {
     "title": "Establishment and growth",
+    "summary": "What the business life cycle is, why establishment is its riskiest stage, and the challenges growth brings, such as handing tasks to managers and finding more finance.",
     "card": [
       "The business life cycle describes the stages a business can pass through over time. Establishment and growth are the first two stages.",
       [
@@ -691,6 +709,7 @@ MADE_BANKS.bus = {
   },
   "bus-maturity-after": {
     "title": "Maturity and after",
+    "summary": "What happens at maturity, as sales level off and the market is often crowded with rivals, and what steady state, renewal through new products or markets, and decline each involve.",
     "card": [
       "At maturity, sales level off after the growth stage. The business is well known, but the market is often crowded with rivals and new growth is hard to find.",
       [
@@ -728,6 +747,7 @@ MADE_BANKS.bus = {
   },
   "bus-businesses-close": {
     "title": "Why businesses close",
+    "summary": "Why owners close a business by choice, what insolvency means, and the legal processes that can follow: bankruptcy, run by a trustee, and liquidation, run by a liquidator.",
     "card": [
       [
         "Voluntary closure",
@@ -773,6 +793,7 @@ MADE_BANKS.bus = {
   },
   "bus-managers-do": {
     "title": "What managers do",
+    "summary": "What planning, organising, leading and controlling each involve for a manager, and how the results of controlling can change the other three roles.",
     "card": [
       [
         "Planning",
@@ -807,6 +828,7 @@ MADE_BANKS.bus = {
   },
   "bus-management-skills": {
     "title": "Management skills",
+    "summary": "The skills managers use: working well with people, communicating clearly, making decisions and solving problems, and planning ahead while changing course when conditions change.",
     "card": [
       [
         "Interpersonal skills",
@@ -842,6 +864,7 @@ MADE_BANKS.bus = {
   },
   "bus-stakeholders": {
     "title": "Stakeholders",
+    "summary": "Who a business's stakeholders are, from owners and employees to the government and the community, what each wants from it, and how managers weigh their clashing interests.",
     "card": [
       "A stakeholder is any person or group with an interest in a business, or who is affected by what it does. They do not have to own it.",
       "Common stakeholders are owners, employees, customers, suppliers, the government and the community. Each wants something different from the business.",
@@ -870,6 +893,7 @@ MADE_BANKS.bus = {
   },
   "bus-corporate-social-responsibility": {
     "title": "Corporate social responsibility",
+    "summary": "What corporate social responsibility means, why obeying the law is not enough to show it, examples such as cutting waste, and its short-term cost and possible gain in reputation.",
     "card": [
       "Corporate social responsibility (CSR) means a business acts for the good of society and the environment. It does this beyond what the law requires.",
       "Obeying the law is the minimum. A business that only does what the law demands is not showing CSR.",
@@ -903,6 +927,7 @@ MADE_BANKS.bus = {
   },
   "bus-management-triple-bottom-line": {
     "title": "Management and the triple bottom line",
+    "summary": "How the triple bottom line judges a business on financial, social and environmental results rather than profit alone, with examples of what each result covers.",
     "card": [
       "The triple bottom line judges a business on three kinds of result, not on profit alone. The three are financial, social and environmental.",
       ["Financial", "profit, sales and returns to owners. This is the result a business has always measured."],
@@ -942,6 +967,7 @@ MADE_BANKS.bus = {
   },
   "bus-classical-scientific-approach": {
     "title": "The classical scientific approach",
+    "summary": "How Frederick Taylor's classical scientific approach breaks work into timed tasks done one best way and pays for output, and how it raised productivity but could make work dull.",
     "card": [
       "The classical scientific approach was developed by Frederick Taylor. He studied work closely to find the most efficient way to do each job.",
       "Work is broken into simple tasks, and each task is timed and measured. Workers are trained to do the task the one best way.",
@@ -975,6 +1001,7 @@ MADE_BANKS.bus = {
   },
   "bus-classical-bureaucratic-approach": {
     "title": "The classical bureaucratic approach",
+    "summary": "How the classical bureaucratic approach of Max Weber and Henri Fayol runs a business through a chain of command, set roles and written procedures, and the delays this can cause.",
     "card": [
       "The classical bureaucratic approach manages a business through a clear structure and written rules. It draws on the ideas of Max Weber and Henri Fayol.",
       "Authority comes from the top. A hierarchy is a chain of command, where each worker reports to one manager above them.",
@@ -1008,6 +1035,7 @@ MADE_BANKS.bus = {
   },
   "bus-behavioural-approach": {
     "title": "The behavioural approach",
+    "summary": "What Elton Mayo's Hawthorne studies found about attention and output, why pay is not the only motivator, and how managers using the behavioural approach lead and consult.",
     "card": [
       "The behavioural approach says that people are not machines. How workers feel about their job and their team affects how well they work.",
       "Elton Mayo led the best-known Hawthorne studies, at a factory near Chicago in the late 1920s and early 1930s. Output often rose when workers were given attention, even when conditions did not improve.",
@@ -1041,6 +1069,7 @@ MADE_BANKS.bus = {
   },
   "bus-political-approach": {
     "title": "The political approach",
+    "summary": "How the political approach sees a business as groups competing for budget, staff and equipment, and how bargaining and alliances shape a manager's decisions.",
     "card": [
       "The political approach sees a business as a collection of groups, such as departments, teams and owners. Each group has its own interests and goals.",
       "These groups compete for limited power and resources, such as budget, staff and equipment. Their interests can clash.",
@@ -1074,6 +1103,7 @@ MADE_BANKS.bus = {
   },
   "bus-systems-approach": {
     "title": "The systems approach",
+    "summary": "How the systems approach sees a business as connected parts that turn inputs into outputs, what makes it an open system, and how managers look at the parts together.",
     "card": [
       "The systems approach sees a business as a system: a set of connected parts that work together. A change in one part can affect the others.",
       "A system takes in inputs, such as labour, materials and money. It transforms them through its processes and produces outputs, such as goods and services.",
@@ -1107,6 +1137,7 @@ MADE_BANKS.bus = {
   },
   "bus-contingency-approach": {
     "title": "The contingency approach",
+    "summary": "Why the contingency approach says there is no single best way to manage, what managers weigh before choosing a style, and how it borrows from other approaches.",
     "card": [
       "The contingency approach says there is no single best way to manage. The right approach depends on the situation.",
       "Managers look at the problem in front of them, such as how urgent it is, how skilled the staff are and how much change is happening. Then they choose a style to suit.",
@@ -1140,6 +1171,7 @@ MADE_BANKS.bus = {
   },
   "bus-forces-change": {
     "title": "Forces for change",
+    "summary": "What a force for change is, external forces such as new laws, internal forces such as low staff morale, and how the business still decides whether to respond.",
     "card": [
       "A force for change is something that pushes a business to change how it operates. Forces can come from outside the business or from inside it.",
       [
@@ -1179,6 +1211,7 @@ MADE_BANKS.bus = {
   },
   "bus-resistance-change": {
     "title": "Resistance to change",
+    "summary": "Who resists change in a business and why: cost, fear of the unknown, losing status, habit and poor communication, and how resistance can slow or stop a change.",
     "card": [
       "Resistance to change is when people in a business oppose or delay a change. It can come from employees, managers or others affected, and it can slow a change down or stop it.",
       [
@@ -1221,6 +1254,7 @@ MADE_BANKS.bus = {
   },
   "bus-managing-change-well": {
     "title": "Managing change well",
+    "summary": "How managers help change succeed by explaining it and involving staff, setting clear goals for what changes and when, and giving training and support along the way.",
     "card": [
       "Change is more likely to succeed when managers plan how to bring people with them. Good management of change deals with the people side as well as the new system or process.",
       [
@@ -1263,6 +1297,7 @@ MADE_BANKS.bus = {
   },
   "bus-force-field-analysis": {
     "title": "Force field analysis",
+    "summary": "How Kurt Lewin's force field analysis weighs driving forces against restraining forces for a proposed change, and how a manager can tip the balance.",
     "card": [
       "Force field analysis is a model created by Kurt Lewin. It helps a business look at a proposed change by listing the forces on each side.",
       ["Driving forces", "push towards the change. Examples are falling sales, a new competitor or a new law."],
@@ -1299,6 +1334,7 @@ MADE_BANKS.bus = {
   },
   "bus-decision-start-business": {
     "title": "The decision to start a business",
+    "summary": "Why people start a business, such as being their own boss, and how an owner weighs their skills, money and the risk of losing money or time before deciding.",
     "card": [
       "People start a business for different reasons. Some want to be their own boss and make their own decisions.",
       "Others want to follow an idea or interest, or to earn more than they could as an employee. Earning more is not guaranteed.",
@@ -1332,6 +1368,7 @@ MADE_BANKS.bus = {
   },
   "bus-market-research-new-business": {
     "title": "Market research for a new business",
+    "summary": "Why a new business does market research before spending money, the four questions it asks, and how primary research differs from secondary research, with examples of each.",
     "card": [
       "Market research is collecting and studying information about a market. For a new business, it is done before the business starts and before money is spent, so mistakes cost less.",
       "It asks four things: who the customers are, what they want, what competitors already offer, and whether enough people will buy.",
@@ -1371,6 +1408,7 @@ MADE_BANKS.bus = {
   },
   "bus-choosing-location": {
     "title": "Choosing a location",
+    "summary": "How a business's location affects its costs and sales, through nearness to customers, suppliers and staff, the rent on each site, and nearby competitors.",
     "card": [
       "Location is where a business sets up. The owner chooses it, and it affects both costs and sales.",
       [
@@ -1413,6 +1451,7 @@ MADE_BANKS.bus = {
   },
   "bus-financing-new-business": {
     "title": "Financing a new business",
+    "summary": "Where a new business's start-up money can come from, how equity and debt differ in control, interest and risk, and what happens to a loan if the business fails.",
     "card": [
       "A new business needs money before it earns any. The owner has to decide where that start-up money will come from.",
       [
@@ -1452,6 +1491,7 @@ MADE_BANKS.bus = {
   },
   "bus-resources-needed-start": {
     "title": "Resources needed to start",
+    "summary": "The resources a new business needs before it can trade: premises and equipment, stock and staff, and systems for recording money and taking orders and payments.",
     "card": [
       "A new business needs resources before it can trade. Planning them in advance helps the owner avoid running short once customers arrive.",
       [
@@ -1489,6 +1529,7 @@ MADE_BANKS.bus = {
   },
   "bus-business-plan-matters": {
     "title": "Why a business plan matters",
+    "summary": "What a business plan is and three ways it helps: guiding decisions, showing lenders and investors the business is realistic, and giving a standard to compare results against.",
     "card": [
       "A business plan is a written document that sets out what a business wants to achieve and how it will get there.",
       "It guides decisions. Owners and managers can check a choice against the plan and ask if it moves the business toward its goals.",
@@ -1522,6 +1563,7 @@ MADE_BANKS.bus = {
   },
   "bus-vision-mission-goals": {
     "title": "Vision, mission and goals",
+    "summary": "How a business's vision, mission and goals differ, and why a goal must be measurable with a time limit, shown by a goal and a statement that is not one.",
     "card": [
       [
         "Vision",
@@ -1561,6 +1603,7 @@ MADE_BANKS.bus = {
   },
   "bus-swot-analysis": {
     "title": "SWOT analysis",
+    "summary": "How a SWOT analysis sorts what affects a business into strengths and weaknesses inside it and opportunities and threats outside it, and how a business plans around each.",
     "card": [
       "A SWOT analysis is a list that helps a business plan. It sorts what affects the business into four groups: strengths, weaknesses, opportunities and threats.",
       [
@@ -1600,6 +1643,7 @@ MADE_BANKS.bus = {
   },
   "bus-parts-business-plan": {
     "title": "Parts of a business plan",
+    "summary": "What the marketing, operations, finance and human resources parts of a business plan each cover, and how their goals and actions work towards the overall goals.",
     "card": [
       "A business plan is split into parts. Each part has its own goals and actions, and together they work towards the business's overall goals.",
       [
@@ -1632,6 +1676,7 @@ MADE_BANKS.bus = {
   },
   "bus-levels-planning": {
     "title": "Levels of planning",
+    "summary": "How strategic, tactical and operational plans differ in time span and in how much of the business they cover, with an example of each, and how they support each other.",
     "card": [
       [
         "Strategic plan",
@@ -1674,6 +1719,7 @@ MADE_BANKS.bus = {
   },
   "bus-monitoring-performance": {
     "title": "Monitoring performance",
+    "summary": "How a business compares actual results with its plan, what favourable and unfavourable variances are, and why monitoring only helps when the owner acts on it.",
     "card": [
       "Monitoring performance means checking how the business is actually going. The owner compares actual results, such as sales or costs, with the figures in the plan.",
       "The gap between an actual result and the planned result is called a variance. A favourable variance is better than planned, such as sales above target or costs below budget.",
@@ -1707,6 +1753,7 @@ MADE_BANKS.bus = {
   },
   "bus-benchmarking": {
     "title": "Benchmarking",
+    "summary": "What benchmarking is, the standards a business can compare itself with, how it picks a measure and works to close a gap, and how a benchmark differs from a plan.",
     "card": [
       "Benchmarking is comparing a business's results with a standard. The standard might be a competitor, the industry average or the best business in the field.",
       "The business picks a measure, such as the cost of making each item or the time taken to serve a customer. It then compares its own figure with the benchmark.",
@@ -1740,6 +1787,7 @@ MADE_BANKS.bus = {
   },
   "bus-contingency-planning": {
     "title": "Contingency planning",
+    "summary": "How managers build a contingency plan: listing events that could harm the business, judging how likely and serious each is, and setting out a response, such as a backup supplier.",
     "card": [
       "A contingency plan is a set of steps a business prepares in case something goes wrong. The problem may never happen, but the business is ready if it does.",
       "Managers start by listing events that could harm the business, such as a main supplier failing, a power outage or a fire. They then judge how likely each is and how badly it would hurt.",
@@ -1773,6 +1821,7 @@ MADE_BANKS.bus = {
   },
   "bus-small-businesses-succeed-or": {
     "title": "Why small businesses succeed or fail",
+    "summary": "What planning, finance, sound management and knowing the customer each mean for a small business, and how cash going out faster than it comes in can bring failure.",
     "card": [
       "Small businesses are more likely to succeed when they have good planning, enough money, sound management and a clear understanding of their customers.",
       [

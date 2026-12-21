@@ -1667,14 +1667,14 @@ MADE_BANKS.bio = {
         "x": {"min": 0, "max": 8.5, "label": "Time (h)", "step": 2},
         "y": {"min": 2, "max": 12, "label": "Blood glucose (mmol/L)", "step": 1},
         "items": [
-          {"type": "shade", "poly": [[0, 4], [8.5, 4], [8.5, 8], [0, 8]], "label": "normal range", "at": [5.0, 7.0]},
+          {"type": "shade", "poly": [[0, 4], [8.5, 4], [8.5, 8], [0, 8]], "label": "normal range", "at": [5, 7]},
           {
             "type": "curve",
             "id": "g",
-            "points": [[0, 5.5], [1, 5.5], [1.75, 9.4], [2.6, 7.6], [3.5, 6.0], [5, 5.0], [6.5, 3.8], [7.2, 4.3], [7.5, 4.8]],
+            "points": [[0, 5.5], [1, 5.5], [1.75, 9.4], [2.6, 7.6], [3.5, 6], [5, 5], [6.5, 3.8], [7.2, 4.3], [7.5, 4.8]],
             "smooth": true
           },
-          {"type": "arrow", "from": [1, 11.0], "to": [1, 6.0], "label": "meal", "pos": "above"},
+          {"type": "arrow", "from": [1, 11], "to": [1, 6], "label": "meal", "pos": "above"},
           {"type": "text", "at": [2.4, 8.6], "label": "insulin", "pos": "right"},
           {"type": "text", "at": [6.5, 3.65], "label": "glucagon", "pos": "below"}
         ]
@@ -1964,6 +1964,7 @@ MADE_BANKS.bio = {
   },
   "bio-cell-theory-2": {
     "title": "Cell theory",
+    "summary": "The three parts of cell theory, what makes the cell the basic unit of life, and examples of single-celled and many-celled organisms.",
     "card": [
       "Cell theory has three parts. The first is that all living things are made of one or more cells.",
       "The second is that the cell is the basic unit of life. It is the smallest thing that can carry out the functions of life, such as growing, using energy and responding to its surroundings. Molecules inside a cell are smaller, but they cannot live on their own.",
@@ -1997,6 +1998,7 @@ MADE_BANKS.bio = {
   },
   "bio-prokaryotic-eukaryotic-cells-2": {
     "title": "Prokaryotic and eukaryotic cells",
+    "summary": "How prokaryotic and eukaryotic cells differ in where their DNA sits and in membrane-bound organelles, what those organelles do for a cell, and the parts both types share.",
     "card": [
       [
         "Prokaryotic cell",
@@ -2036,6 +2038,7 @@ MADE_BANKS.bio = {
   },
   "bio-surface-area-volume-ratio-2": {
     "title": "Surface area to volume ratio",
+    "summary": "How materials enter and leave a cell across its surface, why the surface area to volume ratio falls as a cell grows, and how this limits cell size.",
     "card": [
       "Materials such as oxygen and nutrients enter a cell, and wastes leave it, across its surface. The surface area is the total area of the cell's outer surface.",
       "The volume is the space inside the cell. The inside needs a supply of materials, and the demand grows with volume.",
@@ -2069,6 +2072,7 @@ MADE_BANKS.bio = {
   },
   "bio-organelles-their-jobs-2": {
     "title": "Organelles and their jobs",
+    "summary": "What the nucleus, mitochondria, ribosomes and chloroplasts each do in a cell, and why having separate organelles lets a cell carry out many tasks at once.",
     "card": [
       "Organelles are small structures inside a cell. Each one does a particular job, so the cell can carry out many tasks at once.",
       ["Nucleus", "holds the cell's DNA, which contains the instructions for making proteins."],
@@ -2098,6 +2102,7 @@ MADE_BANKS.bio = {
   },
   "bio-plant-animal-cells-compared-2": {
     "title": "Plant and animal cells compared",
+    "summary": "The parts plant and animal cells share, and how the cell wall, chloroplasts and large central vacuole set plant cells apart.",
     "card": [
       "Plant cells and animal cells are both eukaryotic. Both have a nucleus, mitochondria, ribosomes and a plasma membrane.",
       [
@@ -2142,6 +2147,7 @@ MADE_BANKS.bio = {
   },
   "bio-fluid-mosaic-model-2": {
     "title": "The fluid mosaic model",
+    "summary": "How phospholipids arrange themselves in the plasma membrane, where proteins, cholesterol and carbohydrates sit, and why the model is called fluid mosaic.",
     "card": [
       "The plasma membrane is made of a phospholipid bilayer: two layers of phospholipids. Each phospholipid has a water-loving head and two water-fearing tails.",
       "The heads face the watery fluid inside and outside the cell. The tails face each other in the middle, away from water.",
@@ -2175,6 +2181,7 @@ MADE_BANKS.bio = {
   },
   "bio-diffusion-osmosis-2": {
     "title": "Diffusion and osmosis",
+    "summary": "What diffusion and osmosis are, why water moves towards the side with more solute, and what happens to particle movement at equilibrium.",
     "card": [
       [
         "Diffusion",
@@ -2214,6 +2221,7 @@ MADE_BANKS.bio = {
   },
   "bio-facilitated-diffusion-active-transport": {
     "title": "Facilitated diffusion and active transport",
+    "summary": "Why ions and glucose cross the plasma membrane through transport proteins, and how facilitated diffusion and active transport differ in direction and in their use of ATP.",
     "card": [
       "Many substances, such as ions and glucose, cannot easily cross the phospholipid part of the plasma membrane. They cross through transport proteins instead.",
       [
@@ -2253,6 +2261,7 @@ MADE_BANKS.bio = {
   },
   "bio-binary-fission": {
     "title": "Binary fission",
+    "summary": "How bacteria divide by binary fission, from copying their circular DNA to splitting in two, why the new cells are usually identical, and how fast it can happen.",
     "card": [
       "Binary fission is how prokaryotes such as bacteria divide. Prokaryotes have no nucleus, and one cell becomes two cells.",
       "First the cell copies its circular DNA. The two copies attach to different parts of the cell membrane.",
@@ -2286,6 +2295,7 @@ MADE_BANKS.bio = {
   },
   "bio-eukaryotic-cell-cycle": {
     "title": "The eukaryotic cell cycle",
+    "summary": "The three parts of the eukaryotic cell cycle, interphase, mitosis and cytokinesis, and what happens to the cell, its DNA and its nucleus in each.",
     "card": [
       "The cell cycle is the series of events from one cell division to the next. In eukaryotic cells it has three parts: interphase, mitosis and cytokinesis.",
       [
@@ -2318,6 +2328,7 @@ MADE_BANKS.bio = {
   },
   "bio-stages-mitosis": {
     "title": "Stages of mitosis",
+    "summary": "How copied chromosomes form sister chromatids, and what happens in prophase, metaphase, anaphase and telophase to give two identical nuclei.",
     "card": [
       "Before mitosis, each chromosome is copied. It then has two identical sister chromatids joined together. Mitosis shares these copies equally between two nuclei.",
       ["Prophase", "the chromosomes coil up and become visible. The nuclear membrane breaks down."],
@@ -2344,6 +2355,7 @@ MADE_BANKS.bio = {
   },
   "bio-apoptosis": {
     "title": "Apoptosis",
+    "summary": "What happens to a cell during apoptosis, the damaged and unneeded cells it removes, such as tissue between developing fingers, and how it differs from necrosis.",
     "card": [
       "Apoptosis is programmed cell death. The cell follows its own set of internal instructions and breaks itself down in a controlled way.",
       "The cell shrinks and its contents are packaged into small pieces. Neighbouring cells or immune cells then take up these pieces, so nothing harmful spills into the tissue.",
@@ -2377,6 +2389,7 @@ MADE_BANKS.bio = {
   },
   "bio-cancer-cell-cycle": {
     "title": "Cancer and the cell cycle",
+    "summary": "How a mutation in a gene that controls the cell cycle can lead to uncontrolled division, how benign and malignant tumours differ, and why most mutations do not cause cancer.",
     "card": [
       "Some genes control when a cell divides and when it stops. A mutation is a change in the DNA sequence of a gene.",
       "A mutation in one of these genes can stop the cell cycle from being controlled. The cell may then divide again and again when it should not.",
@@ -2410,6 +2423,7 @@ MADE_BANKS.bio = {
   },
   "bio-stem-cells": {
     "title": "Stem cells",
+    "summary": "What makes a cell a stem cell, how totipotent and pluripotent cells differ and where each is found, and why cells differentiate without their DNA changing.",
     "card": [
       "A stem cell can renew itself by dividing to make more stem cells. It can also differentiate, which means it becomes a specialised cell with a particular job.",
       [
@@ -2449,6 +2463,7 @@ MADE_BANKS.bio = {
   },
   "bio-levels-organisation-2": {
     "title": "Levels of organisation",
+    "summary": "What tissues, organs and systems are, with muscle tissue, the stomach and the digestive system as examples, and how a specialised cell's structure suits its job.",
     "card": [
       "Cells in a multicellular organism are specialised. Each type has a structure that suits its job.",
       ["Tissue", "a group of similar cells that work together to do one job, such as muscle tissue."],
@@ -2477,6 +2492,7 @@ MADE_BANKS.bio = {
   },
   "bio-water-transport-plants": {
     "title": "Water transport in plants",
+    "summary": "What xylem carries and in which direction, what transpiration is, how water molecules sticking together let the pull reach the roots, and why the plant needs no pump.",
     "card": [
       "Xylem is a tissue of tubes that carries water and dissolved minerals from the roots up to the stem and leaves. Water moves in one direction only: upward.",
       "Transpiration is the loss of water vapour from a leaf, mostly through tiny pores. As water leaves the leaf, it creates a pull on the water in the xylem.",
@@ -2510,6 +2526,7 @@ MADE_BANKS.bio = {
   },
   "bio-stomata": {
     "title": "Stomata",
+    "summary": "How guard cells open and close stomata, which gases pass through them, the trade-off between gas exchange and water loss, and the conditions that open or close them.",
     "card": [
       "Stomata are tiny pores, mostly on the underside of leaves. Each pore sits between two guard cells, which change shape to open or close it.",
       "When a stoma is open, carbon dioxide diffuses in for photosynthesis and oxygen diffuses out. Water vapour also diffuses out of the leaf.",
@@ -2543,6 +2560,7 @@ MADE_BANKS.bio = {
   },
   "bio-digestive-system": {
     "title": "The digestive system",
+    "summary": "How mechanical and chemical digestion differ, the path food takes through the gut, the roles of the liver and pancreas, and why most absorption happens in the small intestine.",
     "card": [
       [
         "Mechanical digestion",
@@ -2577,6 +2595,7 @@ MADE_BANKS.bio = {
   },
   "bio-endocrine-system": {
     "title": "The endocrine system",
+    "summary": "What endocrine glands such as the pancreas and thyroid release, how hormones travel around the body, and what makes a cell a target cell for a hormone.",
     "card": [
       "The endocrine system is made of glands, such as the pancreas and thyroid. Glands release hormones, which are chemical messengers.",
       "Hormones are released straight into the blood. The blood carries them around the body.",
@@ -2610,6 +2629,7 @@ MADE_BANKS.bio = {
   },
   "bio-excretory-system": {
     "title": "The excretory system",
+    "summary": "How the kidneys filter blood, remove urea made from breaking down proteins, keep water and salt levels steady, and send urine to the bladder.",
     "card": [
       "The kidneys filter the blood. Useful substances such as water and salts are mostly taken back into the blood, and waste is left behind.",
       [
@@ -2649,6 +2669,7 @@ MADE_BANKS.bio = {
   },
   "bio-homeostasis": {
     "title": "Homeostasis",
+    "summary": "What homeostasis keeps stable, with body temperature, blood glucose and water balance as examples, and what a stimulus, receptor, control centre and effector each do.",
     "card": [
       "Homeostasis is the process of keeping the internal environment of the body stable, within a narrow range, even when the outside conditions change. Body temperature, blood glucose and water balance are examples.",
       "A stimulus is a change in the internal or external environment. A receptor is a cell or structure that detects the stimulus.",
@@ -2672,6 +2693,7 @@ MADE_BANKS.bio = {
   },
   "bio-regulating-blood-glucose": {
     "title": "Regulating blood glucose",
+    "summary": "How the pancreas uses insulin and glucagon to keep blood glucose in a narrow range after meals and between them, and what goes wrong in type 1 diabetes.",
     "card": [
       "Cells use glucose from the blood to release energy. Blood glucose must stay within a narrow range, so hormones adjust it. The pancreas detects the level and releases the hormones.",
       [
@@ -2739,6 +2761,7 @@ MADE_BANKS.bio = {
   },
   "bio-regulating-water-balance": {
     "title": "Regulating water balance",
+    "summary": "How the body gains and loses water, how the hypothalamus detects a change in the blood, and how ADH from the pituitary gland changes what the kidneys reabsorb.",
     "card": [
       "The body must keep the water in its blood and tissues within a narrow range. Water is lost in urine, sweat and breath, and gained from food and drink.",
       "When the body is short of water, the blood becomes more concentrated. Receptors in the hypothalamus detect this change.",
@@ -2772,6 +2795,7 @@ MADE_BANKS.bio = {
   },
   "bio-when-homeostasis-fails": {
     "title": "When homeostasis fails",
+    "summary": "How homeostasis fails when regulation breaks down or is overwhelmed, with type 1 diabetes, hypoglycaemia and hyperthyroidism as examples and the effects of each.",
     "card": [
       "Homeostasis fails when a regulating mechanism breaks down or is pushed further than it can correct. The internal environment then drifts outside its normal range.",
       [
@@ -2814,6 +2838,7 @@ MADE_BANKS.bio = {
   },
   "bio-aims-hypotheses-models-theories": {
     "title": "Aims, hypotheses, models and theories",
+    "summary": "How an aim, a hypothesis, a model and a theory differ in an investigation, with an example of each, and how a law differs from a theory.",
     "card": [
       [
         "Aim",
@@ -2859,6 +2884,7 @@ MADE_BANKS.bio = {
   },
   "bio-methods-biology": {
     "title": "Methods in biology",
+    "summary": "How controlled experiments, correlational studies, fieldwork and modelling work, and the kinds of biology question each one suits.",
     "card": [
       [
         "Controlled experiment",
@@ -2904,6 +2930,7 @@ MADE_BANKS.bio = {
   },
   "bio-accuracy-precision-validity-biology": {
     "title": "Accuracy, precision and validity",
+    "summary": "What accuracy, precision and validity mean in an investigation, with examples, and how a result can be precise but off target or a study accurate but not valid.",
     "card": [
       [
         "Accuracy",
@@ -2946,6 +2973,7 @@ MADE_BANKS.bio = {
   },
   "bio-errors-limitations-biology": {
     "title": "Errors and limitations in biology",
+    "summary": "How random and systematic errors affect results and how each is reduced, what a limitation of a method is, and how a blunder differs from both kinds of error.",
     "card": [
       [
         "Random error",
@@ -2988,6 +3016,7 @@ MADE_BANKS.bio = {
   },
   "bio-genomes-genes-alleles": {
     "title": "Genomes, genes and alleles",
+    "summary": "What a genome, a gene and an allele are, how they relate, and how carrying two different alleles of one gene, as in ABO blood groups, helps make individuals differ.",
     "card": [
       ["Genome", "all of an organism's DNA, including the genes and the DNA between them."],
       [
@@ -3027,6 +3056,7 @@ MADE_BANKS.bio = {
   },
   "bio-chromosomes-karyotypes": {
     "title": "Chromosomes and karyotypes",
+    "summary": "How DNA is packed into chromosomes, how human body cells hold 23 pairs, and what a karyotype can and cannot show, such as an extra or missing chromosome.",
     "card": [
       "In a cell's nucleus, DNA is wound around proteins and coiled tightly into structures called chromosomes. This packing lets a very long DNA molecule fit inside a tiny nucleus.",
       "Human body cells have 46 chromosomes, in 23 pairs. In each pair, one chromosome came from the mother and one from the father.",
@@ -3060,6 +3090,7 @@ MADE_BANKS.bio = {
   },
   "bio-autosomes-sex-chromosomes": {
     "title": "Autosomes and sex chromosomes",
+    "summary": "What makes chromosomes homologous, how autosomes differ from sex chromosomes, and why a male's X and Y are not a true matching pair.",
     "card": [
       "Homologous chromosomes are a matching pair, one from each parent. They are the same length and carry the same genes in the same order, but they may carry different alleles.",
       [
@@ -3099,6 +3130,7 @@ MADE_BANKS.bio = {
   },
   "bio-meiosis-2": {
     "title": "Meiosis",
+    "summary": "How meiosis turns one diploid cell into four haploid gametes in two divisions, why those cells differ genetically, and how many become sperm or an egg.",
     "card": [
       "Meiosis is cell division that makes gametes, such as sperm and egg cells. One diploid cell, with two sets of chromosomes in homologous pairs, divides twice.",
       "The two divisions make four haploid cells. Each has half the chromosome number of the parent cell. In humans, a body cell has 46 chromosomes and a gamete has 23.",
@@ -3132,6 +3164,7 @@ MADE_BANKS.bio = {
   },
   "bio-crossing-over-independent-assortment": {
     "title": "Crossing over and independent assortment",
+    "summary": "How crossing over in prophase I and independent assortment in metaphase I give gametes new combinations of alleles, and how many chromosome combinations a human cell can make.",
     "card": [
       [
         "Crossing over",
@@ -3166,6 +3199,7 @@ MADE_BANKS.bio = {
   },
   "bio-dominant-recessive-codominant-alleles": {
     "title": "Dominant, recessive and codominant alleles",
+    "summary": "How complete dominance, codominance and incomplete dominance show in a heterozygote, with AB blood and pink flowers as examples, and how alleles are written as letters.",
     "card": [
       [
         "Complete dominance",
@@ -3203,6 +3237,7 @@ MADE_BANKS.bio = {
   },
   "bio-genes-environment-epigenetics": {
     "title": "Genes, environment and epigenetics",
+    "summary": "How the same genes can give different traits in different environments, as hydrangea flower colour shows, and what epigenetic marks are and how the environment can affect them.",
     "card": [
       "Phenotype is shaped by genes, by the environment and by how the two interact. Two people with the same genes can still differ in traits such as height or skin colour.",
       [
@@ -3242,6 +3277,7 @@ MADE_BANKS.bio = {
   },
   "bio-monohybrid-crosses": {
     "title": "Monohybrid crosses",
+    "summary": "How to use a Punnett square for a cross of one gene, the genotype and phenotype ratios from two heterozygous parents, and why a small family may not match them.",
     "card": [
       "A monohybrid cross follows one gene with two alleles. A Punnett square shows the gametes (sex cells) of each parent along the sides and the possible offspring genotypes inside the boxes.",
       "Each parent gives one allele to each gamete. A heterozygous parent, such as Bb, makes two kinds of gamete, B and b, in equal numbers.",
@@ -3265,6 +3301,7 @@ MADE_BANKS.bio = {
   },
   "bio-test-crosses": {
     "title": "Test crosses",
+    "summary": "Why a dominant phenotype can hide two genotypes, and how crossing it with a homozygous recessive individual shows which one it has from the offspring.",
     "card": [
       "An individual with a dominant phenotype could be homozygous dominant (AA) or heterozygous (Aa). Both look the same, so the genotype cannot be told by looking.",
       "A test cross mates this individual with a homozygous recessive (aa). The aa partner can only pass on a, so it does not hide any allele in the offspring.",
@@ -3298,6 +3335,7 @@ MADE_BANKS.bio = {
   },
   "bio-dihybrid-crosses-linked-genes": {
     "title": "Dihybrid crosses and linked genes",
+    "summary": "How a dihybrid cross of two heterozygous parents gives a 9:3:3:1 ratio for unlinked genes, why linked genes do not, and how crossing over can separate linked alleles.",
     "card": [
       "A dihybrid cross follows two genes at once. Often both parents are heterozygous for both genes, such as RrYy. A 16-box Punnett square then shows the possible offspring.",
       [
@@ -3332,6 +3370,7 @@ MADE_BANKS.bio = {
   },
   "bio-asexual-reproduction": {
     "title": "Asexual reproduction",
+    "summary": "How binary fission, budding, fragmentation and vegetative propagation each make new organisms from one parent, with examples, and how the offspring compare with the parent.",
     "card": [
       [
         "Binary fission",
@@ -3374,6 +3413,7 @@ MADE_BANKS.bio = {
   },
   "bio-sexual-reproduction": {
     "title": "Sexual reproduction",
+    "summary": "How gametes from two parents join at fertilisation to form a zygote, why the offspring differ from each other and their parents, and how that variation can help a population.",
     "card": [
       "In sexual reproduction, two parents each make gametes. Gametes are sex cells, such as sperm and egg cells.",
       "A sperm and an egg join in fertilisation. This forms a zygote, which has a mix of genes from both parents.",
@@ -3407,6 +3447,7 @@ MADE_BANKS.bio = {
   },
   "bio-advantages-each-strategy": {
     "title": "Advantages of each strategy",
+    "summary": "What asexual and sexual reproduction each offer, with cuttings and seeds as examples, and why one suits a stable environment and the other a changing one.",
     "card": [
       [
         "Asexual",
@@ -3446,6 +3487,7 @@ MADE_BANKS.bio = {
   },
   "bio-reproductive-cloning": {
     "title": "Reproductive cloning",
+    "summary": "How somatic cell nuclear transfer makes a clone, from emptying an egg to a surrogate mother, whose nuclear DNA the clone carries, and how Dolly the sheep was made.",
     "card": [
       "Reproductive cloning makes a new organism that is genetically identical to an existing one. It is done in a laboratory and needs no fertilisation by sperm.",
       "In somatic cell nuclear transfer (SCNT), the nucleus is removed from an egg cell. A nucleus from a body (somatic) cell of the donor is put in its place.",
@@ -3479,6 +3521,7 @@ MADE_BANKS.bio = {
   },
   "bio-genetic-diversity-matters": {
     "title": "Why genetic diversity matters",
+    "summary": "Where genetic diversity comes from, how differences already in a population can let some individuals survive a new disease, and why a population with little variation is at risk.",
     "card": [
       "Genetic diversity is the variation in alleles (versions of genes) among the individuals in a population. It comes from mutation and from sexual reproduction mixing alleles.",
       "In a diverse population, individuals differ in traits such as disease resistance or heat tolerance. These differences exist before any change happens.",
@@ -3512,6 +3555,7 @@ MADE_BANKS.bio = {
   },
   "bio-structural-physiological-behavioural-adaptations": {
     "title": "Structural, physiological and behavioural adaptations",
+    "summary": "What an adaptation is and how it builds up over generations, and how structural, physiological and behavioural adaptations differ, with an example of each.",
     "card": [
       "An adaptation is a trait that helps an organism survive and reproduce in its environment. Adaptations build up in a population over many generations through natural selection.",
       [
@@ -3546,6 +3590,7 @@ MADE_BANKS.bio = {
   },
   "bio-adaptations-australian-conditions": {
     "title": "Adaptations to Australian conditions",
+    "summary": "How native plants and animals survive heat, drought and bushfire, from deep roots and burrows to thick eucalypt bark and banksia seeds, and how these inherited features became common.",
     "card": [
       "Much of Australia is hot and dry, with unreliable rain and regular bushfires. Many native species have adaptations that help them survive these conditions.",
       [
@@ -3585,6 +3630,7 @@ MADE_BANKS.bio = {
   },
   "bio-interdependencies-between-species": {
     "title": "Interdependencies between species",
+    "summary": "How predator-prey relationships, competition, mutualism, parasitism and commensalism each affect the species involved, with examples such as a bee pollinating a flower.",
     "card": [
       [
         "Predator-prey",
@@ -3620,6 +3666,7 @@ MADE_BANKS.bio = {
   },
   "bio-keystone-species": {
     "title": "Species with outsized effects",
+    "summary": "How some species affect their whole community far more than their numbers suggest, how a top predator can hold down its prey, and how sea otters can let kelp thrive.",
     "card": [
       "Some species have a much larger effect on their ecosystem than their numbers or body size would suggest. The effect reaches the whole community, not just the species itself.",
       "If such a species is removed, other species can change a great deal. Some may increase sharply, and others may decline or disappear.",
@@ -3653,6 +3700,7 @@ MADE_BANKS.bio = {
   },
   "bio-aboriginal-knowledge-ecosystems": {
     "title": "Aboriginal knowledge of ecosystems",
+    "summary": "How Aboriginal and Torres Strait Islander peoples built and pass on knowledge of Country, and how cultural burning with small, cool fires is used in caring for land today.",
     "card": [
       "Aboriginal and Torres Strait Islander peoples have lived on and cared for Country for tens of thousands of years. Over that time they built detailed knowledge of plants, animals, seasons and the land.",
       "This knowledge is passed on through stories, songs, art, ceremony and practice. It is held by communities and Elders, and it is part of living cultures today.",
@@ -3686,6 +3734,7 @@ MADE_BANKS.bio = {
   },
   "bio-judging-scientific-evidence": {
     "title": "Judging scientific evidence",
+    "summary": "How primary data differs from secondary data, how to judge evidence by whether it is valid, authoritative and checked for bias, and why an anecdote is not good evidence.",
     "card": [
       [
         "Primary data",
@@ -3725,6 +3774,7 @@ MADE_BANKS.bio = {
   },
   "bio-identifying-bioethical-issues": {
     "title": "Identifying bioethical issues",
+    "summary": "What makes a question in biology or medicine a bioethical issue, with gene editing and cloning as examples, and why a question about how something works is not one.",
     "card": [
       "A bioethical issue arises when biology or medicine raises a question of right and wrong. Science can show what is possible, but it cannot alone say whether we should do it.",
       "Gene editing is one example. Scientists can change the DNA of an organism, and people disagree about whether it is right to do so, especially in human embryos.",
@@ -3758,6 +3808,7 @@ MADE_BANKS.bio = {
   },
   "bio-approaches-bioethics": {
     "title": "Approaches to bioethics",
+    "summary": "How consequences-based, duty-based and virtue-based approaches each judge an action, and why they can lead to different answers on the same issue.",
     "card": [
       [
         "Consequences-based",
@@ -3800,6 +3851,7 @@ MADE_BANKS.bio = {
   },
   "bio-ethical-concepts-biology": {
     "title": "Ethical concepts in biology",
+    "summary": "What integrity, justice, beneficence, non-maleficence and respect each mean for biology research, such as reporting data truthfully and letting people join freely after being told the facts.",
     "card": [
       [
         "Integrity",
@@ -3832,6 +3884,7 @@ MADE_BANKS.bio = {
   },
   "bio-enzymes-that-manipulate-dna": {
     "title": "Enzymes that manipulate DNA",
+    "summary": "What endonucleases, ligases and polymerases each do to DNA, how a restriction endonuclease picks where to cut, and how scientists use the three together.",
     "card": [
       [
         "Endonuclease",
@@ -3866,6 +3919,7 @@ MADE_BANKS.bio = {
   },
   "bio-crispr-cas9": {
     "title": "CRISPR-Cas9",
+    "summary": "How bacteria use CRISPR against viruses, the roles of guide RNA and the Cas9 enzyme, and how scientists aim it at a chosen gene to disable or change it.",
     "card": [
       "Bacteria use CRISPR as a defence against viruses. They store short pieces of viral DNA and use them to recognise and cut that virus if it returns.",
       [
@@ -3902,6 +3956,7 @@ MADE_BANKS.bio = {
   },
   "bio-polymerase-chain-reaction": {
     "title": "The polymerase chain reaction",
+    "summary": "How PCR copies a chosen section of DNA through repeated cycles of denaturing, annealing and extending, with the temperature and purpose of each step.",
     "card": [
       "PCR makes millions of copies of a chosen section of DNA from a very small sample. It is done in a machine that repeats a cycle of three steps.",
       [
@@ -3939,6 +3994,7 @@ MADE_BANKS.bio = {
   },
   "bio-gel-electrophoresis": {
     "title": "Gel electrophoresis",
+    "summary": "How gel electrophoresis sorts DNA fragments by size in an electric field, why they move toward the positive electrode, and how band patterns are used in DNA profiling.",
     "card": [
       "DNA fragments are loaded into wells at one end of a gel. An electric field is then applied across the gel.",
       "DNA is negatively charged because of its phosphate groups, so the fragments move toward the positive electrode.",
@@ -3972,6 +4028,7 @@ MADE_BANKS.bio = {
   },
   "bio-recombinant-plasmids": {
     "title": "Recombinant plasmids",
+    "summary": "How a restriction enzyme and DNA ligase join a gene into a plasmid, how bacteria take it up by transformation, and how a marker gene picks out those that did.",
     "card": [
       "A plasmid is a small, circular piece of DNA in bacteria, separate from the main chromosome. Scientists use plasmids as vectors, which carry a gene into a host cell.",
       "The gene and the plasmid are cut with the same restriction enzyme, so their ends match. DNA ligase joins the gene into the plasmid. The result is a recombinant plasmid.",
@@ -4005,6 +4062,7 @@ MADE_BANKS.bio = {
   },
   "bio-genetically-modified-transgenic-organisms": {
     "title": "GMOs and transgenic organisms",
+    "summary": "What makes an organism a GMO or a transgenic organism, why every transgenic organism is a GMO but not the reverse, and an example of a pest-resistant crop.",
     "card": [
       [
         "GMO",
@@ -4044,6 +4102,7 @@ MADE_BANKS.bio = {
   },
   "bio-enzymes-as-catalysts": {
     "title": "Enzymes as catalysts",
+    "summary": "What makes an enzyme a catalyst, what activation energy is, what a substrate and an active site are, and how the induced fit model describes binding.",
     "card": [
       "Enzymes are proteins that speed up chemical reactions in cells. They are catalysts, so they are not used up and can work again and again.",
       "Every reaction needs a push to get started, called the activation energy. An enzyme lowers the activation energy, so the reaction happens faster at body temperature.",
@@ -4109,6 +4168,7 @@ MADE_BANKS.bio = {
   },
   "bio-factors-affecting-enzymes": {
     "title": "Factors affecting enzymes",
+    "summary": "How temperature, pH and the amounts of substrate and enzyme change the rate of an enzyme reaction, and what happens when an enzyme is denatured.",
     "card": [
       "Temperature changes the rate of an enzyme reaction. As it rises towards the optimum, particles collide more often and with more energy, so the rate rises.",
       "Above the optimum temperature, the enzyme's shape starts to change. The active site no longer fits the substrate, and the enzyme is denatured. Denaturation is usually permanent.",
@@ -4119,7 +4179,7 @@ MADE_BANKS.bio = {
       "2": {
         "kind": "graph",
         "alt": "Rate of an enzyme reaction against temperature. The rate rises as the temperature rises towards the optimum, where it peaks. Above the optimum it falls steeply, because the enzyme's shape changes and it is denatured.",
-        "x": {"min": 0, "max": 90, "label": "Temperature (°C)", "step": 10},
+        "x": {"min": 0, "max": 90.0, "label": "Temperature (°C)", "step": 10},
         "y": {"min": 0, "max": 72, "label": "Rate of reaction"},
         "items": [
           {
@@ -4170,6 +4230,7 @@ MADE_BANKS.bio = {
   },
   "bio-enzyme-inhibition": {
     "title": "Enzyme inhibition",
+    "summary": "How competitive and non-competitive inhibitors slow an enzyme, where each one binds, and why the effect of many inhibitors can be reversed.",
     "card": [
       "An inhibitor is a molecule that slows down or stops an enzyme. It does this by binding to the enzyme.",
       [
@@ -4204,6 +4265,7 @@ MADE_BANKS.bio = {
   },
   "bio-coenzymes": {
     "title": "Coenzymes",
+    "summary": "What a coenzyme is, and how ATP, NADH and NADPH each carry energy, electrons or hydrogen between reactions in respiration and photosynthesis.",
     "card": [
       "A coenzyme is a small organic molecule that is not a protein. It helps an enzyme by carrying energy, electrons or hydrogen from one reaction to another.",
       [
@@ -4241,6 +4303,7 @@ MADE_BANKS.bio = {
   },
   "bio-photosynthesis-overview": {
     "title": "Photosynthesis overview",
+    "summary": "What photosynthesis makes and uses, where it happens in plant cells and the role of chlorophyll, its overall equation, and what becomes of the glucose.",
     "card": [
       "Photosynthesis is the process in which cells use light energy to make glucose from carbon dioxide and water. It is an anabolic reaction, as it builds a larger molecule from smaller ones.",
       "In plant cells it happens in chloroplasts, which contain the green pigment chlorophyll. Chlorophyll absorbs light energy.",
@@ -4274,6 +4337,7 @@ MADE_BANKS.bio = {
   },
   "bio-light-dependent-light-independent": {
     "title": "Light-dependent and light-independent stages",
+    "summary": "Where the light-dependent stage and the Calvin cycle happen in a chloroplast, what each one uses and makes, and why the Calvin cycle slows without light.",
     "card": [
       [
         "Light-dependent",
@@ -4311,6 +4375,7 @@ MADE_BANKS.bio = {
   },
   "bio-c3-c4-cam-plants": {
     "title": "C3, C4 and CAM plants",
+    "summary": "Why Rubisco wastes energy in hot, dry conditions, and how C3, C4 and CAM plants such as sugarcane and cacti differ in how they fix carbon dioxide.",
     "card": [
       [
         "The problem",
@@ -4356,6 +4421,7 @@ MADE_BANKS.bio = {
   },
   "bio-factors-affecting-photosynthesis": {
     "title": "Factors affecting photosynthesis",
+    "summary": "How light intensity, carbon dioxide concentration, temperature and water availability affect the rate of photosynthesis, and what a limiting factor is.",
     "card": [
       "The rate of photosynthesis is how fast a plant makes glucose. It can be measured by oxygen released or carbon dioxide taken up. Four factors set it: light intensity, carbon dioxide concentration, temperature and water availability.",
       "As light intensity or carbon dioxide concentration rises, the rate rises at first. It then levels off, because another factor, such as enzyme amount or the other input, is now in shortest supply. That factor is the limiting factor.",
@@ -4417,6 +4483,7 @@ MADE_BANKS.bio = {
   },
   "bio-biofuels-improving-crop-yields": {
     "title": "Improving crop yields",
+    "summary": "How crop yield depends on photosynthesis, how CRISPR-Cas9 cuts a chosen DNA sequence, and why the genes for Rubisco, a slow enzyme that wastes energy, are a target for editing.",
     "card": [
       "Crop yield is the amount of useful plant material grown on an area of land. Yield depends partly on how efficiently a crop photosynthesises.",
       "CRISPR-Cas9 is a gene-editing tool. It uses a guide RNA to lead the Cas9 enzyme to a chosen DNA sequence, where it cuts the DNA so the gene can be changed.",
@@ -4450,6 +4517,7 @@ MADE_BANKS.bio = {
   },
   "bio-aerobic-cellular-respiration": {
     "title": "Aerobic cellular respiration",
+    "summary": "Where glycolysis, the Krebs cycle and the electron transport chain happen, what each makes, and the role of oxygen in aerobic cellular respiration.",
     "card": [
       "Aerobic cellular respiration releases energy from glucose and stores it in ATP, using oxygen. Overall: glucose + oxygen → carbon dioxide + water + ATP.",
       [
@@ -4492,6 +4560,7 @@ MADE_BANKS.bio = {
   },
   "bio-anaerobic-respiration": {
     "title": "Anaerobic respiration",
+    "summary": "How glucose is broken down without oxygen, what animals and yeast make from pyruvate, and why anaerobic respiration gives far less ATP than aerobic respiration.",
     "card": [
       "Anaerobic respiration happens without oxygen. Glucose is broken down only by glycolysis in the cytosol, which makes a net 2 ATP per glucose.",
       [
@@ -4526,6 +4595,7 @@ MADE_BANKS.bio = {
   },
   "bio-factors-affecting-respiration": {
     "title": "Factors affecting respiration",
+    "summary": "How temperature, glucose supply and oxygen supply each change the rate of cellular respiration, and why less oxygen slows the electron transport chain.",
     "card": [
       "The rate of cellular respiration is how fast a cell uses glucose and makes ATP. Temperature, glucose supply and oxygen supply all change it.",
       [
@@ -4545,7 +4615,7 @@ MADE_BANKS.bio = {
       "2": {
         "kind": "graph",
         "alt": "Rate of cellular respiration against temperature. The rate rises with warmth up to the optimum, where it peaks. Past the optimum the enzymes denature and the rate drops sharply.",
-        "x": {"min": 0, "max": 90, "label": "Temperature (°C)", "step": 10},
+        "x": {"min": 0, "max": 90.0, "label": "Temperature (°C)", "step": 10},
         "y": {"min": 0, "max": 72, "label": "Rate of respiration"},
         "items": [
           {
@@ -4596,6 +4666,7 @@ MADE_BANKS.bio = {
   },
   "bio-biofuels-from-fermentation": {
     "title": "Biofuels from fermentation",
+    "summary": "How yeast ferments plant sugars into ethanol for fuel, which crops are used, how the ethanol is separated, and why the vessel is sealed from air.",
     "card": [
       "A biofuel is a fuel made from living material, such as plants. Plant material contains sugars, or starch and cellulose that can be broken down into sugars.",
       "In fermentation, microbes such as yeast break down sugars without oxygen. Yeast makes ethanol and carbon dioxide, and releases a small amount of energy for its own use.",
@@ -4629,6 +4700,7 @@ MADE_BANKS.bio = {
   },
   "bio-lymphatic-system": {
     "title": "The lymphatic system",
+    "summary": "How lymph carries antigens and dendritic cells to lymph nodes, and how B cells and T cells meet antigens there to start the adaptive response.",
     "card": [
       "The lymphatic system is a network of vessels and organs. Vessels carry lymph, a clear fluid that drains from tissues, and return it to the blood.",
       "Antigens are molecules that can trigger an immune response. Lymph carries free antigens, and dendritic cells that have taken up antigens, from infected tissues to lymph nodes.",
@@ -4662,6 +4734,7 @@ MADE_BANKS.bio = {
   },
   "bio-humoral-immunity": {
     "title": "Humoral immunity",
+    "summary": "How humoral immunity targets antigens outside cells, the shape of an antibody, how activated B cells become plasma cells, and the ways antibodies deal with antigens.",
     "card": [
       "Humoral immunity is the part of the adaptive response that works through antibodies in body fluids such as blood and lymph. It targets antigens that are outside cells.",
       "An antibody is a Y-shaped protein made by B cells. Each antibody has two identical binding sites that fit one specific antigen, the way a lock fits only one shape.",
@@ -4695,6 +4768,7 @@ MADE_BANKS.bio = {
   },
   "bio-cell-mediated-immunity": {
     "title": "Cell-mediated immunity",
+    "summary": "How T cells deal with infected or abnormal body cells, the different jobs of helper and cytotoxic T cells, and why killing an infected cell reaches pathogens antibodies cannot.",
     "card": [
       "Cell-mediated immunity is an adaptive response carried out by T cells. It deals with body cells that are infected by a pathogen or that have become abnormal, such as cancer cells.",
       [
@@ -4734,6 +4808,7 @@ MADE_BANKS.bio = {
   },
   "bio-natural-artificial-immunity": {
     "title": "Natural and artificial immunity",
+    "summary": "How active and passive immunity differ in speed, length and memory cells, and how each can be gained naturally or artificially, through infection, a mother, a vaccine or an injection.",
     "card": [
       [
         "Active immunity",
@@ -4779,6 +4854,7 @@ MADE_BANKS.bio = {
   },
   "bio-emerging-re-emerging-diseases": {
     "title": "Emerging and re-emerging diseases",
+    "summary": "What emerging and re-emerging diseases are, what helps them spread or return, and why diseases spread among Aboriginal and Torres Strait Islander peoples after Europeans arrived.",
     "card": [
       [
         "Emerging disease",
@@ -4818,6 +4894,7 @@ MADE_BANKS.bio = {
   },
   "bio-controlling-spread-disease": {
     "title": "Controlling the spread of disease",
+    "summary": "How identifying a pathogen, its host and the way it spreads shows where to break the chain, and how quarantine, hygiene and treatment reduce spread.",
     "card": [
       "To control a disease, scientists first identify the pathogen that causes it. They then find its host, the organism it lives in, and how it passes from one host to another.",
       "Knowing how it spreads shows where to break the chain. Some pathogens spread by direct contact, by droplets in the air, in contaminated water or food, or by a vector such as a mosquito.",
@@ -4857,6 +4934,7 @@ MADE_BANKS.bio = {
   },
   "bio-monoclonal-antibodies": {
     "title": "Monoclonal antibodies",
+    "summary": "What monoclonal antibodies are, how a B cell joined with a cancerous cell makes them, and how they are used to treat cancer and autoimmune diseases.",
     "card": [
       "An antibody is a protein that binds to one specific antigen. Monoclonal antibodies are antibodies made in the lab that are all identical and all target the same antigen.",
       "They are made by a clone of one B cell. A B cell that makes the wanted antibody is joined with a cancerous cell that divides without limit. The joined cell makes large amounts of one antibody.",
@@ -4890,6 +4968,7 @@ MADE_BANKS.bio = {
   },
   "bio-mutations": {
     "title": "Mutations",
+    "summary": "What a mutation is, which ones can be passed on, how point mutations and chromosome changes differ, and why mutation is the original source of new alleles.",
     "card": [
       "A mutation is a change in the DNA sequence of a cell. In animals, only a mutation in a gamete, or in a cell that makes gametes, can be passed on to offspring.",
       [
@@ -4929,6 +5008,7 @@ MADE_BANKS.bio = {
   },
   "bio-gene-pool": {
     "title": "The gene pool",
+    "summary": "What a population's gene pool is, how to work out an allele frequency, what counts as evolution, and why a single individual does not evolve.",
     "card": [
       "A population is a group of the same species living in the same area. Its gene pool is all the alleles of all its genes, carried by every individual in it.",
       "Allele frequency is how common one allele is in the gene pool. It is the number of copies of that allele divided by the total copies of that gene, often given as a fraction or percentage.",
@@ -4962,6 +5042,7 @@ MADE_BANKS.bio = {
   },
   "bio-natural-selection-2": {
     "title": "Natural selection",
+    "summary": "How inherited differences make some individuals more likely to survive and reproduce, how their alleles spread over generations, and what natural selection cannot do.",
     "card": [
       "Individuals in a population differ in their traits. Many of these differences are inherited, because they come from different alleles.",
       "Some traits suit the environment better than others. Individuals with these traits are more likely to survive and reproduce.",
@@ -4995,6 +5076,7 @@ MADE_BANKS.bio = {
   },
   "bio-genetic-drift": {
     "title": "Genetic drift",
+    "summary": "What genetic drift is, why chance changes allele frequencies most in small populations, and how the bottleneck effect and the founder effect work.",
     "card": [
       "Genetic drift is a change in allele frequencies from one generation to the next that happens by chance. It is not caused by an allele helping an organism survive.",
       "Drift is strongest in small populations. With few individuals, chance events can easily make an allele more or less common, or remove it entirely. In a large population, chance averages out and has little effect.",
@@ -5034,6 +5116,7 @@ MADE_BANKS.bio = {
   },
   "bio-gene-flow": {
     "title": "Gene flow",
+    "summary": "How alleles move between populations through migrants or pollen, why a migrant must breed for gene flow to happen, and how gene flow and barriers to it affect two populations.",
     "card": [
       "Gene flow is the movement of alleles from one population to another. It happens when individuals migrate and breed there, or when gametes such as pollen are carried across.",
       "Moving is not enough. If a migrant does not breed, no alleles pass into the new gene pool and there is no gene flow.",
@@ -5067,6 +5150,7 @@ MADE_BANKS.bio = {
   },
   "bio-selective-breeding": {
     "title": "Selective breeding",
+    "summary": "How humans choose which organisms breed, how this changes allele frequencies over generations, how it differs from natural selection, and why it can lower genetic diversity.",
     "card": [
       "In selective breeding, humans choose which organisms breed, based on traits they want. Examples are milk yield in cows and sweetness in fruit.",
       "Only the chosen individuals pass on their alleles. Breeding does not create new alleles, but over many generations the alleles for wanted traits become more common, so allele frequencies change.",
@@ -5100,6 +5184,7 @@ MADE_BANKS.bio = {
   },
   "bio-antibiotic-resistance": {
     "title": "Antibiotic resistance",
+    "summary": "What antibiotics do and do not work on, where resistant bacteria come from, and how using an antibiotic makes the resistant allele more common over generations.",
     "card": [
       "Antibiotics are drugs that kill bacteria or stop them growing. They do not work on viruses.",
       "In a large bacterial population, a random mutation may give a few cells a resistant allele. The mutation is not caused by the antibiotic.",
@@ -5133,6 +5218,7 @@ MADE_BANKS.bio = {
   },
   "bio-antigenic-drift-shift": {
     "title": "Antigenic drift and shift",
+    "summary": "How antigenic drift and antigenic shift change the antigens on a virus such as influenza, why each makes older immunity less effective, and why the flu vaccine is updated.",
     "card": [
       "Antigens are molecules on a virus that the immune system recognises. Memory cells made after an infection or vaccine only match antigens they have met before.",
       [
@@ -5172,6 +5258,7 @@ MADE_BANKS.bio = {
   },
   "bio-fossil-record": {
     "title": "The fossil record",
+    "summary": "What the fossil record is, and how faunal succession, index fossils and transitional fossils each show that life has changed over time.",
     "card": [
       "Fossils are the preserved remains or traces of past organisms. Together they form the fossil record, which shows how life has changed over time.",
       [
@@ -5209,6 +5296,7 @@ MADE_BANKS.bio = {
   },
   "bio-relative-absolute-dating": {
     "title": "Relative and absolute dating",
+    "summary": "How rock layers and index fossils are used for relative dating, and how radioactive isotopes and their half-lives are used for absolute dating.",
     "card": [
       [
         "Relative dating",
@@ -5251,6 +5339,7 @@ MADE_BANKS.bio = {
   },
   "bio-allopatric-speciation": {
     "title": "Speciation",
+    "summary": "How isolation stops interbreeding and lets gene pools diverge into new species, and how allopatric speciation in Galapagos finches differs from sympatric speciation in Lord Howe Island palms.",
     "card": [
       "Speciation is the formation of new species. It happens when populations of one species are isolated, so they stop interbreeding and their gene pools diverge.",
       "Each population faces different selection pressures and different chance changes in alleles. Over time they become so different that they can no longer interbreed to produce fertile offspring.",
@@ -5290,6 +5379,7 @@ MADE_BANKS.bio = {
   },
   "bio-comparative-anatomy": {
     "title": "Comparative anatomy",
+    "summary": "How comparing body structures shows relationships between species, with the forelimbs of a human, bat and whale as homologous structures and a whale's hip bones as vestigial.",
     "card": [
       "Comparative anatomy compares the body structures of different species. Similar structures can be evidence that species are related.",
       [
@@ -5329,6 +5419,7 @@ MADE_BANKS.bio = {
   },
   "bio-molecular-evidence": {
     "title": "Molecular evidence",
+    "summary": "How counting differences between DNA or amino acid sequences of the same gene or protein shows how closely species are related, with humans, chimpanzees and mice as an example.",
     "card": [
       "DNA is a sequence of bases. Proteins are chains of amino acids, and their order is set by the DNA sequence.",
       "Mutations add differences to a sequence over time. Two species that share a recent common ancestor have had less time to collect differences.",
@@ -5362,6 +5453,7 @@ MADE_BANKS.bio = {
   },
   "bio-phylogenetic-trees": {
     "title": "Phylogenetic trees",
+    "summary": "How to read a phylogenetic tree: what its nodes and tips stand for, and how the shared branch points show which species are most closely related.",
     "card": [
       "A phylogenetic tree is a branching diagram that shows the evolutionary relationships between species or groups.",
       "Each branch point (node) represents a common ancestor that the groups after it share. The tips of the branches show the species being compared.",
@@ -5395,6 +5487,7 @@ MADE_BANKS.bio = {
   },
   "bio-mammals-primates-hominins": {
     "title": "Mammals, primates and hominins",
+    "summary": "The features that define mammals, primates, hominoids and hominins, which animals belong to each group, and how the groups sit inside each other.",
     "card": [
       [
         "Mammals",
@@ -5440,6 +5533,7 @@ MADE_BANKS.bio = {
   },
   "bio-human-evolution": {
     "title": "Human evolution",
+    "summary": "How Australopithecus and the genus Homo differed in brain size, limbs and jaws, the bone features that show upright walking, and how several hominin species lived at the same time.",
     "card": [
       "Early hominins such as Australopithecus lived in Africa. They walked upright on two legs but had small brains, about the size of a chimpanzee's. Their arms were long compared with their legs.",
       "Walking upright shows in the bones. The pelvis is short and bowl-shaped, and the spine curves in an S-shape. The foramen magnum, where the spinal cord leaves the skull, sits underneath the skull.",
@@ -5468,6 +5562,7 @@ MADE_BANKS.bio = {
   },
   "bio-contested-fossil-record": {
     "title": "A contested fossil record",
+    "summary": "Why hominin fossils are hard to classify, how a new find or a disagreement between experts can change the human family tree, and how science revises ideas with better evidence.",
     "card": [
       "Hominin fossils are rare and often broken. Scientists compare bone features to decide which species a fossil belongs to and how it is related to others.",
       "A new find can change that picture. It may show that a feature appeared earlier or later than thought, or that a fossil sits in a different group.",
@@ -5501,6 +5596,7 @@ MADE_BANKS.bio = {
   },
   "bio-arrival-people-australia": {
     "title": "Human migration",
+    "summary": "How fossils and mitochondrial DNA trace the spread of modern humans out of Africa, and what together they show about when people reached Sahul.",
     "card": [
       "Modern humans (Homo sapiens) first appeared in Africa. Later, groups moved out and spread across the world. Scientists trace these movements using fossils and DNA.",
       [
@@ -5540,6 +5636,7 @@ MADE_BANKS.bio = {
   },
   "bio-structure-dna-rna": {
     "title": "The structure of DNA and RNA",
+    "summary": "What a nucleotide is made of, how DNA and RNA differ in strands, sugar and bases, and how complementary bases hold the two strands of DNA together.",
     "card": [
       "Nucleic acids are long chains of small units called nucleotides. Each nucleotide has a sugar, a phosphate group and a nitrogenous base.",
       [
@@ -5574,6 +5671,7 @@ MADE_BANKS.bio = {
   },
   "bio-genetic-code": {
     "title": "The genetic code",
+    "summary": "How the genetic code turns the order of bases into the order of amino acids, how codons work, and what it means that the code is redundant and universal.",
     "card": [
       "The genetic code is the set of rules that turns the order of bases in a gene into the order of amino acids in a polypeptide.",
       "The code is read in triplets. Each group of three bases in mRNA is a codon, and a codon codes for one amino acid or for a stop signal.",
@@ -5602,6 +5700,7 @@ MADE_BANKS.bio = {
   },
   "bio-gene-structure": {
     "title": "Gene structure",
+    "summary": "What a gene carries instructions for, where its promoter sits and what binds there, and how exons and introns differ in what happens to them.",
     "card": [
       "A gene is a section of DNA that carries the instructions for making a polypeptide or a functional RNA. It has a start region and a body made of different parts.",
       [
@@ -5639,6 +5738,7 @@ MADE_BANKS.bio = {
   },
   "bio-transcription": {
     "title": "Transcription",
+    "summary": "Where transcription happens, how RNA polymerase starts and which strand it reads, the base-pairing rules for RNA, and how pre-mRNA compares with the other DNA strand.",
     "card": [
       "Transcription is the first step in making a protein from a gene. It copies the gene's DNA message into RNA. In eukaryotic cells it happens in the nucleus.",
       "The enzyme RNA polymerase binds to the start of the gene. It unwinds the DNA and reads one strand, called the template strand.",
@@ -5667,6 +5767,7 @@ MADE_BANKS.bio = {
   },
   "bio-rna-processing": {
     "title": "RNA processing",
+    "summary": "What pre-mRNA contains, how splicing removes introns, what the cap and poly-A tail are for, and where mature mRNA goes next.",
     "card": [
       "In eukaryotes, transcription makes pre-mRNA in the nucleus. Pre-mRNA is a copy of the transcribed part of the gene, including both its exons and its introns.",
       [
@@ -5706,6 +5807,7 @@ MADE_BANKS.bio = {
   },
   "bio-translation": {
     "title": "Translation",
+    "summary": "How a ribosome reads mature mRNA one codon at a time, how tRNA anticodons bring the right amino acids, and how the polypeptide grows until a stop codon.",
     "card": [
       "Translation is the making of a polypeptide using the information in mature mRNA. It happens at a ribosome, in the cytoplasm or on the rough ER.",
       "The ribosome reads the mRNA one codon at a time. A codon is a set of three bases that stands for one amino acid or a stop signal.",
@@ -5739,6 +5841,7 @@ MADE_BANKS.bio = {
   },
   "bio-gene-regulation-trp-operon": {
     "title": "Gene regulation and the trp operon",
+    "summary": "Why bacteria switch genes on and off, what the trp operon codes for, and how the repressor and operator control transcription when tryptophan is low or high.",
     "card": [
       "Bacteria can switch genes on or off, so they only make proteins they need. Making unneeded proteins wastes energy.",
       "The trp operon is a group of genes in bacteria such as E. coli. The genes code for enzymes that make the amino acid tryptophan.",
@@ -5778,6 +5881,7 @@ MADE_BANKS.bio = {
   },
   "bio-protein-structure": {
     "title": "Protein structure",
+    "summary": "How a protein's primary, secondary, tertiary and quaternary structures form, from the amino acid sequence to folded and joined chains, and what the proteome is.",
     "card": [
       "Amino acids join by peptide bonds to form a chain called a polypeptide. The order of amino acids in the chain is the primary structure.",
       "Parts of the chain fold into coils (alpha helices) and pleats (beta pleated sheets), held by hydrogen bonds. This is the secondary structure.",
@@ -5806,6 +5910,7 @@ MADE_BANKS.bio = {
   },
   "bio-protein-secretory-pathway": {
     "title": "The protein secretory pathway",
+    "summary": "Which proteins leave the cell by the secretory pathway, and what the rough ER, vesicles, Golgi apparatus and cell surface membrane each do along the way.",
     "card": [
       "Some proteins are made to leave the cell, such as the hormone insulin and digestive enzymes. They follow the secretory pathway.",
       "These proteins are made by ribosomes on the rough endoplasmic reticulum (rough ER). They enter the ER and are folded there. The ER then packs them into vesicles, small sacs made of membrane.",
@@ -5839,6 +5944,7 @@ MADE_BANKS.bio = {
   },
   "bio-pathogens-antigens": {
     "title": "Pathogens and antigens",
+    "summary": "What antigens are and how self and non-self antigens differ, how cellular and non-cellular pathogens differ, and why an allergen acts as an antigen without being a pathogen.",
     "card": [
       [
         "Antigen",
@@ -5881,6 +5987,7 @@ MADE_BANKS.bio = {
   },
   "bio-physical-chemical-microbiological-barriers": {
     "title": "Physical, chemical and microbiological barriers",
+    "summary": "How skin, mucus and cilia, chemicals such as stomach acid and lysozyme, and normal bacteria on the skin and in the gut stop most pathogens getting into the body.",
     "card": [
       [
         "Physical",
@@ -5923,6 +6030,7 @@ MADE_BANKS.bio = {
   },
   "bio-barriers-plants": {
     "title": "Barriers in plants",
+    "summary": "How a plant's waxy cuticle, thick cell walls and bark, and the chemicals it makes keep out pathogens, and how pathogens can still get in.",
     "card": [
       "Plants have no skin or mucus. Their first defence is a set of barriers on the outside that stop pathogens getting in. These barriers work against many kinds of pathogen, not one type.",
       [
@@ -5962,6 +6070,7 @@ MADE_BANKS.bio = {
   },
   "bio-innate-immune-response-2": {
     "title": "The innate immune response",
+    "summary": "What makes the innate immune response non-specific, what causes the redness, heat and swelling of inflammation, and what phagocytes, natural killer cells and complement proteins each do.",
     "card": [
       "The innate immune response starts within minutes to hours of a pathogen getting past the barriers. It is non-specific: it reacts the same way to many different pathogens and does not need to have met them before.",
       [
@@ -6004,6 +6113,7 @@ MADE_BANKS.bio = {
   },
   "bio-variables-controlled-experiments-biology": {
     "title": "Variables and controlled experiments",
+    "summary": "What independent, dependent and controlled variables are in an experiment, and how a control group shows whether the change caused a difference.",
     "card": [
       ["Independent variable", "the one factor the investigator changes on purpose. Only one is changed at a time."],
       ["Dependent variable", "the factor that is measured, to see whether it responds to the change."],
@@ -6040,6 +6150,7 @@ MADE_BANKS.bio = {
   },
   "bio-evidence-against-hypothesis": {
     "title": "Evidence for and against a hypothesis",
+    "summary": "How a hypothesis is tested through a prediction, why support is not proof, and how systematic and random error differ, including what repeats can and cannot fix.",
     "card": [
       "A hypothesis is a tentative, testable explanation. From it you make a prediction of what the results should show. Results that match the prediction support the hypothesis. Results that clearly do not are evidence against it, and may refute it.",
       "Support is not proof. New evidence could still disagree, so a hypothesis, model or theory is judged by how well all the evidence fits it.",
@@ -6079,6 +6190,7 @@ MADE_BANKS.bio = {
   },
   "bio-presenting-biology-poster": {
     "title": "Presenting a biology poster",
+    "summary": "The sections of a scientific poster, how to use scientific terms and units in its tables and graphs, what its conclusion should do, and how to acknowledge sources.",
     "card": [
       "A scientific poster presents an investigation briefly, using short text, tables and graphs. Its sections are title, introduction (with the aim), methodology, results, discussion, conclusion and references.",
       "Use correct scientific terms and units. Write units such as mL, °C or mg/L with every measured value, and put them in table headings and graph axis labels.",
