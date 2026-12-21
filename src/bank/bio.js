@@ -4,6 +4,7 @@
 MADE_BANKS.bio = {
   "bio-sexual-asexual-reproduction": {
     "title": "Sexual and asexual reproduction",
+    "summary": "How asexual and sexual reproduction differ in parents and gametes, and the trade-off between fast, identical offspring and slower offspring with variation.",
     "card": [
       [
         "Asexual",
@@ -43,6 +44,7 @@ MADE_BANKS.bio = {
   },
   "bio-reproduction-plants-fungi-bacteria": {
     "title": "Reproduction in plants, fungi and bacteria",
+    "summary": "How flowering plants reproduce by pollination and seeds, fungi by spores and budding, and bacteria by binary fission, and which methods need only one parent.",
     "card": [
       [
         "Flowering plants",
@@ -82,6 +84,7 @@ MADE_BANKS.bio = {
   },
   "bio-fertilisation-implantation-mammals": {
     "title": "Fertilisation and implantation in mammals",
+    "summary": "Where fertilisation usually happens in mammals, what a zygote is and where its chromosomes come from, how it becomes an embryo, and what implantation means.",
     "card": [
       "Fertilisation is when a sperm cell fuses with an egg cell. In mammals this usually happens in the oviduct (fallopian tube).",
       "The fused cell is a zygote. It has a full set of chromosomes: half from the sperm and half from the egg.",
@@ -115,6 +118,7 @@ MADE_BANKS.bio = {
   },
   "bio-hormones-pregnancy": {
     "title": "Hormones in pregnancy",
+    "summary": "What progesterone and oestrogen do to the uterus during pregnancy, and how the placenta joins the ovary in making them and later makes most of them.",
     "card": [
       "Hormones are chemical messengers carried in the blood. In pregnancy, some of them keep the body able to support the developing baby.",
       [
@@ -154,6 +158,7 @@ MADE_BANKS.bio = {
   },
   "bio-mitosis": {
     "title": "Mitosis",
+    "summary": "What mitosis produces, why the chromosome number stays the same, where in the body it happens, and how single-celled organisms use similar division to reproduce.",
     "card": [
       "Mitosis is a type of cell division. One parent cell divides to make two daughter cells that are genetically identical to it and to each other.",
       "Before mitosis, the cell copies its DNA. Each daughter cell then receives a full set of chromosomes, so the chromosome number stays the same. A human body cell with 46 chromosomes makes two cells with 46 each.",
@@ -187,6 +192,7 @@ MADE_BANKS.bio = {
   },
   "bio-meiosis": {
     "title": "Meiosis",
+    "summary": "What meiosis is for, how one diploid cell divides twice, the chromosome numbers in human body cells and gametes, and how crossing over and independent assortment create variation.",
     "card": [
       "Meiosis is cell division that makes sex cells (gametes), such as sperm and egg cells. One diploid cell, with two sets of chromosomes, divides twice and makes four cells.",
       "Each new cell has half the chromosome number of the parent cell. In humans, a body cell has 46 chromosomes and a gamete has 23.",
@@ -226,6 +232,7 @@ MADE_BANKS.bio = {
   },
   "bio-dna-structure": {
     "title": "DNA structure",
+    "summary": "The structure of DNA as a double helix of nucleotides, the parts of a nucleotide, and how the bases A, T, C and G pair across the two strands.",
     "card": [
       "DNA is a double helix: two strands twisted around each other like a spiral ladder. Each strand is a chain of small units called nucleotides.",
       "A nucleotide has three parts: a phosphate group, a deoxyribose sugar and a nitrogenous base. The sugar and phosphate parts form the backbone of each strand.",
@@ -249,6 +256,7 @@ MADE_BANKS.bio = {
   },
   "bio-dna-replication": {
     "title": "DNA replication",
+    "summary": "How helicase and DNA polymerase copy DNA before a cell divides, why the copying is semi-conservative, and how a pairing mistake can cause a mutation.",
     "card": [
       "DNA replication makes an exact copy of a cell's DNA before the cell divides. The enzyme helicase unzips the double helix by breaking the hydrogen bonds between the bases.",
       "Each separated strand then acts as a template. The enzyme DNA polymerase adds free nucleotides to it, pairing A with T and C with G.",
@@ -282,6 +290,7 @@ MADE_BANKS.bio = {
   },
   "bio-making-proteins": {
     "title": "Making proteins",
+    "summary": "How a gene is made into a polypeptide in two stages: transcription into mRNA, then translation at a ribosome, with codons and tRNA.",
     "card": [
       "A gene is a section of DNA that codes for a polypeptide, which folds to make a protein. Making it takes two stages.",
       [
@@ -316,6 +325,7 @@ MADE_BANKS.bio = {
   },
   "bio-genotype-phenotype": {
     "title": "Genotype and phenotype",
+    "summary": "What genotype, alleles and phenotype mean, with pea plant examples, and why organisms with the same genotype can look different in different environments.",
     "card": [
       [
         "Genotype",
@@ -355,6 +365,7 @@ MADE_BANKS.bio = {
   },
   "bio-dominant-recessive-alleles": {
     "title": "Dominant and recessive alleles",
+    "summary": "How dominant and recessive alleles show in the phenotype, and how to use a Punnett square to find the expected ratios from a cross.",
     "card": [
       [
         "Dominant",
@@ -384,6 +395,7 @@ MADE_BANKS.bio = {
   },
   "bio-codominance-incomplete-dominance": {
     "title": "Codominance and incomplete dominance",
+    "summary": "How codominance, as in ABO blood types, differs from incomplete dominance, as in snapdragon flower colour, and the ratio from crossing two heterozygotes.",
     "card": [
       "In some genes, neither allele hides the other. A heterozygous organism (one with two different alleles) then shows a phenotype that is not simply one parent's trait.",
       [
@@ -423,6 +435,7 @@ MADE_BANKS.bio = {
   },
   "bio-sex-linked-inheritance": {
     "title": "Sex-linked inheritance",
+    "summary": "How X-linked genes such as red-green colour blindness are inherited, why a single recessive allele shows in males, and which parent passes an X to sons and daughters.",
     "card": [
       "Females have two X chromosomes (XX), and males have one X and one Y (XY). An X-linked gene is a sex-linked gene carried on the X chromosome.",
       "Red-green colour blindness is caused by a recessive allele on the X chromosome. The Y chromosome carries no matching allele for this gene.",
@@ -456,6 +469,7 @@ MADE_BANKS.bio = {
   },
   "bio-pedigrees": {
     "title": "Pedigrees",
+    "summary": "How to read a pedigree and use it to tell whether a trait is dominant, recessive or X-linked recessive.",
     "card": [
       "A pedigree is a family tree that tracks one trait through generations. Squares are males, circles are females, and shaded symbols show people with the trait.",
       [
@@ -498,6 +512,7 @@ MADE_BANKS.bio = {
   },
   "bio-variation-populations": {
     "title": "Variation in populations",
+    "summary": "What allele frequency is, how to work it out as a fraction or percentage, why it counts alleles rather than people, and how DNA testing measures it.",
     "card": [
       "A gene can have different versions, called alleles. Allele frequency is how common one allele is among all the copies of that gene in a population.",
       "Frequency is a fraction or a percentage. If 30 of every 100 copies of a gene are allele B, the frequency of B is 0.3, or 30%. The frequencies of all alleles of a gene add to 1.",
@@ -526,6 +541,7 @@ MADE_BANKS.bio = {
   },
   "bio-point-chromosomal-mutations": {
     "title": "Point and chromosomal mutations",
+    "summary": "How mutations are grouped by how much DNA they change, from a single base swapped, added or removed to deletions and duplications of chromosome sections.",
     "card": [
       "A mutation is a change in the DNA sequence of an organism. Mutations are grouped by how much DNA they change.",
       [
@@ -565,6 +581,7 @@ MADE_BANKS.bio = {
   },
   "bio-causes-mutation": {
     "title": "Causes of mutation",
+    "summary": "How mutations arise by chance during DNA copying or are made more likely by mutagens such as ultraviolet light, X-rays and some chemicals.",
     "card": [
       "A mutation is a change in the base sequence of DNA. Some mutations happen with no outside cause, and others are triggered by something in the environment.",
       [
@@ -604,6 +621,7 @@ MADE_BANKS.bio = {
   },
   "bio-somatic-germline-mutations": {
     "title": "Somatic and germline mutations",
+    "summary": "The difference between somatic mutations in body cells and germline mutations in gametes, and whether each affects the person, their offspring or both.",
     "card": [
       "A mutation is a change in the DNA of a cell. Where it happens decides whether it can be passed to offspring.",
       [
@@ -643,6 +661,7 @@ MADE_BANKS.bio = {
   },
   "bio-coding-non-coding-dna": {
     "title": "Coding and non-coding DNA",
+    "summary": "How much of the human genome codes for proteins, what some non-coding regions do, and why two cells with the same genes can make different proteins.",
     "card": [
       "Coding DNA contains the instructions for making proteins. In humans, only a small part of the genome is coding DNA, roughly 1 to 2%.",
       "Non-coding DNA does not code for a protein. It makes up most of the genome in humans.",
@@ -676,6 +695,7 @@ MADE_BANKS.bio = {
   },
   "bio-gene-flow-genetic-drift": {
     "title": "Gene flow and genetic drift",
+    "summary": "What gene flow and genetic drift are, how each changes allele frequencies in a population, and how population size affects the strength of drift.",
     "card": [
       "An allele frequency is how common an allele is in a population's gene pool, such as 30% of copies of a gene.",
       [
@@ -710,6 +730,7 @@ MADE_BANKS.bio = {
   },
   "bio-biotechnology": {
     "title": "What biotechnology is",
+    "summary": "What biotechnology is, how traditional biotechnology such as bread making differs from modern gene changes such as insulin from bacteria, and what does not count.",
     "card": [
       "Biotechnology is the use of living things, or parts of living things, to make products or to carry out useful processes.",
       [
@@ -749,6 +770,7 @@ MADE_BANKS.bio = {
   },
   "bio-reproductive-technologies": {
     "title": "Reproductive technologies",
+    "summary": "How artificial insemination, artificial pollination and IVF let people choose which organisms breed, in farming and in medicine.",
     "card": [
       "Reproductive technologies let people control which organisms breed together. They are used in farming and in medicine.",
       [
@@ -791,6 +813,7 @@ MADE_BANKS.bio = {
   },
   "bio-cloning": {
     "title": "Cloning",
+    "summary": "What a clone is, how plants are cloned from cuttings, how somatic cell nuclear transfer clones an animal, and how Dolly the sheep was made.",
     "card": [
       "A clone is a genetically identical copy of a gene, a cell or a whole organism. Cloning can be done on any of these three levels.",
       [
@@ -830,6 +853,7 @@ MADE_BANKS.bio = {
   },
   "bio-recombinant-dna-transgenic-organisms": {
     "title": "Recombinant DNA and transgenic organisms",
+    "summary": "How restriction enzymes, vectors and DNA ligase make recombinant DNA and transgenic organisms, with bacteria making human insulin as the example.",
     "card": [
       "Recombinant DNA is DNA made by joining pieces from different sources. A gene is cut from one organism and combined with the DNA of another.",
       "Restriction enzymes cut DNA at specific sequences. A vector, such as a plasmid (a small ring of DNA in bacteria), carries the gene into the host cell. DNA ligase joins the gene into the vector.",
@@ -863,6 +887,7 @@ MADE_BANKS.bio = {
   },
   "bio-effects-biotechnology-biodiversity": {
     "title": "Biotechnology and biodiversity",
+    "summary": "How selective breeding and genetic engineering can narrow the genetic diversity of a crop or herd, and why that leaves it more vulnerable to a new disease.",
     "card": [
       "Genetic diversity is the variety of alleles in a population. It gives a species a better chance that some individuals will survive a change, such as a new disease.",
       "Selective breeding picks a few individuals with wanted traits to breed. Genetic engineering can spread one modified gene through a whole crop. Both can mean fewer different alleles are used.",
@@ -896,6 +921,7 @@ MADE_BANKS.bio = {
   },
   "bio-ethics-biotechnology": {
     "title": "Ethics of biotechnology",
+    "summary": "How ethics asks whether biotechnology should be done, the questions it raises about safety, fairness, gene patents and changing nature, and why groups disagree.",
     "card": [
       "Ethics asks what is right and wrong. Biotechnology shows what can be done. Ethics asks whether it should be done, and under what rules.",
       [
@@ -938,6 +964,7 @@ MADE_BANKS.bio = {
   },
   "bio-types-pathogens": {
     "title": "Types of pathogens",
+    "summary": "The main types of pathogen, and how viruses, bacteria and prions differ in their structure and in the way they cause disease.",
     "card": [
       "A pathogen is an agent that causes disease. The main types are prions, viruses, bacteria, protozoa, fungi and parasites.",
       [
@@ -975,6 +1002,7 @@ MADE_BANKS.bio = {
   },
   "bio-koch-s-postulates": {
     "title": "Koch's postulates",
+    "summary": "The four steps of Koch's postulates, which together show that one particular microbe causes one particular disease.",
     "card": [
       "Robert Koch, a German doctor, set out steps to show that one particular microbe causes one particular disease.",
       "Steps 1 and 2: the microbe is found in every case of the disease and not in healthy hosts. It is then taken from a sick host and grown in pure culture, away from other microbes.",
@@ -1008,6 +1036,7 @@ MADE_BANKS.bio = {
   },
   "bio-pasteur-germ-theory": {
     "title": "Pasteur and germ theory",
+    "summary": "How Pasteur's curved-neck flask experiment disproved spontaneous generation and supported germ theory, the idea that specific microbes cause decay and many diseases.",
     "card": [
       "Before Pasteur, many people believed in spontaneous generation: that living things could arise from non-living matter, such as microbes appearing in broth.",
       "Pasteur boiled broth in flasks with long, curved necks. Air could enter, but dust and microbes were trapped in the bend. The broth stayed clear.",
@@ -1041,6 +1070,7 @@ MADE_BANKS.bio = {
   },
   "bio-diseases-spread": {
     "title": "How diseases spread",
+    "summary": "The four routes pathogens take between hosts, with examples such as rabies, coughs and sneezes, and malaria, and why a vector is not direct contact.",
     "card": [
       [
         "Direct contact",
@@ -1081,6 +1111,7 @@ MADE_BANKS.bio = {
   },
   "bio-plant-responses-pathogens": {
     "title": "Plant responses to pathogens",
+    "summary": "How plants defend themselves against pathogens with physical barriers, chemical defences and the hypersensitive response, without antibodies or mobile immune cells.",
     "card": [
       [
         "Physical barriers",
@@ -1123,6 +1154,7 @@ MADE_BANKS.bio = {
   },
   "bio-first-line-defence": {
     "title": "The first line of defence",
+    "summary": "How the physical and chemical barriers of the first line of defence, such as skin, mucus, cilia, stomach acid and tears, stop pathogens entering the body.",
     "card": [
       "The first line of defence is made of barriers that stop pathogens entering the body. It works against many kinds of pathogen and does not need to have met them before.",
       [
@@ -1162,6 +1194,7 @@ MADE_BANKS.bio = {
   },
   "bio-innate-immune-response": {
     "title": "The innate immune response",
+    "summary": "How the innate immune response acts within minutes against any pathogen: why inflamed tissue turns red, warm and swollen, how phagocytes engulf pathogens, and what fever does.",
     "card": [
       "The innate response starts within minutes of a pathogen getting past the first line of defence. It treats every invader in the same way, so it is non-specific.",
       [
@@ -1204,6 +1237,7 @@ MADE_BANKS.bio = {
   },
   "bio-adaptive-immune-response": {
     "title": "The adaptive immune response",
+    "summary": "How the adaptive immune response targets one particular pathogen, with antigens and lymphocytes, and the different jobs of B cells and T cells.",
     "card": [
       "The adaptive immune response targets one particular pathogen. It is slower to start than the innate response, but it is specific.",
       "An antigen is a molecule, usually on the surface of a pathogen, that the immune system recognises. Lymphocytes are one kind of white blood cell, and each lymphocyte recognises one particular antigen.",
@@ -1243,6 +1277,7 @@ MADE_BANKS.bio = {
   },
   "bio-immune-memory": {
     "title": "Immune memory",
+    "summary": "How memory cells formed in a first infection give a faster, stronger secondary response to the same pathogen, and why they only match one antigen.",
     "card": [
       "During a first infection, some B cells and T cells that matched the pathogen's antigen become memory cells. These cells stay in the body for years, sometimes for life.",
       "If the same pathogen enters again, memory cells recognise its antigen straight away. They divide quickly and form many more cells that act against it.",
@@ -1310,6 +1345,7 @@ MADE_BANKS.bio = {
   },
   "bio-vaccination": {
     "title": "Vaccination",
+    "summary": "What a vaccine contains, how it makes the immune system produce antibodies and memory cells without causing the disease, and how this protects against the real pathogen.",
     "card": [
       "A vaccine contains a harmless form or part of a pathogen. It may be a weakened or killed pathogen, or a piece of one, such as a protein.",
       "The vaccine carries antigens, so the immune system responds to it. B cells and T cells are activated, the body makes its own antibodies, and some cells become memory cells.",
@@ -1343,6 +1379,7 @@ MADE_BANKS.bio = {
   },
   "bio-herd-immunity": {
     "title": "Herd immunity",
+    "summary": "How herd immunity keeps outbreaks small when enough people are immune, how it shields people who cannot be vaccinated, and why the share needed differs between diseases.",
     "card": [
       "A pathogen spreads when an infected person passes it to someone who is susceptible, meaning not immune. Each immune person in a community is a dead end for the pathogen.",
       "Herd immunity happens when enough of a population is immune that each case infects, on average, fewer than one other person. The outbreak then dies out or stays small.",
@@ -1376,6 +1413,7 @@ MADE_BANKS.bio = {
   },
   "bio-antibiotics-antivirals": {
     "title": "Antibiotics and antivirals",
+    "summary": "Why antibiotics cannot treat a cold or flu, what antivirals do, how a few resistant bacteria survive and multiply, and how overuse makes infections harder to treat.",
     "card": [
       [
         "Antibiotic",
@@ -1421,6 +1459,7 @@ MADE_BANKS.bio = {
   },
   "bio-epidemics-public-health": {
     "title": "Epidemics and public health",
+    "summary": "What epidemics and pandemics are, and how quarantine, isolation, hygiene, clean water, case tracking and contact tracing work against them.",
     "card": [
       "An epidemic is a sudden rise in cases of a disease in a community or region. A pandemic is an epidemic that spreads across many countries.",
       [
@@ -1463,6 +1502,7 @@ MADE_BANKS.bio = {
   },
   "bio-aboriginal-medicines-research": {
     "title": "Aboriginal medicines and research",
+    "summary": "How Aboriginal and Torres Strait Islander peoples' knowledge of medicinal plants can lead to new treatments, and why research needs consent and fair sharing of benefits.",
     "card": [
       "Aboriginal and Torres Strait Islander peoples have used plants as medicines for thousands of years. This knowledge was built up and passed on over many generations.",
       "Scientists may study these plants to find which chemicals in them affect the body. This research can lead to new treatments.",
@@ -1502,6 +1542,7 @@ MADE_BANKS.bio = {
   },
   "bio-homeostasis-negative-feedback": {
     "title": "Homeostasis and negative feedback",
+    "summary": "What homeostasis is, the receptor, control centre and effector in a feedback loop, and how negative feedback keeps a condition near its set point.",
     "card": [
       "Homeostasis is the way an organism keeps its internal conditions steady, even when the outside environment changes. Examples are body temperature and blood glucose.",
       "A feedback loop has three parts. A receptor detects a change. A control centre processes the information. An effector carries out a response.",
@@ -1566,6 +1607,7 @@ MADE_BANKS.bio = {
   },
   "bio-controlling-body-temperature": {
     "title": "Controlling body temperature",
+    "summary": "How the hypothalamus controls body temperature by negative feedback, with sweating and vasodilation when too hot and shivering and vasoconstriction when too cold.",
     "card": [
       "The hypothalamus is a region of the brain that acts as the body's temperature control centre. It receives information from temperature receptors in the skin and in the blood passing through the brain.",
       [
@@ -1605,6 +1647,7 @@ MADE_BANKS.bio = {
   },
   "bio-controlling-blood-glucose": {
     "title": "Controlling blood glucose",
+    "summary": "How the pancreas responds to high and low blood glucose with insulin and glucagon, how the liver stores and releases glucose as glycogen, and why this is negative feedback.",
     "card": [
       "Cells use glucose for energy, so blood glucose must stay within a narrow range. The pancreas detects changes in blood glucose and releases hormones in response.",
       [
@@ -1624,14 +1667,14 @@ MADE_BANKS.bio = {
         "x": {"min": 0, "max": 8.5, "label": "Time (h)", "step": 2},
         "y": {"min": 2, "max": 12, "label": "Blood glucose (mmol/L)", "step": 1},
         "items": [
-          {"type": "shade", "poly": [[0, 4], [8.5, 4], [8.5, 8], [0, 8]], "label": "normal range", "at": [5, 7]},
+          {"type": "shade", "poly": [[0, 4], [8.5, 4], [8.5, 8], [0, 8]], "label": "normal range", "at": [5.0, 7.0]},
           {
             "type": "curve",
             "id": "g",
-            "points": [[0, 5.5], [1, 5.5], [1.75, 9.4], [2.6, 7.6], [3.5, 6], [5, 5], [6.5, 3.8], [7.2, 4.3], [7.5, 4.8]],
+            "points": [[0, 5.5], [1, 5.5], [1.75, 9.4], [2.6, 7.6], [3.5, 6.0], [5, 5.0], [6.5, 3.8], [7.2, 4.3], [7.5, 4.8]],
             "smooth": true
           },
-          {"type": "arrow", "from": [1, 11], "to": [1, 6], "label": "meal", "pos": "above"},
+          {"type": "arrow", "from": [1, 11.0], "to": [1, 6.0], "label": "meal", "pos": "above"},
           {"type": "text", "at": [2.4, 8.6], "label": "insulin", "pos": "right"},
           {"type": "text", "at": [6.5, 3.65], "label": "glucagon", "pos": "below"}
         ]
@@ -1664,6 +1707,7 @@ MADE_BANKS.bio = {
   },
   "bio-water-balance-body": {
     "title": "Water balance in the body",
+    "summary": "How the hypothalamus, the pituitary gland, ADH and the kidneys keep the body's water in balance by negative feedback.",
     "card": [
       "The body must keep the water in its blood and cells within a narrow range. Water is gained from drink and food, and lost in urine, sweat and breath.",
       "The hypothalamus detects when blood becomes too concentrated, for example after sweating or too little drink. It signals the pituitary gland to release more antidiuretic hormone (ADH) into the blood.",
@@ -1697,6 +1741,7 @@ MADE_BANKS.bio = {
   },
   "bio-plant-responses-stay-balance": {
     "title": "Plant responses to stay in balance",
+    "summary": "How plants keep their water level steady by closing stomata and dropping leaves, and the trade-off this makes with photosynthesis.",
     "card": [
       "Plants lose water as vapour, mostly through stomata. Stomata are small pores in the leaf surface, each opened and closed by a pair of guard cells.",
       "When a plant is short of water, its guard cells lose water and become less swollen. The stomata close, so less water vapour escapes.",
@@ -1730,6 +1775,7 @@ MADE_BANKS.bio = {
   },
   "bio-types-non-infectious-disease": {
     "title": "Types of non-infectious disease",
+    "summary": "What non-infectious diseases are, and their causes: genes, the environment and diet, and uncontrolled cell growth, with examples of each.",
     "card": [
       "A non-infectious disease is not caused by a pathogen, so it cannot spread from person to person. Its causes include genes, the environment, nutrition and how cells grow.",
       [
@@ -1772,6 +1818,7 @@ MADE_BANKS.bio = {
   },
   "bio-epidemiology": {
     "title": "Epidemiology",
+    "summary": "What epidemiology is, and how incidence, prevalence and mortality each measure disease in a population.",
     "card": [
       "Epidemiology is the study of patterns of disease in populations. Epidemiologists compare groups to find possible causes and to test whether a treatment works.",
       ["Incidence", "the number of new cases of a disease in a population during a set time, such as one year."],
@@ -1803,6 +1850,7 @@ MADE_BANKS.bio = {
   },
   "bio-prevention-programs": {
     "title": "Prevention programs",
+    "summary": "How prevention programs reduce non-infectious disease by cutting risk factors, as SunSmart does, or by screening to find disease early, as BreastScreen Australia does.",
     "card": [
       "A prevention program is an organised effort to stop a non-infectious disease from developing, or to catch it early when it is easier to treat.",
       [
@@ -1842,6 +1890,7 @@ MADE_BANKS.bio = {
   },
   "bio-technologies-hearing-loss": {
     "title": "Technologies for hearing loss",
+    "summary": "How we normally hear, and how a hearing aid and a cochlear implant each help with hearing loss, including whether they need working hair cells.",
     "card": [
       "Sound normally travels through the outer and middle ear to the cochlea, an organ in the inner ear. Hair cells in the cochlea turn the vibrations into nerve signals, and the auditory nerve carries them to the brain.",
       [
@@ -1881,6 +1930,7 @@ MADE_BANKS.bio = {
   },
   "bio-technologies-vision-kidney-disease": {
     "title": "Vision and kidney technologies",
+    "summary": "How glasses, contact lenses and laser surgery correct focusing problems in the eye, and how dialysis does the filtering job of failed kidneys.",
     "card": [
       "Many vision problems happen because the cornea or lens does not focus light exactly on the retina. Glasses and contact lenses add a lens in front of the eye to bend the light so the image focuses on the retina.",
       "Laser surgery reshapes the cornea. The reshaped cornea bends light correctly, so the person may no longer need glasses or contact lenses.",
