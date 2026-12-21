@@ -1864,6 +1864,7 @@ MADE_BANKS.bus = {
   },
   "bus-operations-management": {
     "title": "What operations management is",
+    "summary": "What operations is, how it turns inputs such as materials and labour into outputs, shown by a bakery, and how managing it well can lower costs and lift quality.",
     "card": [
       "Operations is the part of a business that turns inputs into the goods or services it sells. Inputs are the resources put in, such as materials, labour, equipment and information.",
       "The finished goods or services are the outputs. A bakery turns flour, staff time and ovens into bread.",
@@ -1897,6 +1898,7 @@ MADE_BANKS.bus = {
   },
   "bus-strategic-role-operations": {
     "title": "The strategic role of operations",
+    "summary": "How a business can use its operations to beat competitors, through cost leadership, aiming for the lowest costs and prices, or differentiation in quality, design, features or service.",
     "card": [
       "A business has a strategic role for operations when it uses the way it makes its goods or services to beat its competitors. Operations can create this edge in two main ways.",
       [
@@ -1936,6 +1938,7 @@ MADE_BANKS.bus = {
   },
   "bus-goods-services-operations": {
     "title": "Goods and services in operations",
+    "summary": "How goods such as a bicycle differ from services such as a haircut, how many services need the customer present, and how service businesses plan staff around demand.",
     "card": [
       [
         "Goods",
@@ -1975,6 +1978,7 @@ MADE_BANKS.bus = {
   },
   "bus-operations-other-parts-business": {
     "title": "Operations and other parts of the business",
+    "summary": "How operations relies on marketing, finance and human resources, and what each supplies, from estimates of how much customers will buy to the funds and trained staff it needs.",
     "card": [
       "Operations does not work alone. It relies on the other main parts of a business, and each one supplies something different.",
       [
@@ -2017,6 +2021,7 @@ MADE_BANKS.bus = {
   },
   "bus-globalisation-operations": {
     "title": "Globalisation and operations",
+    "summary": "What globalisation is, how it lets businesses source inputs and produce in any country, what may decide the place they choose, and the overseas competition it brings.",
     "card": [
       "Globalisation is the growing links between countries through trade, investment, technology and the movement of people and information. Markets become global, not just local.",
       "Businesses can source inputs, such as materials, parts and labour, from any country. They can also choose to make goods or deliver services in any country.",
@@ -2050,6 +2055,7 @@ MADE_BANKS.bus = {
   },
   "bus-technology-operations": {
     "title": "Technology in operations",
+    "summary": "How automation such as a packing line, robots that weld car parts and stock control software are used in operations, and the gains and costs a business weighs.",
     "card": [
       [
         "Automation",
@@ -2089,6 +2095,7 @@ MADE_BANKS.bus = {
   },
   "bus-quality-expectations-cost-based": {
     "title": "Quality expectations and cost-based competition",
+    "summary": "What customers expect of quality even as prices fall, how rivals cutting prices can push a business to lower its costs, and how managers look for savings that keep quality.",
     "card": [
       [
         "Quality expectations",
@@ -2128,6 +2135,7 @@ MADE_BANKS.bus = {
   },
   "bus-government-policy-legal-regulation": {
     "title": "Government policy and legal regulation",
+    "summary": "How laws and policies limit the way operations are run, covering work safety, the environment, consumer protection under the Australian Consumer Law and industry rules such as food handling.",
     "card": [
       "Governments make laws and policies that businesses must follow. These set limits on how operations are run, from the factory floor to the finished product.",
       [
@@ -2165,6 +2173,7 @@ MADE_BANKS.bus = {
   },
   "bus-environmental-sustainability-csr-operations": {
     "title": "Environmental sustainability and CSR in operations",
+    "summary": "What environmental sustainability and corporate social responsibility mean in operations, the community expectations behind them, and how using less energy and cutting waste can lower costs.",
     "card": [
       [
         "Environmental sustainability",
@@ -2204,6 +2213,7 @@ MADE_BANKS.bus = {
   },
   "bus-inputs-operations": {
     "title": "Inputs to operations",
+    "summary": "How inputs to operations split into transformed resources such as materials and transforming resources such as staff and buildings, and how one question sorts any input.",
     "card": [
       "Inputs are the resources a business puts into its operations process. They fall into two groups, based on what happens to them.",
       [
@@ -2243,6 +2253,7 @@ MADE_BANKS.bus = {
   },
   "bus-transformation-processes": {
     "title": "Transformation processes",
+    "summary": "What a transformation process is, and how processes differ in volume, variety, variation in demand and visibility to the customer, compared through a hairdresser and a shampoo factory.",
     "card": [
       "A transformation process is the set of steps that turns inputs into outputs. Every operations process has one, whether it makes goods or provides services.",
       "Processes differ in volume (how much is made) and variety (how many different products). High volume with low variety suits a standard, repeated process. Low volume with high variety suits a flexible one.",
@@ -2271,6 +2282,7 @@ MADE_BANKS.bus = {
   },
   "bus-sequencing-scheduling": {
     "title": "Sequencing and scheduling",
+    "summary": "What sequencing and scheduling decide, how a Gantt chart puts tasks on a timeline, and how critical path analysis finds the chain that sets a job's shortest time.",
     "card": [
       [
         "Sequencing",
@@ -2311,6 +2323,7 @@ MADE_BANKS.bus = {
   },
   "bus-outputs-customer-service": {
     "title": "Outputs and customer service",
+    "summary": "What outputs are, what customer service and a warranty add around a sale, and how customers judge the whole package, not only the good or service itself.",
     "card": [
       "Outputs are what an operations process produces for customers. They can be goods, which are physical items, or services, which are actions done for the customer.",
       [
@@ -2345,6 +2358,7 @@ MADE_BANKS.bus = {
   },
   "bus-performance-objectives": {
     "title": "Performance objectives",
+    "summary": "The six performance objectives in operations, from quality, speed and dependability to flexibility, customisation and low cost, and how improving one often costs another, as with customised orders.",
     "card": [
       "Performance objectives are the goals an operations team sets for how well it makes goods or delivers services. There are six: quality, speed, dependability, flexibility, customisation and low cost.",
       "Quality means the product meets what the customer expects. Speed is how quickly the customer gets it. Dependability is delivering on the promised time, every time.",
@@ -2373,6 +2387,7 @@ MADE_BANKS.bus = {
   },
   "bus-new-product-design-development": {
     "title": "New product design and development",
+    "summary": "How a business designs and develops a new or improved product, from what customers want to building and testing a sample, and how an easy design can cut waste.",
     "card": [
       "Product design and development is how a business plans a new good or service, or improves an existing one. It starts with what customers want and ends with something the business can make well.",
       [
@@ -2412,6 +2427,7 @@ MADE_BANKS.bus = {
   },
   "bus-supply-chain-management": {
     "title": "Supply chain management",
+    "summary": "What a supply chain is, how logistics moves and stores goods, how e-commerce links buyers and suppliers online, and the delay and risk longer global sourcing routes can add.",
     "card": [
       "A supply chain is the series of steps that moves materials from suppliers, through the business, to the customer. Supply chain management is the planning and control of that flow.",
       [
@@ -2454,6 +2470,7 @@ MADE_BANKS.bus = {
   },
   "bus-outsourcing-operations": {
     "title": "Outsourcing in operations",
+    "summary": "What outsourcing is, with examples such as running a call centre or payroll, the savings and expertise it can bring, and the control over quality and timing it gives up.",
     "card": [
       "Outsourcing is paying another business to do part of the work. Examples are making a product, running a call centre or handling payroll.",
       "A business may outsource to cut costs. The supplier may do the job more cheaply because it does the same task for many clients.",
@@ -2487,6 +2504,7 @@ MADE_BANKS.bus = {
   },
   "bus-technology-choices": {
     "title": "Technology choices",
+    "summary": "How operations managers choose between leading-edge and established technology, comparing their cost, reliability and chance of setting the business apart, and what a business weighs before deciding.",
     "card": [
       "Operations managers choose what technology the business uses to make goods or deliver services. The choice is between leading-edge and established technology.",
       [
@@ -2526,6 +2544,7 @@ MADE_BANKS.bus = {
   },
   "bus-inventory-management": {
     "title": "Inventory management",
+    "summary": "What inventory a business holds, how holding enough avoids lost sales, the costs of storage, insurance and tied-up money, and how FIFO and LIFO value the stock left over.",
     "card": [
       "Inventory is the stock a business holds, such as materials, partly finished goods and finished goods. Holding enough stock means the business does not run out and lose sales or stop production.",
       "Holding stock has costs. The business pays for storage space, insurance and handling, and its money is tied up in goods that are not yet sold. Stock can also be damaged, stolen or go out of date.",
@@ -2565,6 +2584,7 @@ MADE_BANKS.bus = {
   },
   "bus-just-time": {
     "title": "Just in time",
+    "summary": "How just in time inventory has materials arrive only when they are needed, the storage costs and tied-up money it saves, and how a late supplier can stop production.",
     "card": [
       "Just in time (JIT) is a way of managing inventory. Materials and parts arrive only when they are needed for production, not weeks before.",
       "The business holds very little stock. This cuts storage costs such as warehouse space, and it frees up money that would be tied up in unused stock.",
@@ -2598,6 +2618,7 @@ MADE_BANKS.bus = {
   },
   "bus-quality-management": {
     "title": "Quality management",
+    "summary": "What quality control, quality assurance and total quality management each focus on, from finished outputs to each stage of the process to every worker, and how they combine.",
     "card": [
       [
         "Quality control",
@@ -2635,6 +2656,7 @@ MADE_BANKS.bus = {
   },
   "bus-continuous-improvement": {
     "title": "Continuous improvement",
+    "summary": "What continuous improvement is, where its ideas often come from, why small changes are cheap and low in risk, and how it differs from one big change.",
     "card": [
       "Continuous improvement means making many small changes to how work is done, again and again over time. The aim is steady gains in quality, speed or cost.",
       "Ideas often come from the staff who do the work each day. They see where time is lost, where mistakes happen and what could be done more simply.",
@@ -2668,6 +2690,7 @@ MADE_BANKS.bus = {
   },
   "bus-overcoming-resistance-operations": {
     "title": "Overcoming resistance in operations",
+    "summary": "The financial, purchasing, retraining and redundancy costs a change to operations can bring, what staff inertia is and where it often comes from, and how managers can ease it.",
     "card": [
       "Changing operations, such as bringing in new machines or a new process, brings costs and meets resistance. Managers must plan for both before the change starts.",
       "Financial costs are the money needed to fund the change. Purchasing costs pay for new equipment or materials.",
@@ -2691,6 +2714,7 @@ MADE_BANKS.bus = {
   },
   "bus-global-operations-strategies": {
     "title": "Global operations strategies",
+    "summary": "How selling in many countries can lower unit costs through larger volumes, bring new ideas and customer tastes back, widen sourcing, and spread research and development costs over more sales.",
     "card": [
       [
         "Global sourcing",
@@ -2726,6 +2750,7 @@ MADE_BANKS.bus = {
   },
   "bus-marketing": {
     "title": "What marketing is",
+    "summary": "What marketing is, how market research shows what customers want, and how marketing covers research, design, pricing and distribution as well as advertising, while earning a profit.",
     "card": [
       "Marketing is finding out what customers want and then getting it to them at a profit. It starts with the customer, not with the product.",
       "A business finds out what customers want through market research, such as surveys and sales data. It then uses what it learns to decide what to make and sell.",
@@ -2759,6 +2784,7 @@ MADE_BANKS.bus = {
   },
   "bus-strategic-role-marketing": {
     "title": "The strategic role of marketing",
+    "summary": "How marketing links a business to its customers, how it can guide what the business makes, prices and sells, and what sales, market share and profit each mean.",
     "card": [
       "Marketing links a business to its customers. It finds out what customers want and passes this on to the rest of the business.",
       "A strategic role means marketing helps guide the direction of the whole business, not just its promotion. What it learns can shape what the business makes, how it prices and where it sells.",
@@ -2792,6 +2818,7 @@ MADE_BANKS.bus = {
   },
   "bus-approaches-marketing": {
     "title": "Approaches to marketing",
+    "summary": "What the production, selling and marketing approaches each focus on, from making goods efficiently, to pushing goods already made, to researching customer wants before production.",
     "card": [
       [
         "Production approach",
@@ -2829,6 +2856,7 @@ MADE_BANKS.bus = {
   },
   "bus-relationship-societal-marketing": {
     "title": "Relationship and societal marketing",
+    "summary": "How relationship marketing aims to keep customers loyal through tools such as loyalty programs, and how societal marketing weighs customers, profit and society, such as by cutting packaging waste.",
     "card": [
       [
         "Relationship marketing",
@@ -2868,6 +2896,7 @@ MADE_BANKS.bus = {
   },
   "bus-types-markets": {
     "title": "Types of markets",
+    "summary": "What resource, industrial, intermediate and consumer markets each sell and who buys in them, and how mass and niche markets differ in the size of their target group.",
     "card": [
       "A resource market sells raw materials and other inputs, such as timber, minerals or labour. In an industrial market, businesses buy goods or services to make products or run the business, such as machinery.",
       "In an intermediate market, resellers such as wholesalers and retailers buy finished goods to sell on to others at a profit.",
@@ -2896,6 +2925,7 @@ MADE_BANKS.bus = {
   },
   "bus-psychological-influences-customers": {
     "title": "Psychological influences on customers",
+    "summary": "How a customer's perception, motivation, attitudes and personality can shape what they buy, from how they see a product's price and packaging to the needs that drive them.",
     "card": [
       [
         "Perception",
@@ -2941,6 +2971,7 @@ MADE_BANKS.bus = {
   },
   "bus-sociocultural-economic-influences-customers": {
     "title": "Sociocultural and economic influences",
+    "summary": "How family, peers, social class and culture shape what people buy, how income and the state of the economy affect spending, and how marketers use both to target customers.",
     "card": [
       [
         "Sociocultural",
@@ -2983,6 +3014,7 @@ MADE_BANKS.bus = {
   },
   "bus-consumer-law-marketing": {
     "title": "Consumer law and marketing",
+    "summary": "How the Australian Consumer Law governs marketing: its bans on misleading claims and unfair practices, and the consumer guarantees that let a buyer ask for a repair, replacement or refund.",
     "card": [
       "The Australian Consumer Law (ACL) is a national law that applies to businesses across Australia. It protects consumers and sets rules for how businesses market and sell goods and services.",
       [
@@ -3025,6 +3057,7 @@ MADE_BANKS.bus = {
   },
   "bus-ethics-marketing": {
     "title": "Ethics in marketing",
+    "summary": "How ethics in marketing goes beyond what is legal, with standards for truthful claims, promoting harmful products to children, treating rivals fairly and keeping sales pitches out of surveys.",
     "card": [
       "Ethics are standards of right and wrong. An ethical marketer asks whether a practice is fair and honest, not only whether it is legal.",
       [
@@ -3067,6 +3100,7 @@ MADE_BANKS.bus = {
   },
   "bus-situational-analysis": {
     "title": "Situational analysis",
+    "summary": "Situational analysis as the first step in the marketing process: what a SWOT analysis covers, the four stages of the product life cycle, and how later decisions draw on both.",
     "card": [
       "Situational analysis is the first step in the marketing process. The business looks at where it stands now, before it sets goals or plans.",
       [
@@ -3106,6 +3140,7 @@ MADE_BANKS.bus = {
   },
   "bus-market-research": {
     "title": "Market research",
+    "summary": "What market research is, how primary data such as surveys differs from secondary data such as industry reports or past sales, and the usual cost, speed and fit of each.",
     "card": [
       "Market research is collecting and analysing data to understand customers and the market. A business uses it to make better marketing decisions.",
       [
@@ -3145,6 +3180,7 @@ MADE_BANKS.bus = {
   },
   "bus-marketing-objectives": {
     "title": "Marketing objectives",
+    "summary": "What a marketing objective is, how a good one is measurable with a time limit, shown with a market share goal, and how strategies and results are checked against it.",
     "card": [
       "A marketing objective is a goal for what the marketing will achieve. It is set after the business has looked at where it stands now.",
       "A good objective is measurable and has a time limit. For example: raise market share from 12% to 17% within one year.",
@@ -3178,6 +3214,7 @@ MADE_BANKS.bus = {
   },
   "bus-identifying-target-markets": {
     "title": "Identifying target markets",
+    "summary": "What a target market is, with salt as a mass market, how segmentation splits a market by traits such as age or income, and niche marketing to one small group.",
     "card": [
       "A target market is the group of customers a business chooses to aim its marketing at. The business can choose it in three main ways.",
       [
@@ -3210,6 +3247,7 @@ MADE_BANKS.bus = {
   },
   "bus-implementing-monitoring-plan": {
     "title": "Implementing and monitoring the plan",
+    "summary": "What implementing a marketing plan involves, such as running ads and training staff, how monitoring compares results with objectives on an ongoing basis, and why objectives must be measurable.",
     "card": [
       "Implementing means putting the marketing plan into action. The business carries out its strategies, such as running ads, setting prices and training staff, and gives people the budget and time to do it.",
       "Monitoring means tracking results while the plan runs. The business compares actual results, such as sales or market share, with the marketing objectives.",
@@ -3243,6 +3281,7 @@ MADE_BANKS.bus = {
   },
   "bus-market-segmentation": {
     "title": "Market segmentation",
+    "summary": "What market segmentation is, and its demographic, geographic, lifestyle and behavioural bases, from age and income to where people live and how loyal they are as customers.",
     "card": [
       "A market is all the people who might buy a product. Market segmentation splits it into smaller groups of customers who share something, so a business can target each group.",
       "Demographic segmentation uses traits of people, such as age, gender, income or family size. Geographic segmentation uses where people live, such as city, region or climate.",
@@ -3276,6 +3315,7 @@ MADE_BANKS.bus = {
   },
   "bus-differentiation-positioning": {
     "title": "Differentiation and positioning",
+    "summary": "How differentiation makes a product stand out through quality, design, service or features, how positioning is the image customers form against rivals, and how advertising and price send it.",
     "card": [
       [
         "Differentiation",
@@ -3315,6 +3355,7 @@ MADE_BANKS.bus = {
   },
   "bus-marketing-mix": {
     "title": "The marketing mix",
+    "summary": "What product, price, promotion and place each mean in the marketing mix, and what people, processes and physical evidence add for a business selling a service.",
     "card": [
       "The marketing mix is the set of choices a business makes to meet the needs of its target market. The choices are called the 4Ps, and they work best when they fit together.",
       ["Product", "what is sold, including its features and quality. Price is the amount the customer pays."],
@@ -3346,6 +3387,7 @@ MADE_BANKS.bus = {
   },
   "bus-product-decisions": {
     "title": "Product decisions",
+    "summary": "What product decisions cover: features, quality suited to the target market, a brand that builds trust, and packaging that protects the product, informs buyers and shapes how it looks.",
     "card": [
       "Product decisions are the choices a business makes about what it sells. They cover features, quality, branding and packaging.",
       [
@@ -3388,6 +3430,7 @@ MADE_BANKS.bus = {
   },
   "bus-pricing-methods": {
     "title": "Pricing methods",
+    "summary": "How cost-based pricing adds a markup to the cost of one unit, with a worked example, and how market-based and competition-based pricing follow demand or what rivals charge.",
     "card": [
       [
         "Cost-based",
@@ -3425,6 +3468,7 @@ MADE_BANKS.bus = {
   },
   "bus-pricing-strategies": {
     "title": "Pricing strategies",
+    "summary": "How skimming and penetration pricing set a new product's launch price and later change it, how a loss leader draws customers in, and how price points and bundles work.",
     "card": [
       [
         "Price skimming",
@@ -3465,6 +3509,7 @@ MADE_BANKS.bus = {
   },
   "bus-price-perceived-quality": {
     "title": "Price and perceived quality",
+    "summary": "What perceived quality is, how customers often use price as a clue to it, and how a premium brand's price cut may lift sales briefly but lose loyal customers.",
     "card": [
       "Perceived quality is how good customers believe a product is. It is a belief, not a measured fact, so it can change even when the product does not.",
       "When customers cannot easily judge quality for themselves, they often use price as a clue. A high price can suggest a better product.",
@@ -3498,6 +3543,7 @@ MADE_BANKS.bus = {
   },
   "bus-promotion-mix": {
     "title": "The promotion mix",
+    "summary": "What the promotion mix is, the reach and cost of advertising compared with personal selling, and what sales promotions, public relations and social media each add.",
     "card": [
       "Promotion is how a business tells customers about its product and persuades them to buy. Each method has strengths and limits, so the promotion mix is the set of methods a business combines.",
       [
@@ -3540,6 +3586,7 @@ MADE_BANKS.bus = {
   },
   "bus-distribution-channels": {
     "title": "Distribution channels",
+    "summary": "How direct and indirect distribution channels differ, the roles of wholesalers and retailers, and how intensive, selective and exclusive distribution set how many outlets stock a product.",
     "card": [
       "A distribution channel is the path a product takes from the business that makes it to the customer. It can be direct, or it can pass through middlemen.",
       "A direct channel sells straight to the customer, such as through the business's own website or shop. An indirect channel uses wholesalers, who buy in bulk and sell to retailers, and retailers, who sell to customers.",
@@ -3568,6 +3615,7 @@ MADE_BANKS.bus = {
   },
   "bus-physical-distribution": {
     "title": "Physical distribution",
+    "summary": "How physical distribution moves goods to where customers buy them, through transport chosen by cost, speed and risk of damage, warehousing, and stock control.",
     "card": [
       "Physical distribution is the movement of goods from the producer to the place where customers buy them. It has three main parts: transport, warehousing and stock control.",
       [
@@ -3610,6 +3658,7 @@ MADE_BANKS.bus = {
   },
   "bus-e-marketing": {
     "title": "E-marketing",
+    "summary": "What e-marketing is, how it uses websites, social media, email and search engines, and how it can target customers by age, location or interests and measure results within days.",
     "card": [
       "E-marketing is marketing done online. It uses websites, social media, email and search engines to reach customers and promote products.",
       "It can target customers closely. A business can choose who sees an ad by age, location or interests, and can email people who have already shown interest.",
@@ -3643,6 +3692,7 @@ MADE_BANKS.bus = {
   },
   "bus-global-branding": {
     "title": "Global branding",
+    "summary": "What global branding is, how one brand name, logo and image can save on design and campaigns and build recognition overseas, and which product choices stay separate from it.",
     "card": [
       "Global branding means a business uses the same brand name, logo and image in every country it sells in.",
       "It can save money. One set of designs and one campaign can be reused in many markets, so the business does not pay to create a new brand each time.",
@@ -3676,6 +3726,7 @@ MADE_BANKS.bus = {
   },
   "bus-standardisation-customisation": {
     "title": "Standardisation and customisation",
+    "summary": "How standardisation sells one product everywhere, usually at lower cost per item, how customisation changes flavour, size or labels for local tastes, laws or culture, and how businesses choose.",
     "card": [
       [
         "Standardisation",
@@ -3715,6 +3766,7 @@ MADE_BANKS.bus = {
   },
   "bus-global-pricing-positioning": {
     "title": "Global pricing and positioning",
+    "summary": "Why one price rarely suits every country, what a business allows for in each market's price, how a rising Australian dollar affects overseas buyers, and positioning against local rivals.",
     "card": [
       "A business selling in many countries must set a price for each market. The same price everywhere is rarely the best choice.",
       [
@@ -3757,6 +3809,7 @@ MADE_BANKS.bus = {
   },
   "bus-strategic-role-financial-management": {
     "title": "The strategic role of financial management",
+    "summary": "What financial management is, how it plans how much money a business needs, when and from where, how it monitors results through budgets and reports, and why it is strategic.",
     "card": [
       "Financial management is planning and monitoring a business's money. It aims to give the business the funds it needs, use them well and meet its goals.",
       [
@@ -3796,6 +3849,7 @@ MADE_BANKS.bus = {
   },
   "bus-financial-objectives": {
     "title": "Financial objectives",
+    "summary": "The financial objectives a business sets: profitability, growth, efficiency, liquidity and solvency, what each means, and how spending on growth can leave too little cash to pay bills.",
     "card": [
       [
         "Profitability",
@@ -3833,6 +3887,7 @@ MADE_BANKS.bus = {
   },
   "bus-short-term-long-term": {
     "title": "Short-term and long-term objectives",
+    "summary": "How short-term objectives of a year or less differ from long-term strategic ones, what tactical and operational objectives cover, and how short-term goals can be steps to long-term ones.",
     "card": [
       [
         "Short-term",
@@ -3869,6 +3924,7 @@ MADE_BANKS.bus = {
   },
   "bus-finance-other-parts-business": {
     "title": "Finance and other parts of the business",
+    "summary": "How finance and operations, marketing and human resources depend on each other, from funding machinery, campaigns and wages to the costs, sales and output those areas produce.",
     "card": [
       "Finance does not work alone. Financial decisions affect operations, marketing and human resources, and these areas also shape what finance can do.",
       [
@@ -3911,6 +3967,7 @@ MADE_BANKS.bus = {
   },
   "bus-internal-sources-finance": {
     "title": "Internal sources of finance",
+    "summary": "How an owner's contribution from savings and reinvested retained profits work as internal finance, and how this money compares with outside finance in interest, control and how much is available.",
     "card": [
       "Internal finance is money that comes from inside the business. The business does not need to ask an outside lender or investor.",
       [
@@ -3950,6 +4007,7 @@ MADE_BANKS.bus = {
   },
   "bus-short-term-borrowing": {
     "title": "Short-term borrowing",
+    "summary": "What short-term borrowing pays for, and how an overdraft, a commercial bill sold at a discount and factoring of money owed by customers each give a business cash.",
     "card": [
       "Short-term borrowing is money borrowed for less than a year to pay for day-to-day needs such as wages, stock and bills. It is quick to arrange but can cost more.",
       [
@@ -3987,6 +4045,7 @@ MADE_BANKS.bus = {
   },
   "bus-long-term-borrowing": {
     "title": "Long-term borrowing",
+    "summary": "How long-term borrowing funds property and machinery, how a mortgage, a debenture and an unsecured note differ in security and interest, and how leasing avoids paying the full price upfront.",
     "card": [
       "Long-term borrowing is money borrowed for more than a year to fund large purchases, such as property or machinery. The business makes regular interest payments and repays the amount borrowed over time or at the end of the term.",
       [
@@ -4024,6 +4083,7 @@ MADE_BANKS.bus = {
   },
   "bus-equity-finance": {
     "title": "Equity finance",
+    "summary": "What equity finance is, how a listed company sells ordinary shares on the ASX, how private equity works, and the control and profit owners give up for it.",
     "card": [
       "Equity finance is money a business raises by selling part of its ownership. The buyers become owners, called shareholders.",
       [
@@ -4063,6 +4123,7 @@ MADE_BANKS.bus = {
   },
   "bus-debt-equity-compared": {
     "title": "Debt and equity compared",
+    "summary": "How debt and equity finance compare: interest, control and how quickly each is arranged, the risk of repayments in a poor year, and how equity dilutes votes and profit.",
     "card": [
       [
         "Debt",
@@ -4102,6 +4163,7 @@ MADE_BANKS.bus = {
   },
   "bus-matching-principle": {
     "title": "The matching principle",
+    "summary": "What the matching principle is, why stock suits short-term finance and buildings suit a mortgage or long lease, and the cash flow and interest problems a mismatch can cause.",
     "card": [
       "The matching principle says the term of the finance should match how long the business will use the asset. The loan should run for about as long as the asset earns money.",
       [
@@ -4141,6 +4203,7 @@ MADE_BANKS.bus = {
   },
   "bus-financial-institutions": {
     "title": "Financial institutions",
+    "summary": "How banks, investment banks, finance companies and pooled funds such as superannuation funds each supply finance to businesses, from loans and leasing to share issues.",
     "card": [
       ["Banks", "take deposits from savers and lend to businesses, for example through overdrafts and term loans."],
       [
@@ -4173,6 +4236,7 @@ MADE_BANKS.bus = {
   },
   "bus-share-market": {
     "title": "The share market",
+    "summary": "What a share and a shareholder are, what being listed on the ASX means, and how the primary and secondary markets differ in who receives the money.",
     "card": [
       "A share is a unit of ownership in a company. People who hold shares are shareholders, and they own a small part of that company.",
       "The Australian Securities Exchange (ASX) is Australia's main share market. A company listed on the ASX has its shares open to buy and sell there.",
@@ -4212,6 +4276,7 @@ MADE_BANKS.bus = {
   },
   "bus-government-influences-finance": {
     "title": "Government influences on finance",
+    "summary": "How government shapes business finance through ASIC, which regulates companies and markets and enforces honest disclosure, and through company tax, which reduces profit left for dividends or growth.",
     "card": [
       "Governments shape how businesses raise and manage finance through laws, regulators and taxes.",
       [
@@ -4246,6 +4311,7 @@ MADE_BANKS.bus = {
   },
   "bus-global-market-influences": {
     "title": "Global market influences",
+    "summary": "How the world economic outlook can sway lenders, how overseas lenders cutting back can raise costs here, and how global interest rates can be passed on to borrowers.",
     "card": [
       "Australian businesses do not borrow in a closed market. Conditions overseas can change what finance costs and whether it can be had.",
       [
@@ -4288,6 +4354,7 @@ MADE_BANKS.bus = {
   },
   "bus-income-statement": {
     "title": "The income statement",
+    "summary": "What an income statement shows over a period, what revenue, expenses and cost of goods sold are, and how gross profit and net profit, or a loss, are worked out.",
     "card": [
       "An income statement shows a business's revenue, expenses and profit or loss over a period of time, such as a month or a year.",
       "Revenue is the income earned from selling goods or services. Expenses are the costs of running the business, such as wages, rent and advertising.",
@@ -4321,6 +4388,7 @@ MADE_BANKS.bus = {
   },
   "bus-balance-sheet": {
     "title": "The balance sheet",
+    "summary": "What a balance sheet shows at one point in time, what assets, liabilities and owner's equity are, with examples of each, and the equation that links the three.",
     "card": [
       "A balance sheet is a financial statement that shows what a business owns and owes at one point in time, such as 30 June. It is a snapshot, not a record of a period.",
       ["Asset", "something the business owns that has value, such as cash, stock, equipment or property."],
@@ -4352,6 +4420,7 @@ MADE_BANKS.bus = {
   },
   "bus-cash-flow-statement": {
     "title": "The cash flow statement",
+    "summary": "What a cash flow statement records over a period, how it counts only actual cash and not unpaid credit sales, and what goes under operating, investing and financing activities.",
     "card": [
       "A cash flow statement shows the cash that came into a business and went out of it over a period, such as a year. It records actual cash movements, not sales made on credit that have not yet been paid.",
       [
@@ -4394,6 +4463,7 @@ MADE_BANKS.bus = {
   },
   "bus-budgets": {
     "title": "Budgets",
+    "summary": "What a budget is, how operating, project and financial budgets each plan income and spending for a future period, and how managers compare actual results with them.",
     "card": [
       "A budget is a plan of expected income and spending for a future period. A business sets it before the period starts.",
       [
@@ -4431,6 +4501,7 @@ MADE_BANKS.bus = {
   },
   "bus-limits-financial-reports": {
     "title": "Limits of financial reports",
+    "summary": "How normalised earnings, capitalised expenses, estimated asset values, the timing of income and costs, and debts left out can make a financial report look better than the business is.",
     "card": [
       [
         "Normalised earnings",
@@ -4473,6 +4544,7 @@ MADE_BANKS.bus = {
   },
   "bus-liquidity-ratio": {
     "title": "Liquidity ratio",
+    "summary": "What the current ratio measures, how it compares current assets with current liabilities, and what ratios near 2 to 1, well below 1 to 1 or very high can mean.",
     "card": [
       "Liquidity is a business's ability to pay its short-term debts when they fall due. The current ratio is one way to measure it.",
       "Current ratio = current assets ÷ current liabilities. Current assets are cash and items that will soon become cash. Current liabilities are debts due within a year.",
@@ -4501,6 +4573,7 @@ MADE_BANKS.bus = {
   },
   "bus-gearing-ratio": {
     "title": "Gearing ratio",
+    "summary": "What gearing is, how the debt to equity ratio divides total liabilities by total equity, what a high or low result means, and the risks of high gearing.",
     "card": [
       "Gearing shows how much a business relies on borrowed money instead of the owners' money. Equity is the owners' share of the business.",
       "Gearing ratio (debt to equity) = total liabilities ÷ total equity. Liabilities are what the business owes.",
@@ -4534,6 +4607,7 @@ MADE_BANKS.bus = {
   },
   "bus-profitability-ratios": {
     "title": "Profitability ratios",
+    "summary": "How the gross profit ratio, net profit ratio and return on owner's equity are worked out, what each shows about profit, and what a higher result usually means.",
     "card": [
       [
         "Gross profit ratio",
@@ -4571,6 +4645,7 @@ MADE_BANKS.bus = {
   },
   "bus-efficiency-ratios": {
     "title": "Efficiency ratios",
+    "summary": "How the expense ratio and accounts receivable turnover are worked out, what each shows about costs and how fast customers pay, and what changes point to better efficiency.",
     "card": [
       "Efficiency ratios show how well a business manages its costs and its money owed. A business that is efficient gets more from what it spends and collects.",
       [
@@ -4610,6 +4685,7 @@ MADE_BANKS.bus = {
   },
   "bus-comparing-ratios": {
     "title": "Comparing ratios",
+    "summary": "Why one ratio means little alone, and how a business compares its ratios with its past years, with similar businesses or an industry average, and with its own targets.",
     "card": [
       "A single ratio tells you little on its own. A net profit ratio of 8% could be good or poor, depending on what it is compared with.",
       [
@@ -4652,6 +4728,7 @@ MADE_BANKS.bus = {
   },
   "bus-ethics-financial-reporting": {
     "title": "Ethics in financial reporting",
+    "summary": "Who relies on financial reports, what a true and fair view means, how accounting standards and independent audits work, and the penalties and lost trust misleading reports can bring.",
     "card": [
       "Financial reports show how a business is performing. Owners, investors, lenders and the tax office rely on them to make decisions.",
       [
@@ -4691,6 +4768,7 @@ MADE_BANKS.bus = {
   },
   "bus-cash-flow-management": {
     "title": "Cash flow management",
+    "summary": "How a profitable business can still run short of cash, and how spreading payments, discounts for early payment and factoring unpaid invoices can help it pay bills on time.",
     "card": [
       "Cash flow is the money moving in and out of a business. Profit counts a sale when it is made, even if the customer pays later, so a profitable business can still run short of cash when bills fall due first.",
       [
@@ -4733,6 +4811,7 @@ MADE_BANKS.bus = {
   },
   "bus-working-capital-management": {
     "title": "Working capital management",
+    "summary": "How working capital is worked out from current assets and current liabilities, how a business manages receivables, stock and payables, and the problems of having too little or too much.",
     "card": [
       "Working capital is current assets minus current liabilities. Current assets are things the business expects to turn into cash within a year, such as cash, receivables and stock. Current liabilities are debts due within a year, such as payables.",
       "Receivables are amounts customers owe the business. Payables are amounts the business owes its suppliers. Stock is goods held for sale.",
@@ -4761,6 +4840,7 @@ MADE_BANKS.bus = {
   },
   "bus-leasing-sale-lease-back": {
     "title": "Leasing and sale and lease back",
+    "summary": "How leasing lets a business use an asset without paying for it upfront while the lessor keeps ownership, and how sale and lease back raises cash from an owned asset.",
     "card": [
       [
         "Leasing",
@@ -4800,6 +4880,7 @@ MADE_BANKS.bus = {
   },
   "bus-profitability-management": {
     "title": "Profitability management",
+    "summary": "How a business can raise profit by controlling fixed costs such as rent and variable costs such as materials, and by lifting revenue through marketing or a change in pricing.",
     "card": [
       "Profit is revenue minus expenses. A business can raise profit by cutting costs, by lifting revenue, or by doing both.",
       [
@@ -4842,6 +4923,7 @@ MADE_BANKS.bus = {
   },
   "bus-exchange-rates-international-business": {
     "title": "Exchange rates and international business",
+    "summary": "What an exchange rate is, how a rise or fall in the Australian dollar changes the price of exports and imports, and what it does to an exporter's foreign earnings.",
     "card": [
       "An exchange rate is the price of one currency in terms of another, such as how many US dollars one Australian dollar buys. It can rise or fall over time.",
       [
@@ -4881,6 +4963,7 @@ MADE_BANKS.bus = {
   },
   "bus-hedging-international-payments": {
     "title": "Hedging and international payments",
+    "summary": "How hedging uses derivatives: a forward contract fixing a future exchange rate, swaps and options, and how a letter of credit or payment in advance protects exporters.",
     "card": [
       [
         "Hedging",
@@ -4926,6 +5009,7 @@ MADE_BANKS.bus = {
   },
   "bus-strategic-role-human-resource": {
     "title": "Strategic role of HRM",
+    "summary": "What human resource management covers, how it plays a strategic role by planning staff skills and motivation around the business's goals, and how this differs from treating HR as paperwork.",
     "card": [
       "Human resource management (HRM) is the management of the people who work in a business. It covers finding, developing, rewarding and keeping staff.",
       "A business sets goals, such as growing sales or improving service. Its strategy is its plan for reaching those goals.",
@@ -4959,6 +5043,7 @@ MADE_BANKS.bus = {
   },
   "bus-outsourcing-human-resources": {
     "title": "Outsourcing human resources",
+    "summary": "Which HR tasks, such as payroll, recruitment and training, a business may outsource, the savings and specialist skills it can gain, and the control and contact it can lose.",
     "card": [
       "Outsourcing means paying an outside firm to do a task instead of doing it inside the business.",
       "HR tasks often outsourced include payroll, recruitment and training. The outside firm may be in Australia or overseas.",
@@ -4998,6 +5083,7 @@ MADE_BANKS.bus = {
   },
   "bus-human-resources-other-parts": {
     "title": "HR and other business parts",
+    "summary": "How decisions about who is hired, trained and rewarded reach operations, marketing and finance, from quality products with less waste to better customer service and spending on wages.",
     "card": [
       "Every part of a business depends on its people. HR decisions about who is hired, trained and rewarded reach all other areas.",
       [
@@ -5040,6 +5126,7 @@ MADE_BANKS.bus = {
   },
   "bus-stakeholders-workplace": {
     "title": "Stakeholders in the workplace",
+    "summary": "Who the stakeholders in managing people are, from employers and employees to employer associations, unions, government and society, and what each wants or does.",
     "card": [
       "A stakeholder is any person or group with an interest in how a business manages its people, or who is affected by it. Each one can shape human resource decisions.",
       [
@@ -5072,6 +5159,7 @@ MADE_BANKS.bus = {
   },
   "bus-employment-contracts": {
     "title": "Employment contracts",
+    "summary": "How common law contracts, modern awards and enterprise agreements each set pay and conditions, who they cover, and what the National Employment Standards are.",
     "card": [
       [
         "Common law contract",
@@ -5109,6 +5197,7 @@ MADE_BANKS.bus = {
   },
   "bus-work-health-safety-law": {
     "title": "Work health and safety law",
+    "summary": "What work health and safety law aims to do, the main Act in NSW, the duties it gives employers and workers, and the fines and prosecution a breach can bring.",
     "card": [
       "Work health and safety (WHS) laws aim to protect people from injury and illness at work. In most Australian states and territories, including NSW, the main law is the Work Health and Safety Act 2011.",
       [
@@ -5148,6 +5237,7 @@ MADE_BANKS.bus = {
   },
   "bus-anti-discrimination-equal-opportunity": {
     "title": "Anti-discrimination and equal opportunity",
+    "summary": "What discrimination at work is, the decisions from hiring to dismissal the laws cover, how clear selection criteria help equal opportunity, and what a business breaking them may face.",
     "card": [
       "Discrimination is treating a worker or job applicant worse because of a personal attribute, such as sex, race, age or disability. Decisions should rest on a person's ability to do the job.",
       "Laws ban discrimination in hiring, pay, training, promotion and dismissal. Both Commonwealth and state laws apply.",
@@ -5181,6 +5271,7 @@ MADE_BANKS.bus = {
   },
   "bus-fair-work-system": {
     "title": "The Fair Work system",
+    "summary": "What the Fair Work Act 2009 covers, and the separate jobs of the Fair Work Commission, such as approving enterprise agreements, and the Fair Work Ombudsman, such as investigating underpayment.",
     "card": [
       "The Fair Work Act 2009 is the national law that sets the rules for most workplaces in Australia. It covers matters such as pay, conditions, termination of employment and bargaining.",
       [
@@ -5220,6 +5311,7 @@ MADE_BANKS.bus = {
   },
   "bus-economic-social-technological-influences": {
     "title": "Economic, social and technological influences",
+    "summary": "How a downturn or boom, changing work patterns such as part-time and remote work, and new technology that automates routine jobs can change how a business employs and manages staff.",
     "card": [
       [
         "Economic",
@@ -5262,6 +5354,7 @@ MADE_BANKS.bus = {
   },
   "bus-acquisition": {
     "title": "Acquisition",
+    "summary": "How acquisition gets the right staff into a business, from working out the need to recruiting and selecting applicants, and what a job description and person specification each list.",
     "card": [
       "Acquisition is the part of the human resource process that gets the right staff into a business. It starts by working out how many workers are needed and what skills they must have.",
       [
@@ -5301,6 +5394,7 @@ MADE_BANKS.bus = {
   },
   "bus-development": {
     "title": "Development",
+    "summary": "What induction covers for new workers, how on-the-job and off-the-job training differ, how development programs such as mentoring prepare staff for more responsibility, and what a business may gain.",
     "card": [
       "Training and development build the skills and knowledge of staff. Training is aimed at skills for a worker's current job. Development prepares staff for future roles.",
       [
@@ -5340,6 +5434,7 @@ MADE_BANKS.bus = {
   },
   "bus-maintenance": {
     "title": "Maintenance",
+    "summary": "What the maintenance stage aims for once staff are hired and trained, with examples such as leave, flexible hours, bonuses, a safe workplace under the law, and counselling.",
     "card": [
       "Maintenance is the part of the human resource process that keeps good staff once they have been hired and trained. Its aim is to keep them working well and wanting to stay.",
       [
@@ -5382,6 +5477,7 @@ MADE_BANKS.bus = {
   },
   "bus-separation": {
     "title": "Separation",
+    "summary": "The four ways a worker can leave a business: resignation, retirement, redundancy and dismissal, who decides in each case, and what the Fair Work Act requires for a dismissal.",
     "card": [
       [
         "Resignation",
@@ -5422,6 +5518,7 @@ MADE_BANKS.bus = {
   },
   "bus-leadership-style": {
     "title": "Leadership style",
+    "summary": "How autocratic, democratic and laissez-faire leaders make decisions and involve staff, which situations and staff each style can suit, and how a say in decisions may lift motivation.",
     "card": [
       [
         "Autocratic",
@@ -5464,6 +5561,7 @@ MADE_BANKS.bus = {
   },
   "bus-job-design": {
     "title": "Job design",
+    "summary": "What job design is, how a job of specific tasks compares with one of general tasks, and how a business can add variety and responsibility to a role.",
     "card": [
       "Job design is how a business arranges the tasks, duties and responsibilities in a role. A well designed job can keep workers engaged and interested in their work.",
       [
@@ -5503,6 +5601,7 @@ MADE_BANKS.bus = {
   },
   "bus-recruitment": {
     "title": "Recruitment",
+    "summary": "How internal recruitment by promotion or transfer compares with external recruitment through advertisements or agencies in cost, time and new ideas, and what a business weighs to choose.",
     "card": [
       "Recruitment is the process of finding people to fill a job vacancy. A business can look inside itself or outside it.",
       [
@@ -5542,6 +5641,7 @@ MADE_BANKS.bus = {
   },
   "bus-training-development": {
     "title": "Training and development",
+    "summary": "The costs and benefits of on-the-job training, such as learning beside an experienced worker, and off-the-job courses, and how development such as a leadership program differs from training.",
     "card": [
       [
         "Training",
@@ -5587,6 +5687,7 @@ MADE_BANKS.bus = {
   },
   "bus-performance-management": {
     "title": "Performance management",
+    "summary": "What performance management is, its three steps of setting goals, reviewing work and giving feedback, and how developmental and evaluative approaches use the results differently.",
     "card": [
       "Performance management is the ongoing process a business uses to get the best work from its staff. It links each worker's efforts to the goals of the business.",
       "It has three steps. Goals are set with the worker. Their work is reviewed against those goals. Feedback is then given on what went well and what to improve.",
@@ -5621,6 +5722,7 @@ MADE_BANKS.bus = {
   },
   "bus-rewards": {
     "title": "Rewards",
+    "summary": "How monetary rewards such as wages and bonuses, non-monetary rewards such as flexible hours and praise, and performance pay such as commission are used, and why their effect varies.",
     "card": [
       [
         "Monetary rewards",
@@ -5663,6 +5765,7 @@ MADE_BANKS.bus = {
   },
   "bus-workplace-disputes": {
     "title": "Workplace disputes",
+    "summary": "What a workplace dispute is, and common causes: pay, conditions such as hours and rosters, safety, job security and management decisions made without consulting staff.",
     "card": [
       "A workplace dispute is a disagreement between an employer and employees, or between employees and their managers. It happens when the two sides want different things or see a situation differently.",
       "Pay is a common cause. Staff may disagree with the business over wage rates, overtime, bonuses or penalty rates.",
@@ -5686,6 +5789,7 @@ MADE_BANKS.bus = {
   },
   "bus-resolving-disputes": {
     "title": "Resolving disputes",
+    "summary": "How negotiation, mediation and a grievance procedure can settle a workplace dispute, and how the Fair Work Commission can conciliate or arbitrate when these fail.",
     "card": [
       [
         "Negotiation",
@@ -5721,6 +5825,7 @@ MADE_BANKS.bus = {
   },
   "bus-corporate-culture": {
     "title": "Corporate culture",
+    "summary": "What corporate culture is, where it shows in everyday work, what a positive culture looks like, and how higher morale can lower staff turnover and its costs.",
     "card": [
       "Corporate culture is the shared values, beliefs and behaviours in a business. It is how people there think and act, and what they accept as normal.",
       "Culture shows up in everyday things: how staff treat each other and customers, how decisions are made, and how mistakes and success are handled.",
@@ -5754,6 +5859,7 @@ MADE_BANKS.bus = {
   },
   "bus-measuring-human-resource-effectiveness": {
     "title": "Measuring human resource effectiveness",
+    "summary": "What high staff turnover, absenteeism, accidents and disputes can point to, what worker satisfaction surveys add to the numbers, and how benchmarking compares results with a standard.",
     "card": [
       "A business can check how well it manages its people by looking at data. High staff turnover (the rate at which employees leave and are replaced) and high absenteeism (unplanned time away from work) can signal poor morale or poor conditions.",
       "A high number of workplace accidents can point to unsafe conditions or weak training. A high level of disputes can point to problems with pay, conditions or management decisions.",
@@ -5782,6 +5888,7 @@ MADE_BANKS.bus = {
   },
   "bus-entrepreneurs-intrapreneurs": {
     "title": "Entrepreneurs and intrapreneurs",
+    "summary": "What entrepreneurs and intrapreneurs have in common, how they differ in where they work, and who carries the risk when an intrapreneur's idea fails.",
     "card": [
       [
         "Entrepreneur",
@@ -5821,6 +5928,7 @@ MADE_BANKS.bus = {
   },
   "bus-people-start-business": {
     "title": "Why people start a business",
+    "summary": "Three common reasons for starting a business: independence and what it lets an owner decide, profit and how it can beat a wage, and meeting a need in the community.",
     "card": [
       "People start a business for different reasons. Three common ones are independence, profit and meeting a need.",
       ["Independence", "the wish to be your own boss. The owner decides what to sell, how to work and when to work."],
@@ -5860,6 +5968,7 @@ MADE_BANKS.bus = {
   },
   "bus-traits-entrepreneur": {
     "title": "Traits of successful entrepreneurs and managers",
+    "summary": "What a trait is, and traits that can help entrepreneurs and managers, from accepting a weighed-up risk and persisting after setbacks to vision, planning and people skills.",
     "card": [
       "A trait is a quality in how a person thinks and acts. Some traits help entrepreneurs and managers succeed, though none guarantees success.",
       [
@@ -5892,6 +6001,7 @@ MADE_BANKS.bus = {
   },
   "bus-sources-business-ideas": {
     "title": "Sources of business opportunity",
+    "summary": "Where business opportunities can come from: gaps in the market, changing customer needs such as home care for an ageing population, research and development, new technology and overseas buyers.",
     "card": [
       "A business opportunity is a chance to meet a need and earn a profit. Common sources include innovation, gaps in the market, changing customer needs, R&D, new technology and global markets.",
       "A gap in the market is a need no business is meeting well, such as a suburb with no gluten-free bakery. Changing customer needs arise as tastes, ages and habits shift, such as an ageing population wanting home care.",
@@ -5915,6 +6025,7 @@ MADE_BANKS.bus = {
   },
   "bus-creativity-innovation": {
     "title": "Creativity and innovation",
+    "summary": "How creativity differs from innovation, the three forms an innovation can take, including a new process, and how a business can have ideas and still not innovate.",
     "card": [
       [
         "Creativity",
@@ -5951,6 +6062,7 @@ MADE_BANKS.bus = {
   },
   "bus-goal-setting-decision-making": {
     "title": "Goal setting and decision-making",
+    "summary": "What a clear goal is, with a coffee sales example, how goals give a new business direction, and how an owner weighs options against goals to make a decision.",
     "card": [
       "A goal is a result a business wants to reach. A clear goal says what is wanted and by when, such as 'sell 200 coffees a day by the end of March'.",
       "Clear goals give a new business direction. They tell the owner what matters most and let the owner check progress.",
@@ -5984,6 +6096,7 @@ MADE_BANKS.bus = {
   },
   "bus-developing-business-concept": {
     "title": "Developing the business concept",
+    "summary": "What a business concept is and its three parts: the product, the target market, such as busy parents, and the reason to choose it, such as lower price or convenience.",
     "card": [
       "A business concept is a clear description of the business idea. It turns a gap or opportunity in the market into something that can be sold.",
       ["Product", "what the business will sell, whether a good or a service."],
@@ -6020,6 +6133,7 @@ MADE_BANKS.bus = {
   },
   "bus-market-research-new-idea": {
     "title": "Market research and feasibility",
+    "summary": "How primary and secondary research test whether customers want a new idea, and how an early feasibility study checks costs, prices and likely sales before much money is spent.",
     "card": [
       [
         "Primary research",
@@ -6059,6 +6173,7 @@ MADE_BANKS.bus = {
   },
   "bus-businesses-matter-economy": {
     "title": "Why businesses matter",
+    "summary": "What wellbeing means here, and how businesses can add to it: wages and a sense of purpose from work, goods people need, tax that can fund schools, and new ideas.",
     "card": [
       "Businesses add to a nation's economic and social wellbeing. Wellbeing here means how well people in the nation are able to live.",
       [
@@ -6096,6 +6211,7 @@ MADE_BANKS.bus = {
   },
   "bus-encouraging-innovation-nation": {
     "title": "Encouraging innovation in a nation",
+    "summary": "How governments, councils, schools and regional hubs encourage innovation, through research funding at universities, grants for small and new businesses, entrepreneurship programs, and shared space and advice.",
     "card": [
       "Innovation means new ideas, products or ways of working. A nation gains when many people try new ideas and start businesses.",
       [
@@ -6133,6 +6249,7 @@ MADE_BANKS.bus = {
   },
   "bus-legal-business-structures": {
     "title": "Types of business",
+    "summary": "How sole traders, partnerships, private and public companies differ in ownership, and what social enterprises and government business enterprises are.",
     "card": [
       [
         "Sole trader",
@@ -6168,6 +6285,7 @@ MADE_BANKS.bus = {
   },
   "bus-unlimited-limited-liability": {
     "title": "Unlimited and limited liability",
+    "summary": "What liability for business debts is, which owners have unlimited or limited liability, what each puts at risk, and how a partner can be held to debts another partner made.",
     "card": [
       "Liability is an owner's legal duty to pay the debts of the business. If the business cannot pay, creditors (the people it owes money to) may go after the owners.",
       [
@@ -6207,6 +6325,7 @@ MADE_BANKS.bus = {
   },
   "bus-business-models": {
     "title": "Business models",
+    "summary": "How online and bricks-and-mortar businesses differ, and how direct-to-consumer selling, franchising, importing and exporting work as ways to reach customers and make money.",
     "card": [
       "A business model is how a business reaches customers and makes money. An online business sells through a website or app. A bricks-and-mortar business sells from a physical site, such as a shop or café.",
       [
@@ -6249,6 +6368,7 @@ MADE_BANKS.bus = {
   },
   "bus-buying-business-or-starting": {
     "title": "Buying a business or starting one",
+    "summary": "What a buyer gets with a running business, such as customers, staff and records, the old problems to check first, and how its cost and income compare with starting new.",
     "card": [
       [
         "Buying",
@@ -6288,6 +6408,7 @@ MADE_BANKS.bus = {
   },
   "bus-business-resources": {
     "title": "Business resources",
+    "summary": "What natural, labour and capital resources are, with examples of each, that money is not itself capital, and how a business weighs cost, availability and quality.",
     "card": [
       [
         "Natural",
@@ -6330,6 +6451,7 @@ MADE_BANKS.bus = {
   },
   "bus-choosing-location-2": {
     "title": "Choosing a location",
+    "summary": "The factors a business weighs in choosing a location, such as customers, rent, competitors and access, how a café and a supplying bakery differ, and when no site is needed.",
     "card": [
       "A business chooses where to set up. Location is part of the internal environment, because the owner decides it.",
       "Factors to weigh include customers nearby, rent and other costs, competitors, suppliers, staff and access, such as parking, public transport and roads.",
@@ -6363,6 +6485,7 @@ MADE_BANKS.bus = {
   },
   "bus-sources-finance": {
     "title": "Sources of finance",
+    "summary": "How owner's savings, loans and investors differ in interest, repayments and control as ways to fund a new business, and what leasing and crowdfunding are.",
     "card": [
       [
         "Owner's savings",
@@ -6403,6 +6526,7 @@ MADE_BANKS.bus = {
   },
   "bus-business-support-services": {
     "title": "Business support services",
+    "summary": "What lawyers, accountants, IT providers, community groups, business networks and mentors each offer a new owner, from checking leases and tax to setting up online payments and sharing contacts.",
     "card": [
       "Business support services are people and groups outside the business that give a new owner advice and help. They can help the owner avoid costly mistakes.",
       [
@@ -6445,6 +6569,7 @@ MADE_BANKS.bus = {
   },
   "bus-business-plan": {
     "title": "The business plan",
+    "summary": "What a business plan is, what it covers, from the idea and goals to the market, competitors, marketing, staffing and finances, and how owners and lenders use it.",
     "card": [
       "A business plan is a written document that sets out how a new business will start and run.",
       "It describes the business idea and its goals. It also covers the market, the competitors and the marketing.",
@@ -6473,6 +6598,7 @@ MADE_BANKS.bus = {
   },
   "bus-external-environment-2": {
     "title": "The external environment",
+    "summary": "What makes a factor external rather than internal, how the wide macro environment differs from the customers, suppliers and competitors of the operating environment, and how a business responds.",
     "card": [
       "The external environment is made up of factors outside a business that it cannot control. Factors it does control, such as its staff, products and opening hours, are internal.",
       [
@@ -6512,6 +6638,7 @@ MADE_BANKS.bus = {
   },
   "bus-macro-environment": {
     "title": "The macro environment",
+    "summary": "What the macro environment is, and its economic, political and legal, social, technological and global forces, from employment levels and new laws to trends overseas.",
     "card": [
       "The macro environment is the set of wide forces that affect all businesses in a country or region. A single business cannot influence them.",
       ["Economic", "the state of the economy, such as the level of employment and what people can afford to spend."],
@@ -6548,6 +6675,7 @@ MADE_BANKS.bus = {
   },
   "bus-legal-political-factors": {
     "title": "Legal and political factors",
+    "summary": "How laws and government decisions affect a business, from an ABN, business name and GST registration to safety and consumer law, and why owners watch for new rules.",
     "card": [
       "Legal factors are the laws a business must follow. Political factors are the decisions and policies of governments, which can lead to new laws or rules.",
       "Most new businesses get an Australian Business Number (ABN). A business name must be registered only if it trades under a name other than the owner's own. A business must register for GST once its yearly turnover reaches a set level.",
@@ -6581,6 +6709,7 @@ MADE_BANKS.bus = {
   },
   "bus-social-technological-change": {
     "title": "Societal attitudes",
+    "summary": "What societal attitudes are, how shifts such as care for the environment or healthy eating can change what customers want, and how a business can notice and respond to them.",
     "card": [
       "Societal attitudes are the values, beliefs and trends shared by many people in a community. They are part of the social factors in the macro environment, so a business cannot control them.",
       "When attitudes shift, what customers want shifts too. More care for the environment can lead people to look for products with less packaging. A wish to eat healthily can lead people to choose fresh food.",
@@ -6614,6 +6743,7 @@ MADE_BANKS.bus = {
   },
   "bus-economic-conditions": {
     "title": "Economic conditions",
+    "summary": "How interest rates, employment, tax and consumer confidence each affect a business, from loan repayments and household income to customers who tend to delay big purchases when unsure.",
     "card": [
       "Economic conditions are the state of the wider economy. A business cannot control them, but they shape how much customers spend and what it costs to run.",
       [
@@ -6656,6 +6786,7 @@ MADE_BANKS.bus = {
   },
   "bus-technological-change": {
     "title": "Technological change",
+    "summary": "How new products and ways to order or pay can reshape a market, how software or automation can cut costs but need setup and training, and the questions planners ask.",
     "card": [
       "Technological change means new tools, machines and software that change what people can buy and how things are made or sold. A business cannot control it, but it can plan for it.",
       "It can change the market. New products may replace old ones, and customers may come to expect new ways to order, pay or get help.",
@@ -6689,6 +6820,7 @@ MADE_BANKS.bus = {
   },
   "bus-global-factors": {
     "title": "Global factors",
+    "summary": "How overseas competitors and markets, offshoring, exchange rate changes and the protection of ideas through patents, copyright and trademarks can affect a business.",
     "card": [
       "Global factors are events and conditions overseas that affect a business. They include overseas competitors, overseas markets and online sales to buyers in other countries.",
       [
@@ -6726,6 +6858,7 @@ MADE_BANKS.bus = {
   },
   "bus-customer-relationships": {
     "title": "Customer relationships",
+    "summary": "How good service, loyalty programs such as points or discounts, and complaints handled quickly and fairly help keep customers, and what a complaint can show about a business's service.",
     "card": [
       "A customer relationship is the ongoing connection between a business and the people who buy from it. Businesses build it so customers come back.",
       "Good service, loyalty programs and handling complaints well are three ways to keep customers. A loyalty program rewards repeat buying, for example with points or discounts.",
@@ -6759,6 +6892,7 @@ MADE_BANKS.bus = {
   },
   "bus-promotion-social-media": {
     "title": "Technology in marketing",
+    "summary": "What social media, email marketing, search engine optimisation, AI and data analytics each do in marketing, from ranking higher in search results to studying past purchases.",
     "card": [
       [
         "Social media",
@@ -6799,6 +6933,7 @@ MADE_BANKS.bus = {
   },
   "bus-public-relations": {
     "title": "Public relations",
+    "summary": "What public relations is and who the public is, planned PR such as a media release or local sponsorship, and how acting quickly and honestly works best in a crisis.",
     "card": [
       "Public relations (PR) is how a business manages the way the public sees it. The public includes customers, the local community, the media and other groups.",
       [
@@ -6838,6 +6973,7 @@ MADE_BANKS.bus = {
   },
   "bus-social-responsibility-marketing": {
     "title": "Social responsibility in marketing",
+    "summary": "What social responsibility in marketing means, how green marketing differs from greenwashing, and how a business should protect customers' private details.",
     "card": [
       "Social responsibility in marketing means a business treats its customers fairly and honestly. It does not only think about making sales.",
       [
@@ -6877,6 +7013,7 @@ MADE_BANKS.bus = {
   },
   "bus-employment-arrangements": {
     "title": "The National Employment Standards",
+    "summary": "What the National Employment Standards are, including maximum weekly hours, types of leave and notice of termination, and how they act as a floor for contracts and awards.",
     "card": [
       "The National Employment Standards (NES) are 11 minimum conditions set by law. Every employee in the national workplace relations system gets them.",
       "They include a maximum of 38 ordinary hours a week, plus reasonable additional hours. They also cover leave, such as annual leave, personal/carer's leave and parental leave.",
@@ -6910,6 +7047,7 @@ MADE_BANKS.bus = {
   },
   "bus-employer-employee-rights": {
     "title": "Employer and employee expectations",
+    "summary": "What an expectation in a working relationship is, what employers and employees each expect, from notice before leaving to work-life balance, and how flexibility can bring them into conflict.",
     "card": [
       "An expectation is what each side hopes and assumes the other will do in a working relationship. Employers and employees each have their own.",
       [
@@ -6944,6 +7082,7 @@ MADE_BANKS.bus = {
   },
   "bus-legal-obligations-staffing": {
     "title": "Legal obligations for staffing",
+    "summary": "The laws every employer must follow in staffing: workplace health and safety under Victoria's Occupational Health and Safety Act 2004, equal employment opportunity, and the penalties for breaking them.",
     "card": [
       "Employers must follow laws when they hire and manage staff. These laws apply to every employer, big or small.",
       [
@@ -6983,6 +7122,7 @@ MADE_BANKS.bus = {
   },
   "bus-social-responsibility-staffing": {
     "title": "Social responsibility in staffing",
+    "summary": "What social responsibility in staffing means, the legal minimum, and ways to go further, such as pay above minimum wage and plain explanations of rights, including for overseas recruits.",
     "card": [
       "Social responsibility means a business acts ethically towards people, not only as the law requires. In staffing, it means treating workers fairly and with respect.",
       "The law sets a minimum for every employer, such as minimum pay, payslips and a safe workplace. A socially responsible business may choose to go further than this minimum.",
@@ -7016,6 +7156,7 @@ MADE_BANKS.bus = {
   },
   "bus-customers": {
     "title": "Customers",
+    "summary": "How a new business plans its products, prices and promotion around customers, finds out what they want through surveys and sales, and keeps checking as their needs change.",
     "card": [
       "Customers are the people or groups who buy a business's products. A new business plans what to sell, how to price it and how to promote it around what its customers need and expect.",
       "A business can find out what customers want by asking them, for example with surveys, and by watching what they buy.",
@@ -7049,6 +7190,7 @@ MADE_BANKS.bus = {
   },
   "bus-competitors": {
     "title": "Competitors",
+    "summary": "How a new business studies competitors' prices, products and promotion to set its own, looks for a gap they do not fill well, and adjusts when they respond.",
     "card": [
       "Competitors are other businesses that sell similar products to the same customers. A new business must plan with them in mind.",
       "A new business looks at what competitors charge, what they sell and how they promote. This helps it set its own prices and choose its range.",
@@ -7082,6 +7224,7 @@ MADE_BANKS.bus = {
   },
   "bus-suppliers-supply-chain": {
     "title": "Suppliers and the supply chain",
+    "summary": "What suppliers and a supply chain are, and how supplier prices and transport add to costs, late or short deliveries can cause lost sales, and poor practices can harm reputation.",
     "card": [
       "Suppliers are the businesses that provide the materials, goods or services a business needs. The supply chain is the full path from raw materials, through suppliers and the business, to the final customer.",
       [
@@ -7116,6 +7259,7 @@ MADE_BANKS.bus = {
   },
   "bus-special-interest-groups": {
     "title": "Special interest groups",
+    "summary": "What a special interest group is, how it differs from owners, and what environmental groups, business associations and unions each push for, from cutting pollution to better pay.",
     "card": [
       "A special interest group is an organised group of people who share a cause. It tries to influence what businesses do, but it does not own or run them.",
       [
@@ -7150,6 +7294,7 @@ MADE_BANKS.bus = {
   },
   "bus-registering-business": {
     "title": "Registering a business",
+    "summary": "What an ABN is, when a business name must be registered with ASIC, when GST registration is needed and what turnover means, and how licences depend on the activity.",
     "card": [
       [
         "ABN",
@@ -7195,6 +7340,7 @@ MADE_BANKS.bus = {
   },
   "bus-taxation-business": {
     "title": "Tax compliance",
+    "summary": "What tax compliance means, the role of the ATO, how companies and sole traders pay tax on profit, and how GST and PAYG withholding are collected and passed on.",
     "card": [
       "Tax compliance means meeting a business's tax duties, on time. The Australian Taxation Office (ATO) collects most of these taxes.",
       [
@@ -7232,6 +7378,7 @@ MADE_BANKS.bus = {
   },
   "bus-worksafe-insurance": {
     "title": "WorkSafe insurance",
+    "summary": "Which Victorian employers must hold WorkSafe insurance, what it covers for workers injured or made ill by their work, who pays the premium, and that low-risk work is no exception.",
     "card": [
       "In Victoria, most employers must hold WorkSafe insurance, also called workers' compensation insurance. The duty applies once yearly wages pass a small threshold, or if the business employs apprentices or trainees.",
       "It covers employees who are injured or become ill because of their work. This includes the cost of medical treatment and some of the wages the worker loses while recovering.",
@@ -7265,6 +7412,7 @@ MADE_BANKS.bus = {
   },
   "bus-external-professionals": {
     "title": "External professionals",
+    "summary": "How external professionals help a new business: accountants with records, tax and GST, lawyers with legal duties, leases and contracts, and bank managers, insurance brokers and business advisers.",
     "card": [
       "External professionals are experts outside the business who give advice or services. The owner pays them for their time.",
       ["Accountant", "Helps with records, tax returns and GST, and can advise on the business's finances."],
@@ -7291,6 +7439,7 @@ MADE_BANKS.bus = {
   },
   "bus-marketing-business-objectives": {
     "title": "Marketing and business objectives",
+    "summary": "What marketing and a customer base are, and how winning customers can lift sales, profit and market share, with discounts that may stop profit rising.",
     "card": [
       "Marketing is how a business finds, attracts and keeps customers. The customers it wins and keeps are its customer base.",
       [
@@ -7328,6 +7477,7 @@ MADE_BANKS.bus = {
   },
   "bus-market-research-practices": {
     "title": "Market research practices",
+    "summary": "What market research is, why data needs analysis, and what surveys, interviews and observation each show, from countable answers to reasons and actual behaviour.",
     "card": [
       "Market research is collecting and analysing data to learn what customers want. Data only helps once it is analysed for patterns, which then guide better decisions.",
       [
@@ -7365,6 +7515,7 @@ MADE_BANKS.bus = {
   },
   "bus-target-market": {
     "title": "Target market",
+    "summary": "What a target market is, why a business chooses one, and how market size, segments such as age or location, and trends such as online buying help it judge one.",
     "card": [
       "A target market is the group of customers a business aims its products at. A business cannot suit everyone, so it chooses who it will serve.",
       [
@@ -7407,6 +7558,7 @@ MADE_BANKS.bus = {
   },
   "bus-branding": {
     "title": "Branding",
+    "summary": "What a brand is, the inside and outside factors that shape it, such as staff, product quality and customer opinions, and how a strong brand can win recognition and loyalty.",
     "card": [
       "A brand is the name, logo and image that set a business and its products apart from others. Customers use it to tell businesses apart.",
       [
@@ -7446,6 +7598,7 @@ MADE_BANKS.bus = {
   },
   "bus-product-life-cycle": {
     "title": "The product life cycle",
+    "summary": "The four stages of the product life cycle, what happens to sales and competition in each, and how an extension strategy such as a new flavour can lift sales.",
     "card": [
       "The product life cycle shows the stages a product goes through over time. The stages are introduction, growth, maturity and decline.",
       [
@@ -7521,6 +7674,7 @@ MADE_BANKS.bus = {
   },
   "bus-staff-business-objectives": {
     "title": "Staff and business objectives",
+    "summary": "How staff do the work that moves a business towards objectives such as higher sales or lower costs, and how staff poorly matched to a job can hold it back.",
     "card": [
       "A business objective is a goal the business wants to reach, such as higher sales, better customer service or lower costs.",
       "Staff do the work that moves a business towards its objectives. A cook, a sales assistant or a driver each carries out tasks that the objectives depend on.",
@@ -7554,6 +7708,7 @@ MADE_BANKS.bus = {
   },
   "bus-staffing-needs": {
     "title": "Staffing needs",
+    "summary": "What knowledge, skills and ideas mean when planning staff, with examples such as food safety rules and using a till, and how technology can add needs such as digital skills.",
     "card": [
       "Before hiring, a business works out what it needs from its staff. It looks at the knowledge, skills and ideas that will help it meet its objectives.",
       ["Knowledge", "what a person knows, such as food safety rules or how to read financial reports."],
@@ -7590,6 +7745,7 @@ MADE_BANKS.bus = {
   },
   "bus-job-analysis": {
     "title": "Job analysis",
+    "summary": "How a business studies a job through observation, interviews or surveys, and how the findings feed job design, a job description and a job specification.",
     "card": [
       "Job analysis is the study of a job to find out what it involves. A business may watch workers, interview them or ask them to fill in a survey.",
       "The findings are used for job design, which is deciding what tasks a job includes and how they fit together.",
@@ -7629,6 +7785,7 @@ MADE_BANKS.bus = {
   },
   "bus-recruitment-2": {
     "title": "Recruitment",
+    "summary": "How internal recruitment through the intranet or word of mouth compares with external recruitment through job websites, agencies and social media in cost, speed and reach.",
     "card": [
       "Recruitment is finding people who might apply for a job. It happens before the business chooses among them.",
       [
@@ -7668,6 +7825,7 @@ MADE_BANKS.bus = {
   },
   "bus-selection": {
     "title": "Selection",
+    "summary": "What interviews, psychological tests, work tests and online selection each show about an applicant, and their limits, from interviewer bias to cost and time.",
     "card": [
       [
         "Interview",
@@ -7708,6 +7866,7 @@ MADE_BANKS.bus = {
   },
   "bus-induction": {
     "title": "Induction",
+    "summary": "What induction is and when it happens, what a new employee is shown, from safety rules to the business's culture, and how it can help them settle in faster.",
     "card": [
       "Induction is the process of introducing a new employee to the business. It happens when they start, after selection, once they have already been chosen for the job.",
       "The new employee learns about their job, meets the people they will work with, and is shown the workplace safety rules.",
@@ -9237,6 +9396,7 @@ MADE_BANKS.bus = {
   },
   "bus-keeping-financial-records": {
     "title": "Bank accounts and record keeping",
+    "summary": "Why a business keeps its own bank account apart from the owner's money, what financial controls are, which records it keeps, and how accurate records support tax and decisions.",
     "card": [
       "A business should open its own bank account and keep it separate from the owner's personal money. Mixing the two makes it hard to see what the business has earned and spent.",
       "Financial controls are checks that protect the business's money. Examples are having two people approve large payments and matching bank statements to the records.",
@@ -9270,6 +9430,7 @@ MADE_BANKS.bus = {
   },
   "bus-choosing-suppliers": {
     "title": "Choosing suppliers",
+    "summary": "How price, quality, reliability and a supplier's treatment of workers and the environment each matter when choosing one, including why the cheapest supplier may not be best.",
     "card": [
       "A supplier sells a business the goods or services it needs, such as ingredients, fabric or packaging. A business weighs several factors when it picks one.",
       [
@@ -9312,6 +9473,7 @@ MADE_BANKS.bus = {
   },
   "bus-policies-procedures": {
     "title": "Policies and procedures",
+    "summary": "How a policy differs from a procedure, shown through a bullying policy and its complaint steps, and how both help a business obey the law and act consistently.",
     "card": [
       [
         "Policy",
@@ -9348,6 +9510,7 @@ MADE_BANKS.bus = {
   },
   "bus-technology-global-issues-setting": {
     "title": "Technology and global issues in setting up",
+    "summary": "How a new business can use a customer database and the privacy and security choices it brings, and the costs and exchange rate risks of overseas suppliers and buyers.",
     "card": [
       "A customer database is a stored record of customer details, such as names, emails and past orders. Software lets a new business build one to contact customers and see what they buy.",
       "Holding personal details brings choices about data: what to collect, how to store it securely and how to protect customers' privacy. A data breach can harm customers and the business's reputation.",
