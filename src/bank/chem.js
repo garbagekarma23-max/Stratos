@@ -4,6 +4,7 @@
 MADE_BANKS.chem = {
   "chem-pure-substances-mixtures": {
     "title": "Pure substances and mixtures",
+    "summary": "How elements, compounds and mixtures differ, and how filtration, distillation and chromatography separate mixtures by particle size, boiling point or attraction to paper compared with a solvent.",
     "card": [
       [
         "Pure substance",
@@ -38,6 +39,7 @@ MADE_BANKS.chem = {
   },
   "chem-atomic-structure": {
     "title": "Atomic structure",
+    "summary": "What is in an atom and where, the charges of protons, neutrons and electrons, and how atomic number and mass number give the number of neutrons.",
     "card": [
       "An atom has a small, dense nucleus at its centre. The nucleus holds protons and neutrons. Electrons move around the nucleus.",
       [
@@ -64,6 +66,7 @@ MADE_BANKS.chem = {
   },
   "chem-isotopes": {
     "title": "Isotopes",
+    "summary": "What isotopes are, with carbon-12 and carbon-14 as examples, why they react in nearly the same way, how some are radioactive, and what relative atomic mass is.",
     "card": [
       "Isotopes are atoms of the same element with different numbers of neutrons. For example, carbon-12 has 6 neutrons and carbon-14 has 8.",
       "Isotopes have the same number of protons, so the same atomic number, but different mass numbers. They react in nearly the same way, because they have the same number of electrons.",
@@ -92,6 +95,7 @@ MADE_BANKS.chem = {
   },
   "chem-electron-configuration": {
     "title": "Electron configuration",
+    "summary": "How electrons fill the s, p and d subshells of the energy levels, how to write a configuration such as sodium's, and what valence electrons are.",
     "card": [
       "Electrons sit in energy levels (shells) around the nucleus. Level 1 has only an s subshell, level 2 has s and p, and level 3 has s, p and d.",
       "An s subshell holds up to 2 electrons, a p subshell up to 6 and a d subshell up to 10. Electrons fill the lowest energy subshell first, in the order 1s, 2s, 2p, 3s, 3p, 4s, 3d.",
@@ -120,6 +124,7 @@ MADE_BANKS.chem = {
   },
   "chem-periodic-table-trends": {
     "title": "Periodic table trends",
+    "summary": "How atomic radius, first ionisation energy and electronegativity change across a period and down a group, and how nuclear charge and energy levels explain the trends.",
     "card": [
       "A period is a row of the periodic table. A group is a column. Three properties change in a regular way along a period and down a group.",
       [
@@ -159,6 +164,7 @@ MADE_BANKS.chem = {
   },
   "chem-ionic-bonding": {
     "title": "Ionic bonding",
+    "summary": "How metal and non-metal atoms form ions, how the ions bond in a lattice, and why ionic compounds have high melting points and conduct electricity when melted or dissolved.",
     "card": [
       "Metal atoms lose electrons and become positive ions. Non-metal atoms gain those electrons and become negative ions.",
       "Oppositely charged ions attract each other strongly. This attraction is the ionic bond.",
@@ -192,6 +198,7 @@ MADE_BANKS.chem = {
   },
   "chem-covalent-bonding": {
     "title": "Covalent bonding",
+    "summary": "How shared pairs of electrons join non-metal atoms, and how molecular substances differ from network solids such as diamond in structure and melting point.",
     "card": [
       "A covalent bond forms when two non-metal atoms share a pair of electrons. Each atom is attracted to the shared pair, so the atoms stay joined. Some atoms share more than one pair.",
       [
@@ -231,6 +238,7 @@ MADE_BANKS.chem = {
   },
   "chem-metallic-bonding": {
     "title": "Metallic bonding",
+    "summary": "What the metallic bond is, what delocalised electrons are, and why metals conduct electricity and can be bent and shaped without shattering.",
     "card": [
       "A metal is a lattice of positive metal ions. Each atom has given up its outer electrons, and these electrons are free to move through the whole structure.",
       "The free electrons are called delocalised electrons. They form a sea around the ions. The attraction between the positive ions and this sea of electrons is the metallic bond.",
@@ -264,6 +272,7 @@ MADE_BANKS.chem = {
   },
   "chem-shapes-polarity-molecules": {
     "title": "Shapes and polarity of molecules",
+    "summary": "How bonding pairs and lone pairs give linear, tetrahedral and bent molecules, what makes a bond polar, and why carbon dioxide is non-polar but water is polar.",
     "card": [
       "Pairs of electrons around a central atom repel each other, so they spread as far apart as they can. This sets the shape of the molecule.",
       "Two bonded atoms and no lone pairs on the centre give a linear shape, as in CO2. Four bonded atoms and no lone pairs give a tetrahedral shape, as in CH4.",
@@ -297,6 +306,7 @@ MADE_BANKS.chem = {
   },
   "chem-intermolecular-forces": {
     "title": "Intermolecular forces",
+    "summary": "How dispersion forces, dipole-dipole forces and hydrogen bonds attract molecules to each other, and why stronger forces mean a higher boiling point.",
     "card": [
       "Intermolecular forces attract separate molecules to each other. Boiling a molecular substance overcomes these forces, not the much stronger covalent bonds inside molecules, so stronger forces mean a higher boiling point.",
       [
@@ -339,6 +349,7 @@ MADE_BANKS.chem = {
   },
   "chem-allotropes": {
     "title": "Allotropes",
+    "summary": "What allotropes are, how carbon atoms are joined in diamond, graphite and fullerenes, and why graphite conducts electricity but diamond does not.",
     "card": [
       "Allotropes are different forms of the same element in the same state. Their atoms are joined in different arrangements, so their properties differ.",
       [
@@ -381,6 +392,7 @@ MADE_BANKS.chem = {
   },
   "chem-balanced-equations": {
     "title": "Balanced equations",
+    "summary": "What a balanced equation shows about atoms and mass, how to balance one using coefficients, and why subscripts must never change, with water forming as the example.",
     "card": [
       "In a chemical reaction, atoms are rearranged, not created or destroyed. So the total mass of the products equals the total mass of the reactants.",
       "A balanced equation shows this. It has the same number of each type of atom on both sides of the arrow.",
@@ -414,6 +426,7 @@ MADE_BANKS.chem = {
   },
   "chem-mole-avogadro-s-number": {
     "title": "The mole and Avogadro's number",
+    "summary": "What a mole is, how to turn moles into a number of particles using Avogadro's number, and how the mole lets chemists count particles by weighing.",
     "card": [
       "Atoms and molecules are far too small to count one by one. Chemists use a counting unit called the mole (symbol mol).",
       "One mole is 6.022 × 10²³ particles. This number is called Avogadro's number. The particles can be atoms, molecules or ions.",
@@ -442,6 +455,7 @@ MADE_BANKS.chem = {
   },
   "chem-molar-mass-moles": {
     "title": "Molar mass and moles",
+    "summary": "What molar mass is, how to find it for an element, a molecule or a compound, and how the formula n = m/M links it to moles and mass.",
     "card": [
       "Molar mass (M) is the mass of one mole of a substance. Its unit is g/mol.",
       "For atoms of an element, the molar mass in g/mol has the same number as the relative atomic mass on the periodic table. Carbon atoms are about 12.01 g/mol.",
@@ -465,6 +479,7 @@ MADE_BANKS.chem = {
   },
   "chem-limiting-reagents": {
     "title": "Limiting reagents",
+    "summary": "What limiting and excess reagents are, why the limiting one sets how much product can form, and a worked example with hydrogen and oxygen making water.",
     "card": [
       [
         "Limiting reagent",
@@ -501,6 +516,7 @@ MADE_BANKS.chem = {
   },
   "chem-empirical-formulas-percentage-composition": {
     "title": "Empirical formulas and percentage composition",
+    "summary": "What an empirical formula is, the steps for finding one from masses or percentages, and how to work out an element's percentage composition by mass.",
     "card": [
       [
         "Empirical formula",
@@ -533,6 +549,7 @@ MADE_BANKS.chem = {
   },
   "chem-concentration": {
     "title": "Concentration",
+    "summary": "What solute and solution mean, how molar concentration, mass concentration and parts per million are worked out, and how to change g/L to mol/L.",
     "card": [
       "Concentration is the amount of solute in a given quantity of solution, measured by volume or by mass. The solute is the substance that dissolves, and the solution is the solute and solvent mixed together.",
       [
@@ -565,6 +582,7 @@ MADE_BANKS.chem = {
   },
   "chem-dilution": {
     "title": "Dilution",
+    "summary": "What diluting a solution does, where the formula c₁V₁ = c₂V₂ comes from, and how to use it with matching volume units and the total final volume.",
     "card": [
       "Diluting a solution means adding solvent, usually water. The solution gets a larger volume and a lower concentration.",
       "The amount of solute does not change, because only water is added. The moles of solute before dilution equal the moles after.",
@@ -593,6 +611,7 @@ MADE_BANKS.chem = {
   },
   "chem-gas-laws": {
     "title": "Gas laws",
+    "summary": "How Boyle's, Charles's and Gay-Lussac's laws link the pressure, volume and temperature of a fixed amount of gas, and how to change Celsius to kelvin before using them.",
     "card": [
       [
         "Boyle's law",
@@ -647,6 +666,7 @@ MADE_BANKS.chem = {
   },
   "chem-ideal-gas-law": {
     "title": "The ideal gas law",
+    "summary": "What each symbol in PV = nRT means, the units to use, how to rearrange it, what an ideal gas is, and when real gases follow the law closely.",
     "card": [
       "The ideal gas law is PV = nRT. It links the pressure, volume, amount and temperature of a gas in one equation.",
       "P is pressure, V is volume, n is moles and T is temperature in kelvin. R is the gas constant, 8.314 J K⁻¹ mol⁻¹, when P is in kilopascals (kPa) and V is in litres (L).",
@@ -675,6 +695,7 @@ MADE_BANKS.chem = {
   },
   "chem-molar-volume-gases": {
     "title": "Molar volume of gases",
+    "summary": "What molar volume is, its values at 25°C and 0°C at 100 kPa, how to convert between moles and gas volume, and which conditions it depends on.",
     "card": [
       "Equal amounts of any gas take up the same volume when the temperature and pressure are the same. So one mole of hydrogen and one mole of carbon dioxide fill the same space.",
       "This volume is called the molar volume. At 25°C and 100 kPa it is 24.79 L/mol. At 0°C and 100 kPa it is 22.71 L/mol.",
@@ -698,6 +719,7 @@ MADE_BANKS.chem = {
   },
   "chem-synthesis-decomposition-combustion": {
     "title": "Synthesis, decomposition and combustion",
+    "summary": "How synthesis, decomposition and combustion reactions differ, with examples such as hydrogen and oxygen forming water, and what complete combustion of a hydrocarbon gives.",
     "card": [
       ["Synthesis", "two or more substances join to form one product. For example, hydrogen and oxygen form water."],
       [
@@ -727,6 +749,7 @@ MADE_BANKS.chem = {
   },
   "chem-precipitation-reactions": {
     "title": "Precipitation reactions",
+    "summary": "How mixing two solutions can form an insoluble solid, how solubility rules help predict it, and how a net ionic equation leaves out spectator ions.",
     "card": [
       "A precipitation reaction happens when two solutions are mixed and the ions combine to form an insoluble solid. The solid is called the precipitate.",
       "In the mixture, the ions swap partners. A new combination of cation and anion forms. If that compound is insoluble, it comes out of solution as a solid.",
@@ -755,6 +778,7 @@ MADE_BANKS.chem = {
   },
   "chem-reactions-acids": {
     "title": "Reactions of acids",
+    "summary": "What an acid gives when it reacts with a reactive metal, a carbonate or a base, with an example of each, and how the salt gets its name.",
     "card": [
       [
         "Acid and metal",
@@ -797,6 +821,7 @@ MADE_BANKS.chem = {
   },
   "chem-rates-reaction": {
     "title": "Rates of reaction",
+    "summary": "What collision theory says a reaction needs, how temperature, concentration and surface area affect collisions, and what a catalyst does to the rate.",
     "card": [
       "The rate of a reaction is how fast reactants are used up or products are made. Collision theory says a reaction needs particles to collide, and only some collisions are successful.",
       "A higher temperature makes particles move faster. They collide more often and more of the collisions are successful, so the rate rises.",
@@ -830,6 +855,7 @@ MADE_BANKS.chem = {
   },
   "chem-activation-energy-catalysts": {
     "title": "Activation energy and catalysts",
+    "summary": "What activation energy is, why most collisions do not lead to a reaction, and how a catalyst speeds one up without being used up or changing the products.",
     "card": [
       "Particles must collide to react, but most collisions do not lead to a reaction. A collision only works if the particles hit with enough energy.",
       [
@@ -901,6 +927,7 @@ MADE_BANKS.chem = {
   },
   "chem-activity-series-metals": {
     "title": "The activity series of metals",
+    "summary": "What the activity series ranks metals by, how displacement works, as with zinc in copper(II) sulfate solution, and the order of common metals from potassium to gold.",
     "card": [
       "The activity series ranks metals by how easily they lose electrons to form positive ions. The metal at the top loses electrons most easily, so it is the most reactive.",
       "A more reactive metal displaces a less reactive metal from a solution of its ions. The more reactive metal goes into solution as ions and the less reactive metal forms as a solid.",
@@ -934,6 +961,7 @@ MADE_BANKS.chem = {
   },
   "chem-oxidation-reduction": {
     "title": "Oxidation and reduction",
+    "summary": "How electrons are transferred in a redox reaction, why oxidation and reduction always happen together, and what is oxidised and reduced when zinc reacts with copper(II) ions.",
     "card": [
       [
         "Oxidation",
@@ -973,6 +1001,7 @@ MADE_BANKS.chem = {
   },
   "chem-oxidation-numbers": {
     "title": "Oxidation numbers",
+    "summary": "What an oxidation number is, the rules for finding one, as for sulfur in SO2, and how a change in it shows oxidation or reduction.",
     "card": [
       "An oxidation number is the charge an atom would have if all its bonding electrons went to the more electronegative atom. It is a bookkeeping tool that tracks electrons.",
       "An atom in an element is 0. A simple ion has its own charge. Oxygen is usually -2 and hydrogen is usually +1. The numbers in a neutral compound add to 0, and in an ion they add to its charge.",
@@ -1001,6 +1030,7 @@ MADE_BANKS.chem = {
   },
   "chem-half-equations": {
     "title": "Half-equations",
+    "summary": "How half-equations show oxidation and reduction separately, how to balance each one for atoms and charge, and how adding the two gives the overall equation.",
     "card": [
       "A half-equation shows just one half of a redox reaction. One half shows oxidation and the other shows reduction. Electrons (e⁻) are written in each one.",
       ["Oxidation", "electrons are lost, so they appear on the right. Example: Zn → Zn²⁺ + 2e⁻."],
@@ -1029,6 +1059,7 @@ MADE_BANKS.chem = {
   },
   "chem-galvanic-cells": {
     "title": "Galvanic cells",
+    "summary": "How a galvanic cell produces a current from a redox reaction, the roles of the anode, cathode, wire and salt bridge, and how to work out cell voltage.",
     "card": [
       "A galvanic cell splits a redox reaction into two half-cells. Electrons move through an external wire, so the reaction produces an electric current.",
       [
@@ -1068,6 +1099,7 @@ MADE_BANKS.chem = {
   },
   "chem-exothermic-endothermic-reactions": {
     "title": "Exothermic and endothermic reactions",
+    "summary": "What enthalpy change (ΔH) is, how exothermic and endothermic reactions differ in heat flow and in the energy of reactants and products, and why ΔH is negative or positive.",
     "card": [
       "Enthalpy change (ΔH) is the heat energy taken in or given out by a reaction at constant pressure. It is measured in kJ, or kJ/mol.",
       [
@@ -1107,6 +1139,7 @@ MADE_BANKS.chem = {
   },
   "chem-energy-profile-diagrams": {
     "title": "Energy profile diagrams",
+    "summary": "How to read an energy profile diagram: its axes, the levels of reactants and products, the activation energy, and whether the energy change ΔH is negative or positive.",
     "card": [
       "An energy profile diagram plots the energy of the chemicals (vertical axis) against the progress of the reaction (horizontal axis). The reactants are the level at the start and the products are the level at the end.",
       [
@@ -1154,6 +1187,7 @@ MADE_BANKS.chem = {
   },
   "chem-calorimetry": {
     "title": "Calorimetry",
+    "summary": "How calorimetry uses a temperature change in water to measure heat with q = mcΔT, and how to find a reaction's heat change per mole and its sign.",
     "card": [
       "Calorimetry measures the heat transferred in a reaction by finding how much it changes the temperature of a known mass of water or solution.",
       "The heat gained or lost by the water is q = mcΔT. Here q is heat in joules, m is the mass of water in grams, c is its specific heat capacity and ΔT is the change in temperature.",
@@ -1182,6 +1216,7 @@ MADE_BANKS.chem = {
   },
   "chem-hess-s-law": {
     "title": "Hess's law",
+    "summary": "What Hess's law says about enthalpy change (ΔH), how to add, reverse and multiply equations, and how this can find ΔH for a reaction that is hard to measure directly.",
     "card": [
       "Hess's law says the enthalpy change (ΔH) of a reaction is the same whether it happens in one step or in several. It depends only on the starting reactants and the final products.",
       "So we can add equations to get a target equation, and add their ΔH values to get its ΔH. Substances that appear on both sides cancel out.",
@@ -1210,6 +1245,7 @@ MADE_BANKS.chem = {
   },
   "chem-bond-energies": {
     "title": "Bond energies",
+    "summary": "What bond energy is, how the energy of breaking and making bonds gives a reaction's ΔH and its sign, and why the result is only an estimate.",
     "card": [
       "Breaking a bond takes in energy. Making a bond releases energy. The bond energy is the energy needed to break one mole of a particular bond, in kJ/mol.",
       "In a reaction, bonds in the reactants break and new bonds form in the products. ΔH ≈ energy to break bonds - energy released making bonds.",
@@ -1233,6 +1269,7 @@ MADE_BANKS.chem = {
   },
   "chem-entropy": {
     "title": "Entropy",
+    "summary": "What entropy measures, how it compares in solids, liquids and gases, and how changes such as melting, boiling, condensing and making more gas affect it.",
     "card": [
       "Entropy (S) measures how spread out the energy and the particles of a system are. The more ways they can be arranged, the higher the entropy.",
       "Gases have more entropy than liquids, and liquids have more than solids. Particles in a gas are far apart and move freely.",
@@ -1266,6 +1303,7 @@ MADE_BANKS.chem = {
   },
   "chem-gibbs-free-energy": {
     "title": "Gibbs free energy",
+    "summary": "How Gibbs free energy change combines enthalpy and entropy in one equation, the units each value needs, and what it means for a reaction to be spontaneous.",
     "card": [
       "Gibbs free energy change (ΔG) combines enthalpy and entropy into one value. ΔG = ΔH - TΔS.",
       "ΔH is the enthalpy change, in kJ mol⁻¹. ΔS is the entropy change, T is the temperature in kelvin, and ΔG is in kJ mol⁻¹. ΔS is often given in J K⁻¹ mol⁻¹, so divide by 1000 to match ΔH.",
@@ -1299,6 +1337,7 @@ MADE_BANKS.chem = {
   },
   "chem-predicting-spontaneity": {
     "title": "Predicting spontaneity",
+    "summary": "How the signs of the enthalpy change ΔH and entropy change ΔS show whether a reaction is spontaneous at all temperatures, at none, or only at low or high ones.",
     "card": [
       "In ΔG = ΔH - TΔS, T is always positive. So the signs of ΔH and ΔS decide how ΔG changes with temperature.",
       ["ΔH negative, ΔS positive", "ΔG is always negative. The reaction is spontaneous at all temperatures."],
@@ -1325,6 +1364,7 @@ MADE_BANKS.chem = {
   },
   "chem-static-dynamic-equilibrium": {
     "title": "Static and dynamic equilibrium",
+    "summary": "What a reversible reaction is, how dynamic and static equilibrium differ at the particle level, and why chemical equilibrium needs a closed system.",
     "card": [
       "Some reactions are reversible: the products can react to re-form the reactants. The forward reaction makes products. The reverse reaction makes reactants.",
       [
@@ -1364,6 +1404,7 @@ MADE_BANKS.chem = {
   },
   "chem-le-chatelier-s-principle": {
     "title": "Le Chatelier's principle",
+    "summary": "How a system at equilibrium responds when a concentration, the pressure of a gas system or the temperature changes, and which way each change shifts it.",
     "card": [
       "When a system at equilibrium is disturbed, it shifts in the direction that partly undoes the change. It does not fully undo it.",
       [
@@ -1406,6 +1447,7 @@ MADE_BANKS.chem = {
   },
   "chem-equilibrium-constant": {
     "title": "The equilibrium constant",
+    "summary": "How to write the equilibrium constant expression, which species to leave out, what a large or small K means, and whether K shows how fast equilibrium is reached.",
     "card": [
       "The equilibrium constant, K, compares the amounts of products and reactants at equilibrium. It does not show how fast equilibrium is reached.",
       "For aA + bB ⇌ cC + dD, K = [C]^c [D]^d ÷ ([A]^a [B]^b), where square brackets mean concentration in mol/L. Products go on top, reactants on the bottom, and each is raised to the power of its coefficient.",
@@ -1439,6 +1481,7 @@ MADE_BANKS.chem = {
   },
   "chem-temperature-equilibrium-constant": {
     "title": "Temperature and the equilibrium constant",
+    "summary": "How temperature changes the equilibrium constant K for exothermic and endothermic reactions, and what changing a concentration or the pressure can do to the position of equilibrium.",
     "card": [
       "The value of K for a reaction is fixed at a given temperature. Changing the temperature is the only thing that changes K.",
       [
@@ -1478,6 +1521,7 @@ MADE_BANKS.chem = {
   },
   "chem-reaction-quotient": {
     "title": "Reaction quotient",
+    "summary": "What the reaction quotient Q is, how it differs from the equilibrium constant K, and which way the net reaction moves when Q is less than or greater than K.",
     "card": [
       "The reaction quotient, Q, has the same form as the equilibrium constant, K. For aA + bB ⇌ cC + dD, Q = [C]^c[D]^d ÷ [A]^a[B]^b.",
       "Q uses the concentrations at any moment, so it changes as the reaction proceeds. K uses only equilibrium concentrations, so Q equals K only at equilibrium.",
@@ -1511,6 +1555,7 @@ MADE_BANKS.chem = {
   },
   "chem-dissolving-ionic-compounds": {
     "title": "Dissolving ionic compounds",
+    "summary": "What happens between polar water molecules and an ionic lattice when a solid dissolves, what hydrated ions are, and what it means to dissolve only slightly.",
     "card": [
       "An ionic solid is a lattice of positive and negative ions held together by strong attraction. Water is a polar molecule, so it has a slightly positive end and a slightly negative end.",
       "When an ionic solid is added to water, the slightly negative ends of water molecules attract the positive ions. The slightly positive ends attract the negative ions.",
@@ -1544,6 +1589,7 @@ MADE_BANKS.chem = {
   },
   "chem-solubility-product": {
     "title": "The solubility product",
+    "summary": "What the solubility product Ksp is, how to write it for a slightly soluble salt such as PbI2, and how to link it to solubility and precipitation.",
     "card": [
       "A slightly soluble salt in water forms a saturated solution. The solid and its dissolved ions are at equilibrium, for example: PbI2(s) ⇌ Pb2+(aq) + 2I-(aq).",
       "The solubility product, Ksp, is the equilibrium constant for this dissolving. The solid is left out of the expression, so Ksp = [Pb2+][I-]2. Each concentration is raised to the power of its coefficient.",
@@ -1567,6 +1613,7 @@ MADE_BANKS.chem = {
   },
   "chem-predicting-precipitation": {
     "title": "Predicting precipitation",
+    "summary": "How the ion product Q is worked out, what it means when Q is above, below or equal to the solubility product Ksp, and why mixing solutions dilutes each ion.",
     "card": [
       "The ion product, Q, is worked out like Ksp, but with the ion concentrations at the moment of mixing. These need not be equilibrium values.",
       "If Q is greater than Ksp, the solution holds more ions than it can at equilibrium. Solid precipitates until Q falls to equal Ksp. Ksp itself stays the same at a given temperature.",
@@ -1595,6 +1642,7 @@ MADE_BANKS.chem = {
   },
   "chem-properties-acids-bases": {
     "title": "Properties of acids and bases",
+    "summary": "How acids and bases differ in taste, feel and effect on litmus, what acids do with many metals and with carbonates, and safe ways to test a solution.",
     "card": [
       [
         "Acids",
@@ -1626,6 +1674,7 @@ MADE_BANKS.chem = {
   },
   "chem-arrhenius-br-nsted-lowry": {
     "title": "Arrhenius and Brønsted-Lowry definitions",
+    "summary": "How Arrhenius and Brønsted-Lowry each define an acid and a base, where Arrhenius's definitions do not work, and which is the acid when HCl reacts with NH₃.",
     "card": [
       [
         "Arrhenius",
@@ -1662,6 +1711,7 @@ MADE_BANKS.chem = {
   },
   "chem-conjugate-acid-base-pairs": {
     "title": "Conjugate acid-base pairs",
+    "summary": "What conjugate acids and bases are, how to find the partner of HCl or NH₃, and how an acid's strength relates to the strength of its conjugate base.",
     "card": [
       "This idea builds on the Brønsted-Lowry model. When an acid donates a proton (H⁺), the species left behind is its conjugate base.",
       "The reverse also works. When a base accepts a proton, it becomes its conjugate acid. A conjugate pair differs by exactly one H⁺.",
@@ -1690,6 +1740,7 @@ MADE_BANKS.chem = {
   },
   "chem-strong-weak-acids": {
     "title": "Strong and weak acids",
+    "summary": "What happens to the molecules of a strong acid and a weak acid in water, with an example of each, and how an acid's strength differs from its concentration.",
     "card": [
       [
         "Strong acid",
@@ -1729,6 +1780,7 @@ MADE_BANKS.chem = {
   },
   "chem-ph-poh": {
     "title": "pH and pOH",
+    "summary": "How to work out pH and pOH from ion concentrations, find one from the other at 25°C, and read the logarithmic scale from acidic to basic.",
     "card": [
       [
         "pH",
@@ -1760,6 +1812,7 @@ MADE_BANKS.chem = {
   },
   "chem-acid-dissociation-constant": {
     "title": "Acid dissociation constant",
+    "summary": "What the acid dissociation constant Ka measures, how to write its expression for a weak acid, and how pKa is worked out from it and compares acid strength.",
     "card": [
       "For a weak acid HA in water, HA + H₂O ⇌ H₃O⁺ + A⁻. The acid dissociation constant is Ka = [H₃O⁺][A⁻] ÷ [HA]. Water is left out of the expression.",
       "Ka measures how far a weak acid ionises. A larger Ka means more ionisation at equilibrium, so the acid is stronger.",
@@ -1793,6 +1846,7 @@ MADE_BANKS.chem = {
   },
   "chem-neutralisation-reactions": {
     "title": "Neutralisation reactions",
+    "summary": "What a neutralisation reaction makes, where the salt's ions come from, what the enthalpy of neutralisation is, and what the final pH depends on.",
     "card": [
       "In a neutralisation reaction, an acid reacts with a base to form a salt and water. The salt is an ionic compound made from the positive ion of the base and the negative ion of the acid.",
       "Example: HCl(aq) + NaOH(aq) → NaCl(aq) + H2O(l). Here the salt is sodium chloride.",
@@ -1826,6 +1880,7 @@ MADE_BANKS.chem = {
   },
   "chem-titration": {
     "title": "Titration",
+    "summary": "How a titration is carried out with a pipette, burette and standard solution, what the titre and equivalence point are, and how to calculate the unknown concentration.",
     "card": [
       "A titration finds the unknown concentration of one solution. A solution of known concentration, the standard solution, is added from a burette to a measured volume of the unknown solution in a conical flask.",
       "The volume of the unknown solution is measured with a pipette. The volume added from the burette is read from the scale before and after, and the difference is the titre.",
@@ -1854,6 +1909,7 @@ MADE_BANKS.chem = {
   },
   "chem-choosing-indicator": {
     "title": "Choosing an indicator",
+    "summary": "How the end point differs from the equivalence point, how equivalence pH depends on the acid and base used, and when to choose an indicator such as phenolphthalein.",
     "card": [
       "An indicator is a weak acid or base whose colour changes over a small pH range. The point where it changes colour is the end point.",
       "The equivalence point is where the acid and base have reacted in exact mole ratio. The pH there depends on the salt formed, so it is not always 7.",
@@ -1887,6 +1943,7 @@ MADE_BANKS.chem = {
   },
   "chem-titration-curves": {
     "title": "Titration curves",
+    "summary": "How to read a titration curve, from its axes and steep section to the equivalence point, and how a weak acid's curve differs from a strong acid's.",
     "card": [
       "A titration curve is a graph of pH (vertical axis) against the volume of solution added from the burette (horizontal axis). It shows how the pH of the flask changes during a titration.",
       "The curve has a steep, near vertical section. The equivalence point is the midpoint of this section, where the acid and base have reacted in exactly the amounts shown by the balanced equation.",
@@ -1955,6 +2012,7 @@ MADE_BANKS.chem = {
   },
   "chem-buffers": {
     "title": "Buffers",
+    "summary": "What a buffer contains, how each partner reacts with added acid or base, examples including blood, and why a buffer has a limit.",
     "card": [
       "A buffer is a solution that resists a change in pH when a small amount of acid or base is added. It holds a weak acid and its conjugate base together in the same solution.",
       [
@@ -1994,6 +2052,7 @@ MADE_BANKS.chem = {
   },
   "chem-naming-hydrocarbons": {
     "title": "Naming hydrocarbons",
+    "summary": "How to build a hydrocarbon's IUPAC name from its longest chain, bond type and branches, and which end to number from, as in 2-methylbutane.",
     "card": [
       "An IUPAC name is built from parts. The stem shows the longest continuous carbon chain: meth (1), eth (2), prop (3), but (4), pent (5), hex (6).",
       "The ending shows the bonds in the chain: -ane for only single bonds, -ene for a double bond, -yne for a triple bond.",
@@ -2017,6 +2076,7 @@ MADE_BANKS.chem = {
   },
   "chem-alkanes-alkenes-alkynes": {
     "title": "Alkanes, alkenes and alkynes",
+    "summary": "How alkanes, alkenes and alkynes differ in their carbon bonds, name endings and general formulae, and what makes a hydrocarbon saturated or unsaturated.",
     "card": [
       [
         "Alkane",
@@ -2054,6 +2114,7 @@ MADE_BANKS.chem = {
   },
   "chem-isomers": {
     "title": "Isomers",
+    "summary": "What isomers are, and how chain, position and functional group isomers differ, with a pair of compounds as an example of each.",
     "card": [
       "Isomers are compounds with the same molecular formula but different structural arrangements of atoms. Different structures mean different properties.",
       [
@@ -2086,6 +2147,7 @@ MADE_BANKS.chem = {
   },
   "chem-reactions-alkenes": {
     "title": "Reactions of alkenes",
+    "summary": "What happens in an addition reaction, what alkenes form with hydrogen, halogens, hydrogen halides and water, which need a catalyst, and how bromine water tests for C=C bonds.",
     "card": [
       "An alkene has a C=C double bond. In an addition reaction, one bond of the C=C breaks and each of those carbons bonds to a new atom or group. All the atoms join into the product, so no by-product is given off.",
       "Alkenes add hydrogen (H2) to form an alkane, a halogen such as Br2 to form a dihaloalkane, a hydrogen halide such as HBr to form a haloalkane, and water to form an alcohol.",
@@ -2114,6 +2176,7 @@ MADE_BANKS.chem = {
   },
   "chem-properties-hydrocarbons": {
     "title": "Properties of hydrocarbons",
+    "summary": "Why longer hydrocarbon chains have higher boiling points, how state at room temperature changes with chain length, and why hydrocarbons do not dissolve in water.",
     "card": [
       "Hydrocarbons are non-polar molecules. The only forces between their molecules are weak dispersion forces.",
       "A longer chain has more electrons and more surface contact between molecules. So dispersion forces are stronger and the boiling point is higher.",
@@ -2147,6 +2210,7 @@ MADE_BANKS.chem = {
   },
   "chem-alcohols": {
     "title": "Alcohols",
+    "summary": "What makes a compound an alcohol, how to tell primary, secondary and tertiary alcohols apart, and why alcohols boil at higher temperatures than alkanes of similar size.",
     "card": [
       "An alcohol has a hydroxyl group, OH, bonded to a carbon atom. Names end in -ol, such as ethanol and propan-2-ol.",
       "Primary alcohols have one or no other carbon atoms attached to the carbon holding the OH, as in methanol and propan-1-ol.",
@@ -2180,6 +2244,7 @@ MADE_BANKS.chem = {
   },
   "chem-reactions-alcohols": {
     "title": "Reactions of alcohols",
+    "summary": "What alcohols form by combustion and dehydration, and what happens to primary, secondary and tertiary alcohols with an oxidising agent such as acidified dichromate.",
     "card": [
       [
         "Combustion",
@@ -2217,6 +2282,7 @@ MADE_BANKS.chem = {
   },
   "chem-aldehydes-ketones-carboxylic-acids": {
     "title": "Aldehydes, ketones and carboxylic acids",
+    "summary": "How the groups in aldehydes, ketones and carboxylic acids differ, the name endings -al, -one and -oic acid, and how far carboxylic acids ionise in water.",
     "card": [
       [
         "Aldehyde",
@@ -2254,6 +2320,7 @@ MADE_BANKS.chem = {
   },
   "chem-amines-amides": {
     "title": "Amines and amides",
+    "summary": "What amines and amides are, how an amine reacts with water, how a carboxylic acid joins an amine, and which atoms the amide link holds.",
     "card": [
       [
         "Amine",
@@ -2296,6 +2363,7 @@ MADE_BANKS.chem = {
   },
   "chem-esterification": {
     "title": "Esterification",
+    "summary": "What esterification makes, the catalyst and reflux it needs, how to name an ester from its alcohol and acid, and why many esters are used in flavourings and perfumes.",
     "card": [
       "Esterification is the reaction of a carboxylic acid with an alcohol. It makes an ester and water: carboxylic acid + alcohol ⇌ ester + water.",
       "The reaction is slow and reversible. It needs a few drops of concentrated sulfuric acid as a catalyst, and heat under reflux. Reflux means the mixture is boiled with a condenser fitted, so vapours cool and drip back into the flask.",
@@ -2329,6 +2397,7 @@ MADE_BANKS.chem = {
   },
   "chem-soaps-detergents": {
     "title": "Soaps and detergents",
+    "summary": "How the two ends of a soap molecule differ, how soap molecules form a micelle around grease, and why micelles stay spread through the water.",
     "card": [
       "A soap molecule has two ends. The head is charged and hydrophilic (water-loving). The tail is a long hydrocarbon chain and is hydrophobic (water-hating) but oil-loving.",
       "Grease and oil are non-polar, so they do not dissolve in water. The hydrocarbon tails of soap dissolve in the grease, while the charged heads stay in the water.",
@@ -2362,6 +2431,7 @@ MADE_BANKS.chem = {
   },
   "chem-addition-polymers": {
     "title": "Addition polymers",
+    "summary": "How alkene monomers join into a long polymer chain, what happens to their double bonds, why only one product forms, and the examples of polyethylene and PVC.",
     "card": [
       "An addition polymer is made when many alkene monomers join into one long chain. Each monomer has a C=C double bond.",
       "One bond of each double bond opens, and the carbon atoms link to the next monomers. The double bond becomes a single bond in the chain.",
@@ -2395,6 +2465,7 @@ MADE_BANKS.chem = {
   },
   "chem-condensation-polymers": {
     "title": "Condensation polymers",
+    "summary": "How condensation polymers form, which monomers and links make a polyamide such as nylon and a polyester such as PET, and how amino acids can join.",
     "card": [
       "A condensation polymer forms when monomers with two functional groups join, one link at a time. Each time two monomers link, a small molecule such as water is given off.",
       [
@@ -2424,6 +2495,7 @@ MADE_BANKS.chem = {
   },
   "chem-properties-uses-polymers": {
     "title": "Properties and uses of polymers",
+    "summary": "How chain length, branching, linear chains and cross-links each affect a polymer's strength, density, flexibility or behaviour when heated, with LDPE and HDPE as examples.",
     "card": [
       [
         "Chain length",
@@ -2469,6 +2541,7 @@ MADE_BANKS.chem = {
   },
   "chem-chemists-analyse-substances": {
     "title": "Why chemists analyse substances",
+    "summary": "How qualitative and quantitative analysis differ, and how water suppliers, food makers, miners and doctors use chemical analysis.",
     "card": [
       [
         "Qualitative",
@@ -2500,6 +2573,7 @@ MADE_BANKS.chem = {
   },
   "chem-tests-ions": {
     "title": "Tests for ions",
+    "summary": "How flame, precipitation and carbonate tests identify ions such as sodium, copper, chloride and sulfate, and why dilute nitric acid is often added first.",
     "card": [
       [
         "Flame test",
@@ -2537,6 +2611,7 @@ MADE_BANKS.chem = {
   },
   "chem-gravimetric-analysis": {
     "title": "Gravimetric analysis",
+    "summary": "The steps of gravimetric analysis, from adding excess reagent to drying the solid until its mass stops changing, and how that mass is converted to moles of the ion.",
     "card": [
       "Gravimetric analysis finds how much of a substance is in a sample by measuring mass. The substance is turned into a solid precipitate that is pure and has a known formula.",
       "The steps are: add excess reagent so all of the ion precipitates, filter the solid, wash it, dry it and weigh it. Drying until the mass stops changing shows that all the water has gone.",
@@ -2565,6 +2640,7 @@ MADE_BANKS.chem = {
   },
   "chem-atomic-absorption-spectroscopy": {
     "title": "Atomic absorption spectroscopy",
+    "summary": "How atomic absorption spectroscopy uses free atoms, a lamp and standard solutions to find the concentration of a metal, even at very low levels, and who developed it.",
     "card": [
       "Atomic absorption spectroscopy (AAS) finds the concentration of a metal in a sample. It can measure very low concentrations, such as traces of lead in water.",
       "The sample is turned into a cloud of free atoms, usually in a flame. A lamp containing the metal being tested shines light of one set wavelength through the cloud.",
@@ -2598,6 +2674,7 @@ MADE_BANKS.chem = {
   },
   "chem-colorimetry-uv-visible-spectroscopy": {
     "title": "Colorimetry and UV-visible spectroscopy",
+    "summary": "How a colorimeter and a UV-visible spectrometer measure absorbance, how to make and use a calibration curve, and what to do if a sample's absorbance is too high.",
     "card": [
       "A coloured solution absorbs some of the light passing through it. For dilute solutions, absorbance rises in proportion to concentration.",
       "A colorimeter measures absorbance using visible light of one chosen colour. A UV-visible spectrometer does the same job across ultraviolet and visible wavelengths.",
@@ -2649,6 +2726,7 @@ MADE_BANKS.chem = {
   },
   "chem-chemical-tests-organic-compounds": {
     "title": "Chemical tests for organic compounds",
+    "summary": "How bromine water tests for C=C or C≡C bonds and sodium carbonate tests for acids such as carboxylic acids, and why a positive result suggests a group without proving it.",
     "card": [
       "A functional group is the part of an organic molecule that gives it its typical reactions. A simple test on a small sample can show which groups are likely present.",
       [
@@ -2683,6 +2761,7 @@ MADE_BANKS.chem = {
   },
   "chem-mass-spectrometry": {
     "title": "Mass spectrometry",
+    "summary": "How a mass spectrometer makes ions that often break into fragments, what the spectrum plots, which peak is usually the molecular ion, and what gaps between peaks show.",
     "card": [
       "In a mass spectrometer, molecules are hit with high-energy electrons. This knocks an electron off each molecule and makes a positive ion, called the molecular ion.",
       "The molecular ion often breaks into smaller fragments. Only fragments that are positive ions reach the detector. The spectrum plots the mass-to-charge ratio (m/z) against abundance. Most ions carry a charge of +1, so m/z is the ion's mass.",
@@ -2754,6 +2833,7 @@ MADE_BANKS.chem = {
   },
   "chem-infrared-spectroscopy": {
     "title": "Infrared spectroscopy",
+    "summary": "How bonds absorb infrared light, how to read the peaks on a spectrum, where C=O, O-H and N-H peaks appear, and how a data table helps identify functional groups.",
     "card": [
       "In infrared (IR) spectroscopy, a sample absorbs infrared light. Each type of bond vibrates and absorbs within its own range of wavenumbers, measured in cm⁻¹.",
       "The spectrum plots how much light passes through against wavenumber. Each absorption shows as a peak pointing down, so a peak means a bond of that type is present.",
@@ -2838,6 +2918,7 @@ MADE_BANKS.chem = {
   },
   "chem-carbon-13-nmr": {
     "title": "Carbon-13 NMR",
+    "summary": "What a carbon environment is, how to work out how many peaks a molecule such as propane gives, and what a peak's chemical shift depends on.",
     "card": [
       "In carbon-13 NMR, carbon-13 nuclei in a molecule absorb radio waves in a strong magnetic field. The spectrum shows one peak for each different carbon environment.",
       "Carbons are in the same environment when they are bonded in the same way and the molecule is symmetrical about them. These carbons give one shared peak.",
@@ -2871,6 +2952,7 @@ MADE_BANKS.chem = {
   },
   "chem-proton-nmr": {
     "title": "Proton NMR",
+    "summary": "What separate peaks, the area under a peak and peak splitting show about the hydrogens in a molecule, with ethanol's three environments as an example.",
     "card": [
       "Proton NMR looks at the hydrogen atoms in a molecule. Hydrogens in the same chemical environment give one peak. Hydrogens in different environments give separate peaks.",
       "The area under a peak (often shown as an integration value) is in proportion to the number of hydrogens in that environment. A peak with twice the area is from twice as many hydrogens.",
@@ -2899,6 +2981,7 @@ MADE_BANKS.chem = {
   },
   "chem-designing-chemical-synthesis": {
     "title": "Designing a chemical synthesis",
+    "summary": "How to choose the reactants, conditions and number of steps for a synthesis, why extra steps usually lower the amount of product, and how improving one goal can worsen another.",
     "card": [
       "A synthesis is a plan to make a wanted product from starting materials. The designer chooses the reactants, the conditions and the number of steps.",
       "Reactants are chosen so that the product can be made by known reactions. Conditions such as temperature, pressure, catalyst and solvent are chosen to give a useful rate and a good amount of product.",
@@ -2932,6 +3015,7 @@ MADE_BANKS.chem = {
   },
   "chem-yield-purity": {
     "title": "Yield and purity",
+    "summary": "How to calculate percentage yield and purity, how a high yield can still be impure, how yield can be lost, and how purification can raise purity but usually lowers yield.",
     "card": [
       [
         "Percentage yield",
@@ -2961,6 +3045,7 @@ MADE_BANKS.chem = {
   },
   "chem-sustainability-industry": {
     "title": "Sustainability in industry",
+    "summary": "What green chemistry aims to prevent, and how it can change a process's by-products, hazardous chemicals, starting materials and energy use, such as using plants instead of crude oil.",
     "card": [
       "Green chemistry is a way of designing chemical products and processes to reduce harm to people and the environment. It aims to prevent problems at the start, rather than clean them up afterwards.",
       [
@@ -2998,6 +3083,7 @@ MADE_BANKS.chem = {
   },
   "chem-industrial-process": {
     "title": "An industrial process",
+    "summary": "How the Haber process makes ammonia, what temperature and pressure do to its yield, rate and cost, and how the iron-based catalyst raises the rate without changing the yield.",
     "card": [
       "The Haber process makes ammonia: N2(g) + 3H2(g) ⇌ 2NH3(g). The forward reaction is exothermic and 4 mol of gas become 2 mol.",
       "By Le Chatelier's principle, a lower temperature and a higher pressure shift the equilibrium towards ammonia. This raises the yield at equilibrium.",
@@ -5370,13 +5456,13 @@ MADE_BANKS.chem = {
       "4": {
         "kind": "graph",
         "alt": "A temperature-time graph for a reaction in a calorimeter. The temperature is steady at 20 °C until the solutions are mixed at 2 minutes. It rises quickly, peaks, then falls slowly in a straight line as the warm mixture loses heat. Extending that line back to the time of mixing gives 27 °C, so the temperature change with no heat exchange is 7 °C, more than the highest reading shows.",
-        "x": {"min": 0, "max": 12.0, "label": "Time (min)", "step": 4},
+        "x": {"min": 0, "max": 12, "label": "Time (min)", "step": 4},
         "y": {"min": 17, "max": 30, "label": "Temperature (°C)"},
         "items": [
           {
             "type": "curve",
             "id": "t",
-            "points": [[0, 20], [2, 20], [2.5, 24.6], [3, 26.0], [3.5, 26.4], [6, 25.4], [8, 24.6]],
+            "points": [[0, 20], [2, 20], [2.5, 24.6], [3, 26], [3.5, 26.4], [6, 25.4], [8, 24.6]],
             "smooth": true,
             "label": "readings",
             "labelAt": 5,
@@ -5762,7 +5848,7 @@ MADE_BANKS.chem = {
             "pos": "above-right"
           },
           {"type": "guide", "at": [3, 4.2], "xLabel": "activation energy"},
-          {"type": "arrow", "from": [0.6, 5.1], "to": [1.0, 3.6]}
+          {"type": "arrow", "from": [0.6, 5.1], "to": [1, 3.6]}
         ]
       }
     },
@@ -5912,7 +5998,7 @@ MADE_BANKS.chem = {
         "items": [
           {"type": "fn", "id": "a", "expr": "0.4 + 0.6e^{-x}", "domain": [0, 7], "label": "reactant"},
           {"type": "fn", "id": "b", "expr": "0.6 - 0.6e^{-x}", "domain": [0, 7], "label": "product"},
-          {"type": "text", "at": [4.0, 0.44], "label": "equilibrium", "pos": "above"}
+          {"type": "text", "at": [4, 0.44], "label": "equilibrium", "pos": "above"}
         ]
       }
     },
@@ -6828,11 +6914,11 @@ MADE_BANKS.chem = {
         "y": {"min": 0, "max": 140, "label": "Peak area", "step": 20, "nums": false},
         "items": [
           {"type": "fn", "id": "c", "expr": "2.4x", "domain": [0, 55.00000000000001]},
-          {"type": "point", "at": [10, 24.0], "on": ["c"]},
-          {"type": "point", "at": [20, 48.0], "on": ["c"]},
-          {"type": "point", "at": [30, 72.0], "on": ["c"]},
-          {"type": "point", "at": [40, 96.0], "on": ["c"]},
-          {"type": "point", "at": [50, 120.0], "on": ["c"]},
+          {"type": "point", "at": [10, 24], "on": ["c"]},
+          {"type": "point", "at": [20, 48], "on": ["c"]},
+          {"type": "point", "at": [30, 72], "on": ["c"]},
+          {"type": "point", "at": [40, 96], "on": ["c"]},
+          {"type": "point", "at": [50, 120], "on": ["c"]},
           {"type": "guide", "at": [26, 62.4], "xLabel": "26", "yLabel": ""},
           {"type": "point", "at": [26, 62.4], "on": ["c"], "open": true, "label": "unknown", "pos": "above-left"}
         ]
