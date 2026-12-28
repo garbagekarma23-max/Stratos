@@ -16,7 +16,7 @@
    In every question the correct answer is opts[0]. The order is shuffled on screen. */
 const ECON_POINTS = {
 
-  'e-nature': {title: 'The nature of economics',
+  'e-nature': {title: 'The nature of economics', summary: 'What economics studies, why it is a social science, and how economists use models and the assumption of ceteris paribus, or other things being equal.',
     card: [
       'Economics is the study of how people, firms and governments choose to use limited resources to meet their wants.',
       'It is a social science. It studies human behaviour, so economists can rarely run controlled experiments the way chemists can.',
@@ -50,7 +50,7 @@ const ECON_POINTS = {
       why: 'Should signals a value judgement. The prediction about smoking can be tested. A survey of what people think is positive too: it reports a fact about opinions, and it can be checked.',
       clue: 'A statement about what people believe can still be checked.'}},
 
-  'e-scarcity': {title: 'Scarcity',
+  'e-scarcity': {title: 'Scarcity', summary: 'What the basic economic problem is, the four factors of production, what opportunity cost means, and the difference between renewable and non-renewable resources.',
     card: [
       'People\'s wants are unlimited, but the resources to meet them are limited. This is the basic economic problem.',
       'There are four factors of production: land (natural resources), labour (people\'s work), capital (tools, machines and buildings) and enterprise (organising the others and taking the risk).',
@@ -67,7 +67,7 @@ const ECON_POINTS = {
       why: 'Opportunity cost is the next best option, which for Mei is the shift. The beach was her third choice, so it does not count. Studying costs no money, but it still has an opportunity cost.',
       clue: 'Which option would she have picked if she could not study?'}},
 
-  'e-ppf': {title: 'Production possibility frontiers',
+  'e-ppf': {title: 'Production possibility frontiers', summary: 'What points on, inside and outside a production possibility frontier show, how it shows opportunity cost, and what shifts the whole curve.',
     card: [
       'A production possibility frontier (PPF) shows the most an economy can make of two goods using all its resources and technology.',
       'A point on the curve uses every resource fully. A point inside means some resources are unused or wasted. A point outside cannot be reached for now.',
@@ -86,7 +86,7 @@ const ECON_POINTS = {
       why: 'Machines are capital. More capital means more can be made in future, so the curve shifts out. The cost is fewer consumer goods today.',
       clue: 'Machines are used to make other things.'}},
 
-  'e-special': {title: 'Specialisation, money and financial markets',
+  'e-special': {title: 'Specialisation, money and financial markets', summary: 'What specialisation and the division of labour are, their gains and costs, the four functions of money, and what financial markets do.',
     card: [
       'Specialisation means focusing on a narrow range of tasks or goods. The division of labour splits making one product into separate tasks, each done by different workers.',
       'Workers get quicker with practice and less time is lost moving between tasks, so output rises. The costs are dull, repetitive work and depending on others.',
@@ -103,7 +103,7 @@ const ECON_POINTS = {
       why: 'Holding money now to spend later uses it as a store of value. Deferred payment is paying for something after you get it, such as with a loan.',
       clue: 'The money is being kept to use later.'}},
 
-  'e-systems': {title: 'Free market, mixed and command economies',
+  'e-systems': {title: 'Free market, mixed and command economies', summary: 'How free market, command and mixed economies decide what is made, and the arguments of Adam Smith, Friedrich Hayek and Karl Marx.',
     card: [
       ['Free market', 'private owners and prices decide what is made. Adam Smith argued that self-interest in free markets ends up serving others, as if guided by an invisible hand.'],
       'Friedrich Hayek argued that prices carry information no planner could collect, so the state\'s role should be limited.',
@@ -122,7 +122,7 @@ const ECON_POINTS = {
 
   /* ---------- consumers and demand ---------- */
 
-  'e-rational': {title: 'Rational decision making',
+  'e-rational': {title: 'Rational decision making', summary: 'What acting rationally means in economic models, what consumers and firms aim to maximise, and why real people do not always fit the model.',
     card: [
       'Most economic models assume people act rationally. They weigh up the costs and benefits of each choice and pick the one that leaves them best off.',
       ['Consumers', 'aim to maximise utility, the satisfaction they get from what they buy. They spread their income across goods to get as much satisfaction as they can.'],
@@ -139,7 +139,7 @@ const ECON_POINTS = {
       why: 'Opening adds €1,800 of revenue but €2,100 of costs, so profit would fall by €300 a month. A firm aiming for profit weighs what it gains against what it pays, not revenue alone.',
       clue: 'Compare what Sundays add to revenue with what they add to costs.'}},
 
-  'e-demand': {title: 'The demand curve',
+  'e-demand': {title: 'The demand curve', summary: 'What demand is, one reason its curve slopes down, and the difference between a movement along the curve and a shift of it.',
     card: [
       'Demand is the quantity of a good that consumers are willing and able to buy at each price. The demand curve slopes down: as the price falls, more is bought.',
       'One reason is diminishing marginal utility. Each extra unit gives less satisfaction than the one before, so people only buy more if the price falls.',
@@ -176,7 +176,7 @@ const ECON_POINTS = {
       why: 'PED = 25% ÷ -10% = -2.5, so demand is elastic. The extra tickets sold outweigh the lower price, so revenue rises: 0.9 × 1.25 = 1.125, a rise of 12.5%.',
       clue: 'Divide the change in quantity by the change in price.'}},
 
-  'e-yed': {title: 'Income elasticity of demand',
+  'e-yed': {title: 'Income elasticity of demand', summary: 'What income elasticity of demand measures, how to calculate it, and what its value shows about normal goods, necessities, luxuries and inferior goods.',
     card: [
       'Income elasticity of demand (YED) measures how demand responds to a change in income. YED = % change in quantity demanded ÷ % change in income.',
       ['Normal good', 'YED is positive: people buy more as their incomes rise. Most goods are normal. A necessity, such as bread, has a YED between 0 and 1.'],
@@ -193,7 +193,7 @@ const ECON_POINTS = {
       why: 'YED = 10% ÷ 4% = 2.5. It is positive, so the good is normal, and above 1, so it is a luxury: demand grows faster than income.',
       clue: 'The change in quantity goes on top.'}},
 
-  'e-xed': {title: 'Cross elasticity of demand',
+  'e-xed': {title: 'Cross elasticity of demand', summary: 'What cross elasticity of demand measures, how to calculate it, what its value shows about substitutes, complements and unrelated goods, and how firms use it.',
     card: [
       'Cross elasticity of demand (XED) measures how demand for one good responds to a change in the price of another. XED = % change in quantity demanded of A ÷ % change in price of B.',
       ['Substitutes', 'XED is positive. When tea gets dearer, people buy more coffee instead. The closer the substitutes, the larger the number.'],
@@ -212,7 +212,7 @@ const ECON_POINTS = {
 
   /* ---------- supply ---------- */
 
-  'e-supply': {title: 'The supply curve',
+  'e-supply': {title: 'The supply curve', summary: 'What supply is, why its curve slopes up, and the difference between a movement along the curve and a shift of it.',
     card: [
       'Supply is the quantity of a good that producers are willing and able to sell at each price. The supply curve slopes up: as the price rises, more is offered.',
       'A higher price means more profit on each unit, and it covers the higher cost of making extra units, so firms offer more.',
@@ -232,7 +232,7 @@ const ECON_POINTS = {
       why: 'Nothing changed Vietnam\'s costs or growing conditions. The higher price makes selling more worthwhile, so they move up along their curve. It is Brazil\'s supply curve that shifted left.',
       clue: 'Did anything change for Vietnam\'s growers apart from the price?'}},
 
-  'e-pes': {title: 'Price elasticity of supply',
+  'e-pes': {title: 'Price elasticity of supply', summary: 'What price elasticity of supply measures, how to calculate and read it, and what makes supply more elastic, including spare capacity, stocks and time.',
     card: [
       'Price elasticity of supply (PES) measures how much the quantity supplied responds to a change in price. PES = % change in quantity supplied ÷ % change in price.',
       'PES is positive. Above 1 is elastic, below 1 is inelastic, and 0 is perfectly inelastic, such as the seats in a stadium on match day.',
@@ -251,7 +251,7 @@ const ECON_POINTS = {
 
   /* ---------- prices ---------- */
 
-  'e-equilibrium': {title: 'Equilibrium price and quantity',
+  'e-equilibrium': {title: 'Equilibrium price and quantity', summary: 'What market equilibrium is, how excess supply or demand moves the price back to it, and how shifts in demand and supply change price and quantity.',
     card: [
       'Equilibrium is the price at which the quantity demanded equals the quantity supplied. The market clears: there is no shortage and no surplus.',
       'Above equilibrium there is excess supply, so sellers cut prices. Below it there is excess demand, so buyers bid prices up. Either way the price moves back to equilibrium.',
@@ -271,7 +271,7 @@ const ECON_POINTS = {
       why: 'Both shifts cut quantity. But less supply pushes the price up and less demand pulls it down, so what happens to the price depends on which shift is bigger.',
       clue: 'Take each shift on its own, then put them together.'}},
 
-  'e-surplus': {title: 'Consumer and producer surplus',
+  'e-surplus': {title: 'Consumer and producer surplus', summary: 'What consumer surplus and producer surplus are, where to find each on a diagram, and how a change in price moves surplus between the two groups.',
     card: [
       ['Consumer surplus', 'the difference between what consumers are willing to pay and what they actually pay. On a diagram it is the area below the demand curve and above the price.'],
       ['Producer surplus', 'the difference between the price producers get and the lowest price they would accept. It is the area above the supply curve and below the price.'],
@@ -291,7 +291,7 @@ const ECON_POINTS = {
       why: 'Supply shifts right, so the price falls and more is bought. People who already bought mangoes pay less, and new buyers join, so consumer surplus grows.',
       clue: 'Buyers now pay less, and more of them buy.'}},
 
-  'e-pricemech': {title: 'Functions of the price mechanism',
+  'e-pricemech': {title: 'Functions of the price mechanism', summary: 'The three functions of the price mechanism, rationing, signalling and incentive, and how each one helps decide how scarce resources are used.',
     card: [
       'In a market, prices decide how scarce resources are used. The price mechanism does this through three functions.',
       ['Rationing', 'when a good is scarce, a higher price limits it to those willing and able to pay the most.'],
@@ -308,7 +308,7 @@ const ECON_POINTS = {
       why: 'The higher price signals that more lithium is wanted. The extra profit is what gets firms to act on it, by opening mines. Acting to earn more profit is the incentive function.',
       clue: 'What makes the firms open new mines?'}},
 
-  'e-taxsub': {title: 'Indirect taxes and subsidies',
+  'e-taxsub': {title: 'Indirect taxes and subsidies', summary: 'How specific and ad valorem (percentage) taxes and subsidies shift supply and change price, and how a tax or subsidy is split between consumers and producers.',
     card: [
       'An indirect tax is a tax on spending, paid to the government by sellers. A specific tax is a fixed amount per unit, such as 50 cents a litre. An ad valorem tax is a percentage of the price, such as VAT.',
       'A tax raises costs, so supply shifts up: by the same amount at every price for a specific tax, and by more at higher prices for an ad valorem tax.',
@@ -328,7 +328,7 @@ const ECON_POINTS = {
 
   /* ---------- market failure ---------- */
 
-  'e-failure': {title: 'Market failure',
+  'e-failure': {title: 'Market failure', summary: 'What market failure is, and three causes of it: externalities, under-provision of public goods and information gaps.',
     card: [
       'Market failure is when a free market uses resources inefficiently. Too much or too little of a good is made, compared with what is best for society as a whole.',
       ['Externalities', 'costs or benefits that fall on third parties outside the deal, such as smoke from a factory.'],
@@ -364,7 +364,7 @@ const ECON_POINTS = {
       why: 'Buyers weigh only their own benefit and ignore the protection given to others. Social benefit is higher than private benefit, so the market buys too few.',
       clue: 'Do buyers count the benefit to other people?'}},
 
-  'e-public': {title: 'Public goods',
+  'e-public': {title: 'Public goods', summary: 'What makes something a public good, how the free rider problem leads markets to provide too little of it or none, and how private and partly public goods differ.',
     card: [
       'A public good has two features. It is non-rival: one person using it leaves no less for others. It is non-excludable: once it is provided, no one can be stopped from using it.',
       'Examples include street lighting, flood defences, national defence and lighthouses.',
@@ -381,7 +381,7 @@ const ECON_POINTS = {
       why: 'Watching is non-rival, but people who do not pay can be shut out. That makes it excludable, so the firm can charge and free riding is not a problem.',
       clue: 'Can people who do not pay be stopped?'}},
 
-  'e-info': {title: 'Information gaps',
+  'e-info': {title: 'Information gaps', summary: 'What imperfect information, asymmetric information and moral hazard are, and how information gaps lead to too much of harmful goods and too little of helpful ones.',
     card: [
       'Markets work best when buyers and sellers know what they are trading. Imperfect information is when they lack what they need to choose well, such as the long-term harm of smoking.',
       'Asymmetric information is when one side knows more than the other. The seller of a used car knows its faults, but the buyer may not.',
@@ -398,7 +398,7 @@ const ECON_POINTS = {
       why: 'The banks took more risk because they expected others, the taxpayers, to bear the losses. That is moral hazard.',
       clue: 'Who would pay if the risky loans failed?'}},
 
-  'e-bubbles': {title: 'Speculation and market bubbles',
+  'e-bubbles': {title: 'Speculation and market bubbles', summary: 'What speculation is, how a market bubble forms and bursts, and why bubbles are a type of market failure.',
     card: [
       'Speculation is buying an asset, such as shares, houses or gold, in the hope of selling it later at a higher price.',
       'A bubble forms when prices rise far above an asset\'s real value, because people expect them to keep rising. Rising prices draw in more buyers, which pushes prices higher.',
@@ -417,7 +417,7 @@ const ECON_POINTS = {
 
   /* ---------- government intervention ---------- */
 
-  'e-correct': {title: 'Correcting externalities with taxes and subsidies',
+  'e-correct': {title: 'Correcting externalities with taxes and subsidies', summary: 'How taxes on goods with external costs and subsidies on goods with external benefits can move output closer to the social optimum, and why both are hard to set right.',
     card: [
       'A tax on a good with external costs makes the firm pay for the harm. Ideally the tax per unit equals the external cost, so output falls to the social optimum.',
       'Examples include fuel taxes and taxes on sugary drinks, as in Mexico and the UK. The money raised can pay to deal with the harm.',
@@ -436,7 +436,7 @@ const ECON_POINTS = {
       why: 'With inelastic demand, a higher price cuts the quantity bought only a little. The tax still raises money, but it does less to cut consumption. This is one limit of using a tax to correct an externality.',
       clue: 'Inelastic means quantity does not respond much to price.'}},
 
-  'e-maxmin': {title: 'Maximum and minimum prices',
+  'e-maxmin': {title: 'Maximum and minimum prices', summary: 'How a maximum price below equilibrium and a minimum price above it affect a market, including black markets, unsold farm goods and unemployment.',
     card: [
       ['Maximum price', 'a legal limit set below equilibrium, such as rent controls in Stockholm. It helps buyers who get the good, but causes excess demand: a shortage.'],
       'Shortages bring queues, waiting lists and black markets, where goods are sold illegally above the maximum price. Sellers may also let quality slip.',
@@ -456,7 +456,7 @@ const ECON_POINTS = {
       why: 'A minimum price is a floor. It only has an effect if it is above equilibrium. Here the market price is already higher, so the floor changes nothing.',
       clue: 'A floor only matters if the price would fall below it.'}},
 
-  'e-permits': {title: 'Permits, state provision, information and regulation',
+  'e-permits': {title: 'Permits, state provision, information and regulation', summary: 'How tradable pollution permits, state provision, information and regulation work as ways to correct market failure, and some of their limits.',
     card: [
       ['Tradable pollution permits', 'the government caps total emissions and gives out permits up to the cap. Firms that cut emissions cheaply sell spare permits to others. The EU and China use them for carbon.'],
       ['State provision', 'the government supplies a good itself, paid for by taxes, such as street lights or schools. This gets round free riders, but the state may not know how much people want.'],
@@ -473,7 +473,7 @@ const ECON_POINTS = {
       why: 'The warnings close an information gap: smokers may not weigh the long-term harm. Better information should cut demand towards the social optimum.',
       clue: 'What do the warnings give smokers?'}},
 
-  'e-govfail': {title: 'Government failure',
+  'e-govfail': {title: 'Government failure', summary: 'What government failure is, and how distorted price signals, unintended consequences, high costs and information gaps can cause it.',
     card: [
       'Government failure is when intervention leads to a worse use of resources than doing nothing, or creates new problems.',
       ['Distorted price signals', 'taxes, subsidies and price controls change prices, which can send resources to the wrong uses. Guaranteed farm prices in the EU in the 1980s led to butter mountains.'],
@@ -492,7 +492,7 @@ const ECON_POINTS = {
 
   /* ---------- measures of economic performance ---------- */
 
-  'e-gdp': {title: 'Measuring economic growth',
+  'e-gdp': {title: 'Measuring economic growth', summary: 'What gross domestic product (GDP) and economic growth are, how nominal and real GDP differ, and how GDP per capita helps compare countries.',
     card: [
       'Gross domestic product (GDP) is the total value of the goods and services produced in a country in a year. Economic growth is a rise in real GDP.',
       ['Nominal GDP', 'measured at the prices of the time. It can rise just because prices rise, even if no more is made.'],
@@ -509,7 +509,7 @@ const ECON_POINTS = {
       why: 'Real GDP = R$10 trillion × 100 ÷ 125 = R$8 trillion. Prices are 25% higher than in the base year, so the money value overstates how much was made.',
       clue: 'Multiply by 100, then divide by the price index.'}},
 
-  'e-living': {title: 'Comparing living standards',
+  'e-living': {title: 'Comparing living standards', summary: 'How gross national income, purchasing power parity and wider measures such as the Human Development Index help compare living standards, and what gross domestic product leaves out.',
     card: [
       ['Gross national income (GNI)', 'GDP plus income a country\'s people and firms earn abroad, less income foreign owners take out. In Ireland, where many foreign firms book their profits, GNI is well below GDP.'],
       ['Purchasing power parity (PPP)', 'converts incomes at rates that allow for what money buys in each country. A haircut costs far less in India than in Switzerland, so PPP compares what incomes can really buy.'],
@@ -526,7 +526,7 @@ const ECON_POINTS = {
       why: 'Equal income per person can come with very different health and education. Measures such as the HDI include these, so they would rank the first country well above the second.',
       clue: 'Is income all that makes up a standard of living?'}},
 
-  'e-cpi': {title: 'Measuring inflation',
+  'e-cpi': {title: 'Measuring inflation', summary: 'How the consumer price index is used to measure inflation, how deflation and disinflation differ, and the limits of price indices.',
     card: [
       'Inflation is a sustained rise in the general price level. It is measured with a price index, such as the consumer price index (CPI). Inflation = change in the index ÷ the starting index × 100.',
       'The CPI tracks the price of a basket of goods and services that households buy. Each item is weighted by its share of spending, found from a survey of households, so a rise in rent counts for more than a rise in the price of salt.',
@@ -543,7 +543,7 @@ const ECON_POINTS = {
       why: 'Inflation of 4% still means prices are rising, at half the speed. This is disinflation. Prices only fall when inflation goes below zero, which is deflation.',
       clue: 'Is 4% inflation above or below zero?'}},
 
-  'e-inflation': {title: 'Causes and effects of inflation',
+  'e-inflation': {title: 'Causes and effects of inflation', summary: 'What causes demand-pull and cost-push inflation, and how inflation affects consumers, savers, borrowers, people on fixed incomes, firms and the government.',
     card: [
       ['Demand-pull', 'aggregate demand grows faster than the economy can produce, so firms raise prices. Causes include a spending boom, cheap credit or a big rise in government spending.'],
       ['Cost-push', 'firms\' costs rise and they pass them on as higher prices. Causes include higher wages, dearer oil and energy, and a weaker currency that makes imports cost more. Energy prices pushed up inflation across Europe in 2022.'],
@@ -560,7 +560,7 @@ const ECON_POINTS = {
       why: 'Prices rise faster than the interest on a fixed-rate loan, so the real value of what borrowers owe shrinks. Savers lose, as 20% interest does not keep up with 40% inflation, and fixed incomes buy less each year.',
       clue: 'Whose debt shrinks in real terms?'}},
 
-  'e-labour': {title: 'Measuring unemployment',
+  'e-labour': {title: 'Measuring unemployment', summary: 'Who counts as unemployed, how to calculate the unemployment rate, how the claimant count and the Labour Force Survey differ, and what underemployment is.',
     card: [
       'A person is unemployed if they are out of work, want a job and are looking for one. The labour force is everyone in work or unemployed. Unemployment rate = unemployed ÷ labour force × 100.',
       'People out of work who are not looking, such as full-time students, retirees and many carers, are economically inactive. They are not in the labour force, so they do not count as unemployed.',
@@ -577,7 +577,7 @@ const ECON_POINTS = {
       why: 'Nour has paid work, so counts as employed, even though it is part-time and below their skills. This is underemployment, which the unemployment rate does not show.',
       clue: 'Does Nour have any paid work?'}},
 
-  'e-unemployment': {title: 'Causes and effects of unemployment',
+  'e-unemployment': {title: 'Causes and effects of unemployment', summary: 'What frictional, seasonal, structural and cyclical unemployment are, and how unemployment affects people, firms and the economy.',
     card: [
       'Frictional unemployment is people between jobs while they search, such as a graduate looking for a first job. Seasonal unemployment comes and goes with the time of year, as in tourism or harvest work.',
       'Structural unemployment is when an industry shrinks for good and workers lack the skills, or live in the wrong place, for the new jobs. This happened when coal mines closed across Wales and northern England in the 1980s.',
@@ -594,7 +594,7 @@ const ECON_POINTS = {
       why: 'People without jobs pay no income tax and spend less, so less tax comes in on spending too. Easier hiring is an effect on firms, and high unemployment tends to slow wage growth, not speed it up.',
       clue: 'What do people in work pay that people out of work do not?'}},
 
-  'e-bop': {title: 'The balance of payments',
+  'e-bop': {title: 'The balance of payments', summary: 'What the balance of payments records, the parts of the current account, from trade to primary and secondary income, and how a deficit is paid for.',
     card: [
       'The balance of payments records all the money flowing into and out of a country. The current account covers trade and income, and is the part most often in the news.',
       ['Trade in goods and services', 'exports bring money in, and imports send it out. Goods are things such as cars and coffee. Services include tourism, banking and teaching students from abroad.'],
@@ -613,7 +613,7 @@ const ECON_POINTS = {
 
   /* ---------- aggregate demand ---------- */
 
-  'e-ad': {title: 'Aggregate demand',
+  'e-ad': {title: 'Aggregate demand', summary: 'What aggregate demand is and the spending that makes it up, why its curve slopes down, and the difference between a movement along it and a shift.',
     card: [
       'Aggregate demand (AD) is the total spending on a country\'s goods and services at each price level. AD = C + I + G + (X - M).',
       'C is consumption by households, I is investment by firms, G is government spending, and X - M is net exports: exports minus imports. Imports are taken away because that spending goes to other countries.',
@@ -632,7 +632,7 @@ const ECON_POINTS = {
       why: 'A change in the price level moves along the AD curve, not the whole curve. A higher price level with less spending is a movement up and to the left along it.',
       clue: 'What changed first: the price level, or a part of AD?'}},
 
-  'e-consumption': {title: 'Consumption and saving',
+  'e-consumption': {title: 'Consumption and saving', summary: 'What consumption, saving and the marginal propensity to consume are, and how income, interest rates, confidence and wealth affect household spending.',
     card: [
       'Consumption is household spending on goods and services, the largest part of AD in most countries. Saving is the part of income that is not spent.',
       ['Income', 'the main influence. As disposable income (income after tax and benefits) rises, people spend more. The marginal propensity to consume (MPC) is the share of each extra dollar that is spent.'],
@@ -649,7 +649,7 @@ const ECON_POINTS = {
       why: 'This is the wealth effect working in reverse. Owners of shares and houses feel poorer, so they spend less and save more, even though their incomes have not changed.',
       clue: 'How do owners of homes and shares feel?'}},
 
-  'e-investment': {title: 'Investment',
+  'e-investment': {title: 'Investment', summary: 'What counts as investment, and how interest rates, expected demand, confidence, technology and government affect how much firms invest.',
     card: [
       'Investment is spending by firms on capital goods, such as machines, buildings and software, used to make more in future. Buying shares is not investment in this sense.',
       ['Interest rates', 'many firms borrow to invest, so higher rates make a project cost more and fewer go ahead. A firm using its own money gives up the interest it could have earned.'],
@@ -666,7 +666,7 @@ const ECON_POINTS = {
       why: 'Cheap loans help only if new machines will be used. If firms expect lower sales, extra capital would sit idle, so their expectations outweigh low interest rates.',
       clue: 'Why buy a machine you will not need?'}},
 
-  'e-govtrade': {title: 'Government spending and net trade',
+  'e-govtrade': {title: 'Government spending and net trade', summary: 'What government spending includes and leaves out, and how exchange rates, incomes abroad, trade barriers and inflation at home affect net trade.',
     card: [
       'Government spending (G) covers public services and projects, such as schools, hospitals, roads and defence. Transfer payments, such as pensions and unemployment benefits, are not part of G, as nothing is produced in return.',
       'Net trade is exports minus imports. Exports add to AD, as foreign buyers spend on home goods. Imports take away from it.',
@@ -685,7 +685,7 @@ const ECON_POINTS = {
 
   /* ---------- aggregate supply ---------- */
 
-  'e-sras': {title: 'Short-run aggregate supply',
+  'e-sras': {title: 'Short-run aggregate supply', summary: 'What short-run aggregate supply is, why its curve slopes up, and how changes in firms\' costs shift it left or right.',
     card: [
       'Aggregate supply (AS) is the total output firms in an economy plan to produce at each price level. In the short run, costs such as wages are taken as fixed.',
       'The short-run aggregate supply (SRAS) curve slopes up. With costs fixed, a higher price level means more profit on each unit, so firms produce more.',
@@ -704,7 +704,7 @@ const ECON_POINTS = {
       why: 'Oil is used in transport, energy and many products, so cheaper oil lowers costs for firms. They can supply more at each price level, so SRAS shifts right.',
       clue: 'Is oil a cost for firms?'}},
 
-  'e-lras': {title: 'Long-run aggregate supply',
+  'e-lras': {title: 'Long-run aggregate supply', summary: 'What long-run aggregate supply shows, how the classical and Keynesian views of its curve differ, and why Keynes argued an economy can stay below capacity.',
     card: [
       'Long-run aggregate supply (LRAS) shows the economy\'s productive capacity: the most it can make with all its resources fully used. It matches a point on the PPF.',
       ['Classical view', 'in the long run, wages and prices adjust, so the economy returns to full capacity. LRAS is vertical: more demand raises only the price level, not output.'],
@@ -724,7 +724,7 @@ const ECON_POINTS = {
       why: 'With lots of spare capacity, LRAS is flat in the Keynesian view. Firms can make more using idle workers and machines without raising costs, so output rises and prices barely move.',
       clue: 'Is there spare capacity?'}},
 
-  'e-lrasshift': {title: 'What shifts long-run aggregate supply',
+  'e-lrasshift': {title: 'What shifts long-run aggregate supply', summary: 'How technology, capital, skills, a larger workforce, sound institutions and new resources can shift long-run aggregate supply to the right.',
     card: [
       'LRAS shifts right when the economy can make more: more or better resources, or better ways of using them. This is the same as the PPF shifting out.',
       ['Technology and capital', 'new machines and methods let each worker make more. Investment in capital, such as faster broadband or new ports, raises capacity.'],
@@ -745,7 +745,7 @@ const ECON_POINTS = {
 
   /* ---------- national income ---------- */
 
-  'e-income': {title: 'National income',
+  'e-income': {title: 'National income', summary: 'What national income is, the output, income and expenditure methods of measuring it, why they match in theory, and how income differs from wealth.',
     card: [
       'National income is the value of all the goods and services an economy produces in a year. It can be measured in three ways, and in theory all three give the same total.',
       'The output method adds up the value each firm adds. The income method adds up the wages, rent, interest and profit earned making that output. The expenditure method adds up all the spending on it.',
@@ -762,7 +762,7 @@ const ECON_POINTS = {
       why: 'Wealth is a stock: what is owned at one moment, such as the flat. A salary, rent and interest are flows, earned over a period of time.',
       clue: 'Is it measured over a period, or at one moment?'}},
 
-  'e-flow': {title: 'Injections and withdrawals',
+  'e-flow': {title: 'Injections and withdrawals', summary: 'What the withdrawals from and injections into the circular flow of income are, and how the balance between them makes national income rise, fall or settle.',
     card: [
       'The circular flow of income shows money moving between households and firms. Households spend on firms\' output, and firms pay households incomes.',
       ['Withdrawals', 'money that leaves the flow: saving (S), taxes (T) and spending on imports (M).'],
@@ -779,7 +779,7 @@ const ECON_POINTS = {
       why: 'Withdrawals of $170 billion are larger than injections of $150 billion, so more leaves the flow than enters it. National income falls until withdrawals equal injections.',
       clue: 'Which is larger: money in or money out?'}},
 
-  'e-macroeq': {title: 'Equilibrium real output',
+  'e-macroeq': {title: 'Equilibrium real output', summary: 'Where equilibrium real output is found, and how shifts in aggregate demand, short-run aggregate supply and long-run aggregate supply change output and the price level.',
     card: [
       'Equilibrium real output is where aggregate demand meets aggregate supply. It sets the level of real GDP and the price level.',
       'If AD shifts right, as when consumers or firms spend more, real output and the price level both rise. If AD shifts left, both fall.',
@@ -798,7 +798,7 @@ const ECON_POINTS = {
       why: 'Higher costs shift SRAS left. At each price level firms make less, so output falls while prices rise. This mix is called stagflation.',
       clue: 'Higher costs shift which curve?'}},
 
-  'e-multiplier': {title: 'The multiplier',
+  'e-multiplier': {title: 'The multiplier', summary: 'What the multiplier is, how to calculate it from the marginal propensity to withdraw, and what limits its size and effect.',
     card: [
       'The multiplier is when a change in an injection, such as government spending, leads to a larger change in national income. Spending becomes someone\'s income, part of which is spent again, and again.',
       'How much is passed on depends on withdrawals. The marginal propensity to withdraw (MPW) is the share of each extra dollar of income that is saved, taxed or spent on imports.',
@@ -817,7 +817,7 @@ const ECON_POINTS = {
 
   /* ---------- economic growth ---------- */
 
-  'e-growthcause': {title: 'Causes of growth',
+  'e-growthcause': {title: 'Causes of growth', summary: 'The difference between actual and potential growth, what brings about each one, and why actual growth cannot stay above potential growth for long.',
     card: [
       ['Actual growth', 'a rise in real GDP: the economy makes more than before. It happens when AD rises and spare resources are put to work. On a PPF, the economy moves from inside towards the curve.'],
       ['Potential growth', 'a rise in productive capacity, what the economy could make. LRAS shifts right and the PPF shifts out.'],
@@ -836,7 +836,7 @@ const ECON_POINTS = {
       why: 'Output rose because idle resources went back to work, which is actual growth. Capacity is the same, so there is no potential growth. On a PPF, the economy moves from inside towards the curve.',
       clue: 'Did the economy make more, or could it make more?'}},
 
-  'e-outputgap': {title: 'Output gaps and the trade cycle',
+  'e-outputgap': {title: 'Output gaps and the trade cycle', summary: 'What negative and positive output gaps are, how each relates to unemployment, labour shortages and inflation, and the four stages of the trade cycle.',
     card: [
       'An output gap is the difference between actual real GDP and potential real GDP, what the economy could make with its resources fully used.',
       ['Negative output gap', 'actual output is below potential. There is spare capacity: unemployment is high and inflation is usually low.'],
@@ -855,7 +855,7 @@ const ECON_POINTS = {
       why: 'Two quarters in a row of falling real GDP is the usual definition of a recession. In a recovery or a boom, real GDP is rising.',
       clue: 'Count the quarters of falling output.'}},
 
-  'e-growthgain': {title: 'Benefits of growth',
+  'e-growthgain': {title: 'Benefits of growth', summary: 'How economic growth can benefit consumers, firms, the government and living standards, from higher real incomes to more tax revenue.',
     card: [
       ['Consumers', 'higher real incomes mean more and better goods and services. Growth since 1980 has lifted hundreds of millions of people in China out of extreme poverty.'],
       ['Firms', 'rising demand brings higher sales and profits, which give firms the money and the confidence to invest and hire.'],
@@ -872,7 +872,7 @@ const ECON_POINTS = {
       why: 'Growing sales and profits give firms both the money and the reason to buy new capital. They invest when they expect the new machines to be used.',
       clue: 'Why would a firm buy new machines?'}},
 
-  'e-growthcost': {title: 'Costs of growth',
+  'e-growthcost': {title: 'Costs of growth', summary: 'How economic growth can push up prices, add to pollution and resource use, widen the gap between rich and poor, and draw in more imports.',
     card: [
       ['Inflation', 'if AD grows faster than the economy\'s capacity, prices rise. Fast growth can lead to a positive output gap and overheating.'],
       ['The environment', 'more output can mean more pollution, carbon emissions and use of non-renewable resources. China\'s fast growth came with severe air pollution in cities such as Beijing.'],
@@ -891,7 +891,7 @@ const ECON_POINTS = {
 
   /* ---------- macroeconomic objectives and policies ---------- */
 
-  'e-objectives': {title: 'Macroeconomic objectives',
+  'e-objectives': {title: 'Macroeconomic objectives', summary: 'What governments usually aim for in growth, unemployment, inflation and the balance of payments, examples of inflation targets, wider aims such as fairer incomes, and what makes growth sustainable.',
     card: [
       'Governments usually have four main aims: steady economic growth, low unemployment, low and stable inflation, and a balance of payments that can be sustained.',
       'Many set an inflation target. The Bank of England, the European Central Bank and the US Federal Reserve aim for 2%. The Reserve Bank of Australia aims for 2 to 3%.',
@@ -908,7 +908,7 @@ const ECON_POINTS = {
       why: 'Keeping forests protects the environment for future generations, so growth can be sustained. It is one of the wider aims beyond the main four.',
       clue: 'What are the forests part of?'}},
 
-  'e-monetary': {title: 'Monetary policy',
+  'e-monetary': {title: 'Monetary policy', summary: 'What monetary policy is, how lower and higher interest rates affect spending, the currency and inflation, and what quantitative easing does.',
     card: [
       'Monetary policy is the central bank changing interest rates and the amount of money to steer AD. Many central banks are independent of the government, such as the Bank of England since 1997.',
       'Lower interest rates make borrowing cheaper and saving less rewarding, so consumption and investment rise. The currency tends to weaken, which helps exports. AD shifts right.',
@@ -925,7 +925,7 @@ const ECON_POINTS = {
       why: 'With rates close to zero, cutting them again would do little. QE created money to buy bonds, which pushed down long-term rates and put more money into the economy to lift spending.',
       clue: 'How much lower could rates go?'}},
 
-  'e-fiscal': {title: 'Fiscal policy',
+  'e-fiscal': {title: 'Fiscal policy', summary: 'What fiscal policy is, how expansionary and contractionary policies change aggregate demand, and how a budget deficit differs from the national debt.',
     card: [
       'Fiscal policy is the government changing its spending and taxes to steer AD. Direct taxes are on income, such as income tax. Indirect taxes are on spending, such as VAT or GST.',
       ['Expansionary', 'more spending or lower taxes raise AD, which can lift output in a recession. In 2009 Australia paid cash bonuses to millions of households to keep them spending.'],
@@ -942,7 +942,7 @@ const ECON_POINTS = {
       why: 'Spending is $80 billion - $72 billion = $8 billion more than tax revenue, so the budget is in deficit by $8 billion, which the government borrows.',
       clue: 'Compare what it spends with what it collects.'}},
 
-  'e-supplyside': {title: 'Supply-side policies',
+  'e-supplyside': {title: 'Supply-side policies', summary: 'What supply-side policies aim to do, how market-based and interventionist policies differ, and the drawbacks of each.',
     card: [
       'Supply-side policies aim to raise productive capacity, shifting LRAS right. This can bring growth without inflation, but most take years to work.',
       ['Market-based', 'let markets work more freely: lower income and company taxes to reward work and investment, privatisation (selling state firms) and removing rules. The UK sold BT and British Gas in the 1980s.'],
@@ -959,7 +959,7 @@ const ECON_POINTS = {
       why: 'Better transport lets firms make and move more for the same cost, so the economy can produce more. The building adds to AD while it lasts, but the lasting effect is on capacity.',
       clue: 'Does it change what the economy can make?'}},
 
-  'e-conflicts': {title: 'Conflicts between objectives and policies',
+  'e-conflicts': {title: 'Conflicts between objectives and policies', summary: 'How macroeconomic aims such as growth, low inflation and a cleaner environment can conflict, how policies can work against each other, and how governments respond.',
     card: [
       ['Growth and inflation', 'fast growth can push AD beyond capacity, so prices rise. Policies that cut unemployment can raise inflation. The Phillips curve shows this short-run trade-off.'],
       ['Growth, trade and the environment', 'rising incomes draw in imports, which can widen a current account deficit. More output can also mean more pollution and emissions.'],
