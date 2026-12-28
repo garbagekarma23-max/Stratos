@@ -4,6 +4,7 @@
 MADE_BANKS.eco = {
   "eco-australia-exports-imports": {
     "title": "What Australia exports and imports",
+    "summary": "What counts as an export or import, why overseas students and tourists count as exports, and the main goods Australia trades, from iron ore and coal to vehicles and fuel.",
     "card": [
       "Exports are goods and services sold to other countries. Imports are goods and services bought from other countries.",
       "Australia's biggest exports are resources, led by iron ore, coal and natural gas. Farm goods such as beef, wheat and wool are also exported.",
@@ -37,6 +38,7 @@ MADE_BANKS.eco = {
   },
   "eco-australia-s-trading-partners": {
     "title": "Australia's trading partners",
+    "summary": "How Australia's trade shifted from Britain and Europe towards Asia, who its major trading partners are now, and the risk of relying heavily on a few.",
     "card": [
       "Trade partners are the countries Australia buys from and sells to. Early in the 20th century, most of Australia's trade was with Britain and Europe.",
       "Since the mid 20th century, trade has shifted towards Asia. Asian economies grew fast and wanted Australian resources and other goods and services.",
@@ -65,6 +67,7 @@ MADE_BANKS.eco = {
   },
   "eco-terms-trade": {
     "title": "The terms of trade",
+    "summary": "How the terms of trade compare export prices with import prices, what makes them improve or deteriorate, and how an improvement tends to affect national income.",
     "card": [
       "The terms of trade (TOT) compare the prices a country gets for its exports with the prices it pays for its imports. TOT = export price index ÷ import price index × 100.",
       "The TOT improve when export prices rise relative to import prices, and deteriorate when they fall relative to them. If both change by the same percentage, the TOT do not change.",
@@ -98,6 +101,7 @@ MADE_BANKS.eco = {
   },
   "eco-foreign-investment-australia": {
     "title": "Foreign investment in Australia",
+    "summary": "Why Australia draws on foreign funds, and how foreign direct investment differs from portfolio investment in the stake and the say it gives an investor.",
     "card": [
       "Foreign investment is money from overseas put into Australian assets. Australia has often spent more on investment than it has saved at home, so it draws on foreign funds to make up the gap.",
       [
@@ -137,6 +141,7 @@ MADE_BANKS.eco = {
   },
   "eco-capital-financial-account": {
     "title": "The capital and financial account",
+    "summary": "What the capital and financial account records, how inflows and outflows count as credits and debits, and why its surplus matches a current account deficit.",
     "card": [
       "The capital and financial account records flows of investment and lending between Australia and the rest of the world. It covers the buying and selling of assets, such as shares, property and businesses, and borrowing and lending.",
       [
@@ -176,6 +181,7 @@ MADE_BANKS.eco = {
   },
   "eco-australia-runs-current-account": {
     "title": "Why Australia runs current account deficits",
+    "summary": "How the gap between saving and investment and the income paid to foreign owners lead to Australia's current account deficits, which can remain even when trade is in surplus.",
     "card": [
       "Australia has run a current account deficit for most of the last 50 years. This means the money flowing out for trade, income and transfers has been larger than the money flowing in.",
       [
@@ -215,6 +221,7 @@ MADE_BANKS.eco = {
   },
   "eco-foreign-debt-foreign-equity": {
     "title": "Foreign debt and foreign equity",
+    "summary": "How foreign debt differs from foreign equity, what each pays its overseas holder, and how the net amounts add up to net foreign liabilities.",
     "card": [
       [
         "Foreign debt",
@@ -249,6 +256,7 @@ MADE_BANKS.eco = {
   },
   "eco-sustainability-current-account": {
     "title": "Sustainability of the current account",
+    "summary": "What makes a current account deficit easier or harder to sustain: how borrowed funds are used, export growth, and the share of export income spent on interest.",
     "card": [
       "A current account deficit is easier to sustain if the borrowing behind it is used well. Foreign funds that pay for productive investment, such as mines, ports and machinery, can raise future output.",
       "Export growth helps too. Stronger export income gives a country more foreign currency to pay what it owes overseas.",
@@ -285,6 +293,7 @@ MADE_BANKS.eco = {
   },
   "eco-australian-dollar-set": {
     "title": "How the Australian dollar is set",
+    "summary": "How supply and demand in the foreign exchange market set the value of the floating Australian dollar, and who buys and sells dollars there.",
     "card": [
       "The exchange rate is the price of one currency in terms of another, such as how many US dollars one Australian dollar buys. The foreign exchange (forex) market is where currencies are bought and sold.",
       "The Australian dollar floats. Its value is set by supply and demand in the forex market, not fixed by the government or the Reserve Bank of Australia (RBA).",
@@ -338,6 +347,7 @@ MADE_BANKS.eco = {
   },
   "eco-moves-australian-dollar": {
     "title": "What moves the Australian dollar",
+    "summary": "How commodity prices, interest rate differences, confidence and speculation each tend to move the floating Australian dollar up or down.",
     "card": [
       "Four main forces move the floating Australian dollar: commodity prices, interest rate differences, confidence and speculation. Each works by changing how many Australian dollars foreigners want to buy.",
       [
@@ -415,6 +425,7 @@ MADE_BANKS.eco = {
   },
   "eco-appreciation-depreciation": {
     "title": "Appreciation and depreciation",
+    "summary": "What appreciation and depreciation of the Australian dollar mean, and how each one changes the prices of imports and exports.",
     "card": [
       [
         "Appreciation",
@@ -454,6 +465,7 @@ MADE_BANKS.eco = {
   },
   "eco-trade-weighted-index": {
     "title": "The trade-weighted index",
+    "summary": "How the trade-weighted index measures the Australian dollar against a basket of trading partners' currencies, how each currency is weighted, and what a rise or fall shows.",
     "card": [
       "The Australian dollar can rise against one currency and fall against another. The US dollar rate alone does not show how the dollar is going overall.",
       "The trade-weighted index (TWI) measures the Australian dollar against a basket of the currencies of our trading partners. It gives one number for the dollar's overall value.",
@@ -482,6 +494,7 @@ MADE_BANKS.eco = {
   },
   "eco-floating-fixed-exchange-rates": {
     "title": "Floating and fixed exchange rates",
+    "summary": "How floating and fixed exchange rates are set, how a floating rate adjusts on its own, and what a central bank can do to hold a fixed rate.",
     "card": [
       [
         "Floating rate",
@@ -521,6 +534,7 @@ MADE_BANKS.eco = {
   },
   "eco-trade-liberalisation-australia": {
     "title": "Trade liberalisation in Australia",
+    "summary": "What trade protection and trade liberalisation are, how Australia cut tariffs and quotas from the 1980s, and how lower protection affects local firms and the use of resources.",
     "card": [
       "Protection shields local firms from imports, through tariffs (taxes on imports), quotas (limits on the amount imported) or subsidies to local firms. Trade liberalisation means reducing protection.",
       "From the 1980s, Australia cut tariffs sharply and removed import quotas. Protection for industries such as clothing, footwear and cars was reduced over time.",
@@ -554,6 +568,7 @@ MADE_BANKS.eco = {
   },
   "eco-australia-s-free-trade": {
     "title": "Australia's free trade agreements",
+    "summary": "What a free trade agreement does for its members, and how bilateral deals, such as Australia's with China and Japan, differ from regional deals among several countries.",
     "card": [
       "A free trade agreement (FTA) is a deal between countries to cut or remove tariffs and other trade barriers on the goods and services they trade with each other.",
       [
@@ -593,6 +608,7 @@ MADE_BANKS.eco = {
   },
   "eco-effects-globalisation-australia": {
     "title": "Effects of globalisation on Australia",
+    "summary": "What globalisation is, its gains for Australian consumers and firms, its costs for some industries and workers, and how it exposes Australia to global shocks.",
     "card": [
       "Globalisation is the growing links between economies through trade, investment, finance and the movement of people and ideas. Australia is a very open economy, so it feels these links strongly.",
       [
@@ -632,6 +648,7 @@ MADE_BANKS.eco = {
   },
   "eco-resources-boom": {
     "title": "The resources boom",
+    "summary": "How China's demand for iron ore and coal in the 2000s raised Australia's mining investment and national income, helped push up the dollar, and squeezed manufacturing, tourism and education exports.",
     "card": [
       "In the 2000s, fast growth in China raised its demand for Australian resources such as iron ore and coal. This pushed up world prices for these commodities.",
       "Higher prices made mining more profitable, so mining investment rose sharply. Export earnings rose, and so did national income.",
@@ -665,6 +682,7 @@ MADE_BANKS.eco = {
   },
   "eco-aggregate-supply-productivity": {
     "title": "Aggregate supply and productivity",
+    "summary": "What aggregate supply is, the inputs that help it grow, and why productivity is a main driver of long-term growth in living standards.",
     "card": [
       "Aggregate supply is the total output that firms in an economy are willing and able to produce. Over the long term, it grows when the economy has more inputs or better inputs.",
       "Inputs include labour, capital (such as machines and buildings), land and natural resources, and enterprise. More workers or more machines can raise output.",
@@ -698,6 +716,7 @@ MADE_BANKS.eco = {
   },
   "eco-business-cycle": {
     "title": "The business cycle",
+    "summary": "What the business cycle is, how to tell an upswing from a downswing, and what is meant by a peak, a boom and a recession.",
     "card": [
       "The business cycle is the pattern in which real GDP rises and falls around its long-term trend. Real GDP is output adjusted for price changes.",
       [
@@ -778,6 +797,7 @@ MADE_BANKS.eco = {
   },
   "eco-measuring-unemployment-australia": {
     "title": "Measuring unemployment in Australia",
+    "summary": "How the monthly Labour Force Survey sorts people into employed, unemployed and not in the labour force, and how the unemployment rate is calculated.",
     "card": [
       "The Australian Bureau of Statistics (ABS) runs the Labour Force Survey each month. It asks a sample of households about work, then uses the answers to estimate unemployment for the whole country.",
       ["Employed", "a person aged 15 or over who did at least one hour of paid work in the survey week."],
@@ -814,6 +834,7 @@ MADE_BANKS.eco = {
   },
   "eco-natural-rate-unemployment": {
     "title": "The natural rate of unemployment",
+    "summary": "What the natural rate of unemployment is, and the three types that make it up: frictional, seasonal and structural.",
     "card": [
       "The natural rate of unemployment is the rate below which unemployment cannot fall without inflation rising. It is not zero, because some unemployment exists in any working economy.",
       [
@@ -848,6 +869,7 @@ MADE_BANKS.eco = {
   },
   "eco-hidden-long-term-unemployment": {
     "title": "Hidden and long-term unemployment",
+    "summary": "What hidden and long-term unemployment are, how they differ, how hidden unemployment can make the official rate too low, and why long-term unemployment makes returning to work harder.",
     "card": [
       [
         "Hidden unemployment",
@@ -887,6 +909,7 @@ MADE_BANKS.eco = {
   },
   "eco-underemployment": {
     "title": "Underemployment",
+    "summary": "Who counts as underemployed, how the underemployment rate is measured, and why the unemployment rate leaves these workers out.",
     "card": [
       "Underemployed people have a job but want, and are available for, more hours. Most are part-time workers who would take extra hours if offered.",
       "A full-time worker counts only if they worked part-time hours in the survey week for economic reasons, such as being stood down or having too little work.",
@@ -920,6 +943,7 @@ MADE_BANKS.eco = {
   },
   "eco-headline-underlying-inflation": {
     "title": "Headline and underlying inflation",
+    "summary": "How headline inflation differs from underlying inflation, how the trimmed mean is worked out, and why underlying inflation gives a better guide to the trend.",
     "card": [
       [
         "Headline inflation",
@@ -959,6 +983,7 @@ MADE_BANKS.eco = {
   },
   "eco-inflationary-expectations": {
     "title": "Inflationary expectations",
+    "summary": "What inflationary expectations are, how they can lead workers to seek higher wages and firms to lift prices, and why the Reserve Bank wants people to expect low, steady inflation.",
     "card": [
       "Inflationary expectations are what people believe will happen to the general level of prices in the future. Workers, firms and consumers all form these beliefs.",
       "If workers expect prices to rise, they ask for higher wages to protect what their pay can buy. If firms expect their costs to rise, they may lift their own prices ahead of time.",
@@ -992,6 +1017,7 @@ MADE_BANKS.eco = {
   },
   "eco-external-stability-means": {
     "title": "What external stability means",
+    "summary": "How to judge whether an economy is externally stable from its current account deficit, foreign liabilities and exchange rate, and why stability does not need a balanced current account.",
     "card": [
       "External stability is about a country's dealings with the rest of the world. An economy is externally stable when it can keep those dealings going without a crisis.",
       [
@@ -1031,6 +1057,7 @@ MADE_BANKS.eco = {
   },
   "eco-vulnerability-terms-trade": {
     "title": "Vulnerability to the terms of trade",
+    "summary": "Why Australia is exposed to changes in world commodity prices, and how they tend to affect national income, the dollar and government revenue.",
     "card": [
       "The terms of trade measure the price of a country's exports relative to the price of its imports. When export prices rise faster than import prices, the terms of trade improve.",
       "Australia relies heavily on commodity exports such as iron ore, coal and gas. Their prices are set on world markets and can change a lot, so Australia is exposed to them.",
@@ -1064,6 +1091,7 @@ MADE_BANKS.eco = {
   },
   "eco-credit-ratings-foreign-confidence": {
     "title": "Credit ratings and foreign confidence",
+    "summary": "What a government's credit rating shows, and how a lower rating or weaker confidence can affect borrowing costs and the dollar.",
     "card": [
       "A credit rating agency gives a government a grade for how likely it is to repay its debt on time. A top grade signals very low risk.",
       "Foreign investors use ratings when deciding whether to lend. A lower rating signals more risk of not being repaid.",
@@ -1097,6 +1125,7 @@ MADE_BANKS.eco = {
   },
   "eco-sources-income-wealth": {
     "title": "Sources of income and wealth",
+    "summary": "How income differs from wealth, where each source of income comes from, and how a person can have a lot of one and little of the other.",
     "card": [
       [
         "Income",
@@ -1136,6 +1165,7 @@ MADE_BANKS.eco = {
   },
   "eco-lorenz-curve-gini-coefficient": {
     "title": "The Lorenz curve and Gini coefficient",
+    "summary": "How to read a Lorenz curve against the line of equality, and what the Gini coefficient does and does not show about how income is shared.",
     "card": [
       [
         "Lorenz curve",
@@ -1210,6 +1240,7 @@ MADE_BANKS.eco = {
   },
   "eco-inequality-australia": {
     "title": "Inequality in Australia",
+    "summary": "How evenly income and wealth are spread in Australia, and how averages differ by age, between women and men, by region, and for First Nations Australians.",
     "card": [
       "In Australia, wealth is spread much less evenly than income. A small share of households holds a large share of all wealth, while many households hold little.",
       "Wealth builds up over many years through saving and through rises in the value of assets. So older households tend to hold more wealth than younger ones.",
@@ -1243,6 +1274,7 @@ MADE_BANKS.eco = {
   },
   "eco-costs-benefits-inequality": {
     "title": "Costs and benefits of inequality",
+    "summary": "How the chance of higher pay or profit can motivate people, and how large gaps can lead to poorer health, weaker community trust, slower growth and unused skills.",
     "card": [
       [
         "Benefit",
@@ -1288,6 +1320,7 @@ MADE_BANKS.eco = {
   },
   "eco-ecologically-sustainable-development": {
     "title": "Ecologically sustainable development",
+    "summary": "What ecologically sustainable development is, how it treats the environment as a stock of resources, and how it asks decision makers to weigh economic, social and environmental effects.",
     "card": [
       "Ecologically sustainable development (ESD) is economic growth that meets the needs of people today without harming the ability of future generations to meet their own needs.",
       "It treats the environment as a stock of resources that can be used up or damaged. Using it faster than it can renew itself leaves less for later.",
@@ -1321,6 +1354,7 @@ MADE_BANKS.eco = {
   },
   "eco-environment-as-market-failure": {
     "title": "The environment as a market failure",
+    "summary": "What makes pollution a negative externality and clean air a public good, and why markets tend to overuse the environment and under-protect it.",
     "card": [
       "Pollution is a negative externality. It is an external cost that falls on third parties, such as people who breathe dirty air. The polluter does not pay it, so it is left out of the market price.",
       "Because the price leaves out the external cost, the price is too low. The market produces more of the polluting good than the social optimum, and so more pollution.",
@@ -1354,6 +1388,7 @@ MADE_BANKS.eco = {
   },
   "eco-climate-change-economy": {
     "title": "Climate change and the economy",
+    "summary": "How greenhouse gases trap heat, the heatwaves, droughts, fires, floods and rising seas that can follow, and how these can lead to lost crops, health costs and damaged infrastructure.",
     "card": [
       "Greenhouse gases, such as carbon dioxide from burning coal, oil and gas, trap heat in the atmosphere. As emissions rise, average global temperatures tend to rise too.",
       "Higher temperatures can bring more extreme weather, such as heatwaves, droughts, bushfires and floods. Sea levels also rise as the oceans warm and ice melts.",
@@ -1387,6 +1422,7 @@ MADE_BANKS.eco = {
   },
   "eco-environmental-policies-australia": {
     "title": "Environmental policies in Australia",
+    "summary": "How regulation, the Safeguard Mechanism's emissions limits, renewable energy support and tradeable carbon credits work, and how rules differ from tools that give firms a financial reason to cut emissions.",
     "card": [
       [
         "Regulation",
@@ -1432,6 +1468,7 @@ MADE_BANKS.eco = {
   },
   "eco-macroeconomic-microeconomic-policy": {
     "title": "Macroeconomic and microeconomic policy",
+    "summary": "What macroeconomic and microeconomic policy each aim to do, where fiscal, monetary and competition policy and labour market reform fit, and why microeconomic policy works slowly.",
     "card": [
       [
         "Macroeconomic policy",
@@ -1474,6 +1511,7 @@ MADE_BANKS.eco = {
   },
   "eco-budget-outcomes": {
     "title": "Budget outcomes",
+    "summary": "What budget deficits and surpluses are, and how the change from one year to the next shows whether policy is expansionary or contractionary.",
     "card": [
       [
         "Budget deficit",
@@ -1513,6 +1551,7 @@ MADE_BANKS.eco = {
   },
   "eco-automatic-stabilisers": {
     "title": "Automatic stabilisers",
+    "summary": "What automatic stabilisers are, and how tax revenue and welfare spending change in downturns and booms to soften, but not remove, swings in the business cycle.",
     "card": [
       "Automatic stabilisers are features of the budget that change government spending and revenue as the economy changes. They work without any new decision by the government.",
       [
@@ -1552,6 +1591,7 @@ MADE_BANKS.eco = {
   },
   "eco-structural-cyclical-budget-parts": {
     "title": "Structural and cyclical budget parts",
+    "summary": "How the budget balance splits into a cyclical part and a structural part, and how to tell which one is behind a deficit.",
     "card": [
       "The budget balance can be split into two parts. Each part has a different cause.",
       [
@@ -1591,6 +1631,7 @@ MADE_BANKS.eco = {
   },
   "eco-government-debt": {
     "title": "Government debt",
+    "summary": "How borrowing for a budget deficit adds to public debt, what government bonds are, and how interest payments use money that could go to other spending or tax cuts.",
     "card": [
       "When a government runs a budget deficit, it usually borrows to cover the gap. It does this mainly by selling government bonds, which are promises to repay the money with interest.",
       "Public debt is the total amount the government owes from past borrowing. Each deficit funded by borrowing adds to it, and a surplus can be used to repay some of it.",
@@ -1624,6 +1665,7 @@ MADE_BANKS.eco = {
   },
   "eco-rba-cash-rate": {
     "title": "The RBA and the cash rate",
+    "summary": "What the cash rate is, who sets its target, and how the Reserve Bank of Australia (RBA) uses market operations to keep the rate close to it.",
     "card": [
       "The Reserve Bank of Australia (RBA) is Australia's central bank. Its Monetary Policy Board meets to decide the target for the cash rate.",
       [
@@ -1663,6 +1705,7 @@ MADE_BANKS.eco = {
   },
   "eco-inflation-target": {
     "title": "The inflation target",
+    "summary": "What the Reserve Bank's inflation target is, how it works as a medium-term average, and the full employment aim that sits beside it.",
     "card": [
       "Inflation is a sustained rise in the general level of prices. The RBA measures it as the yearly percentage change in the consumer price index (CPI), which tracks the cost of a typical basket of household goods and services.",
       "The RBA aims to keep inflation between 2 and 3% a year, on average, over time. This is a medium-term target, so inflation can sit outside the band for a while without the target being given up.",
@@ -1696,6 +1739,7 @@ MADE_BANKS.eco = {
   },
   "eco-monetary-policy-works": {
     "title": "How monetary policy works",
+    "summary": "How a change in the cash rate affects loan and deposit rates, the Australian dollar, asset prices, spending and inflation, and how long the full effect usually takes.",
     "card": [
       "When the RBA changes the cash rate, banks usually change the interest rates they charge on loans and pay on deposits. This is the first step in how the change spreads through the economy.",
       "A higher cash rate tends to lift the Australian dollar, because higher returns attract foreign funds. It also tends to lower asset prices, such as shares and housing, as borrowing costs more.",
@@ -1729,6 +1773,7 @@ MADE_BANKS.eco = {
   },
   "eco-unconventional-monetary-policy": {
     "title": "Unconventional monetary policy",
+    "summary": "How the Reserve Bank used bond purchases and cheap funding for banks once the cash rate was close to zero, and what these tools aimed to do.",
     "card": [
       "Normally the RBA steers the economy by moving the cash rate. In 2020 the cash rate was cut to a record low of 0.1%, close to zero, so it could not be cut much further.",
       [
@@ -1768,6 +1813,7 @@ MADE_BANKS.eco = {
   },
   "eco-limits-monetary-policy": {
     "title": "Limits of monetary policy",
+    "summary": "Three limits of monetary policy: long and uneven time lags, one cash rate for the whole economy, and overseas events the Reserve Bank does not control.",
     "card": [
       [
         "Time lags",
@@ -1810,6 +1856,7 @@ MADE_BANKS.eco = {
   },
   "eco-microeconomic-reform": {
     "title": "Microeconomic reform",
+    "summary": "What microeconomic reform is, what efficient and productive mean, and how reform can lift the economy's productive capacity over the long term.",
     "card": [
       "Microeconomic reform is a set of policies that change how particular industries and markets work. The aim is to make them more efficient and more productive.",
       "Efficient means using resources with little waste. Productive means getting more output from the same inputs of labour, land and capital.",
@@ -1843,6 +1890,7 @@ MADE_BANKS.eco = {
   },
   "eco-competition-policy": {
     "title": "Competition policy",
+    "summary": "How Australian law keeps markets competitive by banning price fixing and the misuse of market power, and what the Australian Competition and Consumer Commission (ACCC) can do.",
     "card": [
       "Competition policy is a set of laws that keep markets competitive, which pushes firms to keep prices low and quality high. In Australia the main law is the Competition and Consumer Act 2010, enforced by the Australian Competition and Consumer Commission (ACCC).",
       "Price fixing is banned: competing firms cannot agree on the prices they charge. A single firm setting a high price on its own is not price fixing.",
@@ -1876,6 +1924,7 @@ MADE_BANKS.eco = {
   },
   "eco-labour-market-reform": {
     "title": "Labour market reform",
+    "summary": "How Australia moved from a centralised system of setting wages towards enterprise bargaining, what modern awards still do, and what the reform aims to achieve.",
     "card": [
       "The labour market is where workers sell their labour and employers buy it. Labour market reform changes the rules for how wages and conditions are set.",
       [
@@ -1915,6 +1964,7 @@ MADE_BANKS.eco = {
   },
   "eco-tax-reform": {
     "title": "Tax reform",
+    "summary": "The three common goals of tax reform, what a simpler, fairer or more growth-friendly tax system involves, and how the GST served two of the goals.",
     "card": [
       "Tax reform is a change to the tax system to meet a goal. The three common goals are a simpler system, a fairer system and a system that is better for economic growth.",
       [
@@ -1952,6 +2002,7 @@ MADE_BANKS.eco = {
   },
   "eco-costs-microeconomic-reform": {
     "title": "Costs of microeconomic reform",
+    "summary": "How microeconomic reform can cost jobs and widen inequality, and why costs that come before the benefits make it hard to win support for.",
     "card": [
       "Microeconomic reform can lift efficiency and productivity, but it also has costs. The gains are spread across the economy, while the costs often fall on particular groups.",
       [
@@ -1994,6 +2045,7 @@ MADE_BANKS.eco = {
   },
   "eco-time-lags-policy": {
     "title": "Time lags in policy",
+    "summary": "The recognition, decision and impact lags that slow economic policy, and how they can make it arrive too late or push too strongly.",
     "card": [
       [
         "Recognition lag",
@@ -2036,6 +2088,7 @@ MADE_BANKS.eco = {
   },
   "eco-global-influences-policy": {
     "title": "Global influences on policy",
+    "summary": "How being a small open economy exposes Australia to world prices, overseas recessions and other countries' interest rates, and how these can limit its own policies.",
     "card": [
       "Australia is a small open economy. It trades a lot with the world and borrows from overseas, but it is a small part of the world economy.",
       "Because of this, Australia is a price taker. It cannot set world prices for goods such as iron ore, or world interest rates. Events overseas can change Australian incomes and jobs.",
@@ -2069,6 +2122,7 @@ MADE_BANKS.eco = {
   },
   "eco-political-constraints": {
     "title": "Political constraints",
+    "summary": "What a political constraint is, the policies it can affect, such as tax rises or spending cuts, and when governments are more likely to delay or avoid them.",
     "card": [
       "A political constraint is a limit on policy that comes from politics, not from economics. Governments want to win elections, so they weigh votes as well as economic advice.",
       "A policy can be sound for the economy but unpopular with voters. Examples are cutting government spending, raising taxes or reducing a benefit.",
@@ -2102,6 +2156,7 @@ MADE_BANKS.eco = {
   },
   "eco-policy-mix": {
     "title": "The policy mix",
+    "summary": "How fiscal, monetary and microeconomic policies are used together, what happens when they pull against each other, and which settings suit weak or strong demand.",
     "card": [
       "The policy mix is the combination of fiscal, monetary and microeconomic policies a government and the Reserve Bank use together. Fiscal policy is the budget: government spending and taxation. Monetary policy is the setting of interest rates by the Reserve Bank.",
       "Microeconomic policy aims to lift efficiency in particular markets, for example through competition reforms. It mostly works over the longer term and affects the supply side of the economy.",
@@ -2135,6 +2190,7 @@ MADE_BANKS.eco = {
   },
   "eco-economic-agents-sectors": {
     "title": "Economic agents and sectors",
+    "summary": "The decisions made by consumers, businesses and government as economic agents, and how the private sector differs from the public sector.",
     "card": [
       "An economic agent is a decision-maker in the economy. There are three: consumers, businesses and government.",
       ["Consumers", "households that decide what goods and services to buy with their income."],
@@ -2171,6 +2227,7 @@ MADE_BANKS.eco = {
   },
   "eco-traditional-view-consumers": {
     "title": "The traditional view of consumers",
+    "summary": "What traditional economics assumes about consumers' motives, knowledge and satisfaction, called utility, and how these assumptions let economists predict choices with simple models.",
     "card": [
       "Traditional economics makes assumptions about how consumers behave. These assumptions let economists predict choices with simple models.",
       [
@@ -2213,6 +2270,7 @@ MADE_BANKS.eco = {
   },
   "eco-marginal-thinking": {
     "title": "Marginal thinking",
+    "summary": "What marginal benefit and marginal cost are, and how comparing them shows a rational decision-maker when to do one more unit and when to stop.",
     "card": [
       "Marginal means extra. Marginal benefit is the extra benefit from one more unit. Marginal cost is the extra cost of one more unit.",
       "A rational decision compares the two. If the marginal benefit is greater than the marginal cost, doing one more unit makes the decision-maker better off.",
@@ -2246,6 +2304,7 @@ MADE_BANKS.eco = {
   },
   "eco-incentives-decisions": {
     "title": "Incentives and disincentives",
+    "summary": "What incentives and disincentives are, and how subsidies, rebates, taxes and regulations can change what people and businesses choose.",
     "card": [
       [
         "Incentive",
@@ -2285,6 +2344,7 @@ MADE_BANKS.eco = {
   },
   "eco-traditional-view-business-government": {
     "title": "The traditional view of business and government",
+    "summary": "What traditional economics assumes businesses and governments aim for, and how government pursues its aim by stabilising the economy, improving efficiency and redistributing income.",
     "card": [
       [
         "Business",
@@ -2319,6 +2379,7 @@ MADE_BANKS.eco = {
   },
   "eco-law-demand": {
     "title": "The law of demand",
+    "summary": "What demand is, how the quantity demanded responds to a change in price, other things equal, and how a demand curve shows this.",
     "card": [
       "Demand is the quantity of a good that buyers are willing and able to buy at each price over a period of time.",
       "The law of demand says that as the price of a good rises, the quantity demanded falls, other things equal. As the price falls, the quantity demanded rises.",
@@ -2368,6 +2429,7 @@ MADE_BANKS.eco = {
   },
   "eco-factors-that-shift-demand": {
     "title": "Factors that shift demand",
+    "summary": "How income, tastes, the prices of related goods, interest rates, population and confidence shift the whole demand curve, unlike a change in the good's own price.",
     "card": [
       "A change in a good's own price moves buyers along the demand curve. A change in any other factor shifts the whole curve. A shift right means more is demanded at every price. A shift left means less.",
       [
@@ -2438,6 +2500,7 @@ MADE_BANKS.eco = {
   },
   "eco-law-supply": {
     "title": "The law of supply",
+    "summary": "What supply is, how the quantity supplied responds to a change in price, and why the supply curve slopes upward.",
     "card": [
       "Supply is the quantity of a good that producers are willing and able to sell at each price over a period of time.",
       "The law of supply says that as the price of a good rises, the quantity supplied rises, other things equal. As the price falls, the quantity supplied falls.",
@@ -2487,6 +2550,7 @@ MADE_BANKS.eco = {
   },
   "eco-factors-that-shift-supply": {
     "title": "Factors that shift supply",
+    "summary": "How production costs, technology and productivity, and disruptions such as droughts or strikes shift the supply curve left or right.",
     "card": [
       "A supply curve shows how much sellers will supply at each price. A change in the good's own price moves along the curve. A change in anything else shifts the whole curve.",
       "Costs of production: if wages, rent or materials rise, selling is less profitable at each price. Supply falls and the curve shifts left. Lower costs shift it right.",
@@ -2541,6 +2605,7 @@ MADE_BANKS.eco = {
   },
   "eco-market-equilibrium": {
     "title": "Market equilibrium",
+    "summary": "What market equilibrium is, and how a shortage or a surplus pushes the price until the market settles there.",
     "card": [
       "Market equilibrium is the price at which quantity demanded equals quantity supplied. At this price, buyers want to buy exactly what sellers want to sell.",
       [
@@ -2596,6 +2661,7 @@ MADE_BANKS.eco = {
   },
   "eco-changes-equilibrium": {
     "title": "Changes in equilibrium",
+    "summary": "How to work out the new equilibrium price and quantity after an increase or a decrease in demand or supply.",
     "card": [
       "A shift in demand or supply moves the market to a new equilibrium price and quantity. The skill is working out which way each one moves.",
       [
@@ -2670,6 +2736,7 @@ MADE_BANKS.eco = {
   },
   "eco-market": {
     "title": "What a market is",
+    "summary": "What makes something a market, whether face to face or online, and how its prices send signals to producers.",
     "card": [
       "A market is any place or system where buyers and sellers trade. It can be face to face, such as a farmers market, or online, such as a shopping website.",
       "A market does not need one building or one location. What makes it a market is that buyers and sellers are able to trade with each other.",
@@ -2703,6 +2770,7 @@ MADE_BANKS.eco = {
   },
   "eco-perfect-competition-2": {
     "title": "Perfect competition",
+    "summary": "The four features of perfect competition, many small buyers and sellers, identical products, full information, and free entry and exit, and why sellers accept the market price.",
     "card": [
       "Perfect competition is a model of a market. It is a standard to compare real markets against, and very few real markets match it fully.",
       "It has four features: many small buyers and sellers, identical products, full information, and free entry and exit. Full information means buyers and sellers know the prices and quality on offer.",
@@ -2736,6 +2804,7 @@ MADE_BANKS.eco = {
   },
   "eco-relative-prices-resource-allocation": {
     "title": "Relative prices and resource allocation",
+    "summary": "What a relative price is, and how a change in it leads producers to move resources and consumers to change what they buy.",
     "card": [
       "A relative price is the price of one good compared with the prices of other goods. It can change even when every price rises, if one price rises faster than the rest.",
       [
@@ -2775,6 +2844,7 @@ MADE_BANKS.eco = {
   },
   "eco-market-structures": {
     "title": "Market structures",
+    "summary": "How perfect competition, monopolistic competition, oligopoly and monopoly differ in their number of sellers, their products and their power over price.",
     "card": [
       "Market structures sort markets by market power: a firm's ability to influence the price it charges. More market power usually means higher prices and less efficient use of resources.",
       ["Perfect competition", "many small sellers of identical products, so no firm has any power over price."],
@@ -2809,6 +2879,7 @@ MADE_BANKS.eco = {
   },
   "eco-business-strategies-raise-profit": {
     "title": "Business strategies to raise profit",
+    "summary": "How firms may use price discrimination or multiple brands to raise profit, and how the law treats anti-competitive conduct such as price fixing.",
     "card": [
       [
         "Price discrimination",
@@ -2846,6 +2917,7 @@ MADE_BANKS.eco = {
   },
   "eco-traditional-economic-thinking": {
     "title": "Traditional and behavioural economics",
+    "summary": "What traditional economics assumes about how people choose, how behavioural economics tests this, and how people may instead use mental shortcuts, lack information or care about others.",
     "card": [
       [
         "Traditional",
@@ -2885,6 +2957,7 @@ MADE_BANKS.eco = {
   },
   "eco-bounded-rationality": {
     "title": "Bounded rationality",
+    "summary": "How limits on time, information and brain power affect the way people decide, and how this differs from the traditional view of a rational consumer.",
     "card": [
       "Bounded rationality is the idea that people cannot make perfectly rational decisions. Their rationality has limits.",
       "The limits are time, information and brain power. People rarely have the time to compare every option, all the facts, or the ability to process them.",
@@ -2918,6 +2991,7 @@ MADE_BANKS.eco = {
   },
   "eco-bounded-willpower": {
     "title": "Bounded willpower",
+    "summary": "How limited self-control affects choices, such as spending instead of saving, and how this differs from what traditional economics assumes.",
     "card": [
       "Bounded willpower means people often know what is best for them in the long run but do not act on it. Their self-control is limited.",
       "Many people choose a smaller reward now over a larger reward later. This is called favouring the present.",
@@ -2946,6 +3020,7 @@ MADE_BANKS.eco = {
   },
   "eco-bounded-self-interest": {
     "title": "Bounded self-interest",
+    "summary": "How caring about fairness and other people shapes choices, such as giving to charity or refusing an unfair offer, and how this differs from the traditional view.",
     "card": [
       "Bounded self-interest means people do not look after only their own gain. They also care about fairness and about other people.",
       "This is why people donate to charity, leave a tip, or help a stranger, even when it costs them and brings no money back.",
@@ -2979,6 +3054,7 @@ MADE_BANKS.eco = {
   },
   "eco-nudges-choice-architecture": {
     "title": "How government uses behavioural insights",
+    "summary": "What a nudge is, and how a default super fund, an SMS about an overdue fine or the order of options on a form can shift what people do.",
     "card": [
       "A nudge is a small change to how a choice is set up that steers people towards a better outcome. It does not ban any option or force anyone.",
       [
@@ -3016,6 +3092,7 @@ MADE_BANKS.eco = {
   },
   "eco-framing-anchoring-loss-aversion": {
     "title": "How businesses use behavioural insights",
+    "summary": "How businesses use framing, anchoring, loss aversion and limited-time offers to influence what customers buy.",
     "card": [
       [
         "Framing",
@@ -3058,6 +3135,7 @@ MADE_BANKS.eco = {
   },
   "eco-purpose-economic-activity": {
     "title": "The purpose of economic activity",
+    "summary": "What economic activity is, how goods differ from services and needs from wants, and how meeting them is linked to living standards.",
     "card": [
       "Economic activity is the making, selling and buying of goods and services. Goods are physical items, such as bread. Services are actions done for others, such as haircuts.",
       ["Needs", "things people must have to live, such as food, water, shelter and clothing."],
@@ -3091,6 +3169,7 @@ MADE_BANKS.eco = {
   },
   "eco-material-living-standards": {
     "title": "Material living standards",
+    "summary": "What material living standards are, how they tend to change with income, and how real GDP per person is used to measure them.",
     "card": [
       "Material living standards are about how much people can get of the goods and services they use. Food, housing, clothing, transport and healthcare services are examples.",
       "Higher incomes usually let people buy more and better goods and services. So material living standards tend to rise when incomes rise.",
@@ -3124,6 +3203,7 @@ MADE_BANKS.eco = {
   },
   "eco-non-material-living-standards": {
     "title": "Non-material living standards",
+    "summary": "What non-material living standards are, such as health, safety, freedom, a clean environment and leisure, and why people with equal incomes can differ in them.",
     "card": [
       "Non-material living standards are the parts of wellbeing that money cannot buy directly. They are about quality of life, not the goods a person owns.",
       "Examples include health, safety, freedom, a clean environment and leisure time, which is time free from work.",
@@ -3157,6 +3237,7 @@ MADE_BANKS.eco = {
   },
   "eco-five-sector-circular-flow-2": {
     "title": "The five-sector circular flow",
+    "summary": "The five sectors of the circular flow, the three leakages and three injections, and what happens to spending when one total is greater than the other.",
     "card": [
       "The circular flow shows how money moves around an economy. The five sectors are households, businesses, government, financial institutions and the overseas sector.",
       [
@@ -3196,6 +3277,7 @@ MADE_BANKS.eco = {
   },
   "eco-limits-gdp": {
     "title": "Limits of GDP",
+    "summary": "What real GDP per person leaves out when it is used to measure living standards: most unpaid work, environmental damage, leisure time and how income is shared.",
     "card": [
       "Real GDP per person is often used to measure living standards. It misses several things that affect how well people live, so it is an incomplete measure.",
       "It leaves out most unpaid work done outside markets, such as caring for children, housework or volunteering, even though this work meets needs.",
@@ -3229,6 +3311,7 @@ MADE_BANKS.eco = {
   },
   "eco-measures-beyond-gdp": {
     "title": "Measures beyond GDP",
+    "summary": "How the Human Development Index combines health, education and income into one number between 0 and 1, and why countries with equal incomes can score differently.",
     "card": [
       "Real GDP per person measures income only. Some measures combine income with other things that shape how well people live, to give a fuller picture of living standards.",
       "The Human Development Index (HDI) combines three parts: health (life expectancy at birth), education (years of schooling) and income per person.",
@@ -3262,6 +3345,7 @@ MADE_BANKS.eco = {
   },
   "eco-economic-indicators": {
     "title": "Economic indicators",
+    "summary": "How leading, coincident and lagging indicators differ in when they change compared with the economy, shown by building approvals, gross domestic product and the unemployment rate.",
     "card": [
       "An economic indicator is a statistic that shows how the economy is performing. Indicators are grouped by when they change compared with the economy as a whole.",
       [
@@ -3301,6 +3385,7 @@ MADE_BANKS.eco = {
   },
   "eco-aggregate-demand-2": {
     "title": "Aggregate demand",
+    "summary": "What aggregate demand is, what consumption, investment, government spending and exports less imports each cover, and how interest rates, confidence and incomes can raise or lower it.",
     "card": [
       "Aggregate demand (AD) is the total spending on an economy's goods and services over a period. AD = C + I + G + (X - M).",
       "C is consumption: household spending on goods and services, such as food and furniture. I is investment: business spending on capital goods, such as machinery and buildings.",
@@ -3334,6 +3419,7 @@ MADE_BANKS.eco = {
   },
   "eco-aggregate-supply": {
     "title": "Aggregate supply",
+    "summary": "What aggregate supply is, and how the quantity and quality of resources, production costs, technology and productivity can change it.",
     "card": [
       "Aggregate supply (AS) is the total output of goods and services that businesses in an economy can make at each price level. It is about the ability to produce, not how much people want to buy.",
       "It depends on the quantity and quality of resources: land, labour and capital. More workers, or better trained workers, raise what the economy can produce.",
@@ -3367,6 +3453,7 @@ MADE_BANKS.eco = {
   },
   "eco-costs-benefits-growth": {
     "title": "Costs of economic growth",
+    "summary": "The costs economic growth can bring: a bust after a boom, congestion, pollution, environmental damage, wider inequality, and the stress of always wanting more.",
     "card": [
       "Economic growth is a rise in the output of an economy. It can bring benefits, but it can also bring costs.",
       "Growth can be uneven. A boom can be followed by a bust, which can lead to job losses and falling incomes.",
@@ -3398,6 +3485,7 @@ MADE_BANKS.eco = {
   },
   "eco-income-wealth-inequality": {
     "title": "Income and wealth inequality",
+    "summary": "How income differs from wealth, how each is measured, and how unevenly each is spread across households.",
     "card": [
       [
         "Income",
@@ -3437,6 +3525,7 @@ MADE_BANKS.eco = {
   },
   "eco-causes-effects-inequality": {
     "title": "Causes and effects of inequality",
+    "summary": "Why income and wealth differ between people, from the wages that skills often earn to an inherited house, and how too much inequality can harm social cohesion and slow growth.",
     "card": [
       "Income and wealth differ between people for many reasons. Skills and education matter: workers with more skills and qualifications often earn higher wages.",
       "The type of job matters too, as some jobs pay more than others. Age matters because older people have usually had more years to save and build wealth.",
@@ -3470,6 +3559,7 @@ MADE_BANKS.eco = {
   },
   "eco-views-inequality": {
     "title": "Views on inequality",
+    "summary": "How lower income households, workers, businesses and governments may each see inequality, from wanting more support to valuing rewards for effort or weighing up the cost of welfare.",
     "card": [
       "Different groups see inequality in different ways. There is no single correct view, because each group weighs fairness, incentives and cost differently.",
       [
@@ -3512,6 +3602,7 @@ MADE_BANKS.eco = {
   },
   "eco-reducing-inequality": {
     "title": "Reducing inequality",
+    "summary": "How progressive taxes, welfare payments, minimum wages and government funded education and health care can reduce inequality.",
     "card": [
       [
         "Progressive taxes",
@@ -3557,6 +3648,7 @@ MADE_BANKS.eco = {
   },
   "eco-environmental-sustainability-means": {
     "title": "What environmental sustainability means",
+    "summary": "What environmental sustainability means, and how emissions per person, land use and water use help to track it.",
     "card": [
       "Environmental sustainability means meeting the needs of people today without leaving future generations worse off. It looks at how resources are used and how much damage is done to the environment.",
       "The idea is about the future as well as the present. Using a resource faster than nature can replace it, or causing harm that lasts, reduces what later generations can use.",
@@ -3590,6 +3682,7 @@ MADE_BANKS.eco = {
   },
   "eco-climate-change-as-economic": {
     "title": "Climate change as an economic issue",
+    "summary": "Why greenhouse gas emissions are a negative externality, why markets alone do not fix the problem, and why governments may need to act.",
     "card": [
       "When a firm or household burns fossil fuels, it releases greenhouse gas emissions. These add to climate change, which harms other people, such as farmers hit by drought or families hit by floods.",
       "The polluter does not pay for this harm. It is an external cost, so it falls on third parties and is not in the price of the good.",
@@ -3623,6 +3716,7 @@ MADE_BANKS.eco = {
   },
   "eco-views-sustainability": {
     "title": "Views on sustainability",
+    "summary": "What households, businesses, governments and industry groups each weigh up when they judge action on the environment.",
     "card": [
       [
         "Households",
@@ -3668,6 +3762,7 @@ MADE_BANKS.eco = {
   },
   "eco-policies-emissions": {
     "title": "Policies on emissions",
+    "summary": "How targets in global agreements, carbon prices, subsidies and regulation each work to cut greenhouse gas emissions.",
     "card": [
       "Governments respond to emissions at local, national and international levels, each aiming to cut emissions at the lowest cost. In a global agreement, such as the Paris Agreement, countries set targets to cut their emissions.",
       [
@@ -3700,6 +3795,7 @@ MADE_BANKS.eco = {
   },
   "eco-trade-offs-between-goals": {
     "title": "Trade-offs between goals",
+    "summary": "How economic growth, a healthy environment and a fair spread of income can conflict, and why choosing between them involves a value judgement.",
     "card": [
       "Governments have several economic goals, such as strong growth, a healthy environment and a fair spread of income (equity). Resources are limited, so they cannot always pursue every goal fully at once.",
       "A trade-off happens when pursuing one goal means giving up some of another. The cost of the goal given up is the opportunity cost of the choice.",
@@ -3733,6 +3829,7 @@ MADE_BANKS.eco = {
   },
   "eco-relative-scarcity-ppf": {
     "title": "Relative scarcity and the PPF",
+    "summary": "What relative scarcity and opportunity cost are, and how a production possibility frontier shows both what an economy can make and what each choice gives up.",
     "card": [
       "Needs and wants are unlimited, but resources are limited. This is relative scarcity, and it means every economy must answer three questions: what to produce, how to produce it and who gets it.",
       "Opportunity cost is the next best alternative given up when a choice is made. Choosing one use of resources means going without another.",
@@ -3788,6 +3885,7 @@ MADE_BANKS.eco = {
   },
   "eco-efficiency-markets": {
     "title": "Types of efficiency",
+    "summary": "How allocative, productive, dynamic and intertemporal efficiency differ in what they look at: the goods people value, cost per unit, adapting to new technology or tastes, and the future.",
     "card": [
       [
         "Allocative",
@@ -3825,6 +3923,7 @@ MADE_BANKS.eco = {
   },
   "eco-effects-competition": {
     "title": "Competitive markets and living standards",
+    "summary": "How price, quality and new ideas can help firms win sales from rivals, and how competition moves resources to the goods people value most and can raise living standards.",
     "card": [
       "When many firms compete for customers, each must keep its price low or lose sales to rivals.",
       "Firms also compete on quality. A firm with poor products or service can lose customers to a better rival.",
@@ -3858,6 +3957,7 @@ MADE_BANKS.eco = {
   },
   "eco-theory-law-demand": {
     "title": "The law of demand",
+    "summary": "What the law of demand says, and how the income effect and the substitution effect explain why a higher price lowers the quantity demanded.",
     "card": [
       "The law of demand says that, other things being equal, a fall in price raises the quantity demanded and a rise in price lowers it. The demand curve slopes downwards.",
       [
@@ -3913,6 +4013,7 @@ MADE_BANKS.eco = {
   },
   "eco-shifts-new-equilibrium": {
     "title": "Shifts and new equilibrium",
+    "summary": "How rises and falls in demand or supply change the equilibrium price and quantity, and what can be said when both curves shift at once.",
     "card": [
       "Equilibrium is the price where quantity demanded equals quantity supplied. A change in a non-price factor shifts a curve and moves the market to a new equilibrium.",
       [
@@ -3980,6 +4081,7 @@ MADE_BANKS.eco = {
   },
   "eco-public-goods-2": {
     "title": "Public goods",
+    "summary": "What makes a good non-rival and non-excludable, how the free rider problem leaves the market providing too little or none, and how private goods differ.",
     "card": [
       "A public good has two features. It is non-rival: one person using it leaves no less for others. It is non-excludable: once it is provided, no one can be stopped from using it.",
       "Examples include street lighting in a Melbourne suburb, flood defences along a Victorian river, national defence and lighthouses.",
@@ -4008,6 +4110,7 @@ MADE_BANKS.eco = {
   },
   "eco-asymmetric-information": {
     "title": "Asymmetric information",
+    "summary": "What asymmetric information is, how it can hurt the side that knows less, and how it can lead to market failure, as with used cars.",
     "card": [
       "Asymmetric information is when one side of a deal knows more than the other. The seller usually knows more, but sometimes the buyer does.",
       "The side with less information may pay too much, buy a poor product or avoid the deal. Prices then no longer reflect the true cost or benefit of the good.",
@@ -4041,6 +4144,7 @@ MADE_BANKS.eco = {
   },
   "eco-common-access-resources": {
     "title": "Common access resources",
+    "summary": "What common access resources are, such as ocean fish stocks and shared groundwater, and why each user has little reason to hold back from overusing them.",
     "card": [
       "A common access resource is rival and non-excludable. Rival means one person's use leaves less for others. Non-excludable means it is hard to stop people using it.",
       "Examples are ocean fish stocks, groundwater in a shared aquifer and open grazing land. Where there are no enforced limits or property rights, users do not pay for what they take.",
@@ -4074,6 +4178,7 @@ MADE_BANKS.eco = {
   },
   "eco-government-intervention-correct-failure": {
     "title": "Government intervention to correct failure",
+    "summary": "How indirect taxes, subsidies, regulation, advertising campaigns and direct provision can move a market closer to the best output for society.",
     "card": [
       "A market failure leaves output away from the social optimum. A government can step in to move it closer.",
       [
@@ -4116,6 +4221,7 @@ MADE_BANKS.eco = {
   },
   "eco-living-standards-goals": {
     "title": "Material and non-material living standards",
+    "summary": "What material and non-material living standards each cover, and how one can rise while the other falls, as in a mining boom.",
     "card": [
       [
         "Living standards",
@@ -4158,6 +4264,7 @@ MADE_BANKS.eco = {
   },
   "eco-five-sector-circular-flow-3": {
     "title": "The five-sector circular flow model",
+    "summary": "How money moves between households, businesses, government, financial institutions and the overseas sector, and which flows are leakages or injections.",
     "card": [
       "The circular flow model shows how money moves around the economy between five sectors: households, businesses, government, financial institutions and the overseas sector.",
       "Households supply labour and other resources to businesses and receive income. They spend on goods and services, which becomes revenue for businesses.",
@@ -4191,6 +4298,7 @@ MADE_BANKS.eco = {
   },
   "eco-business-cycle-causes": {
     "title": "The business cycle and its causes",
+    "summary": "The four stages of the business cycle, expansion, peak, contraction and trough, and how changes in aggregate demand and supply tend to cause them.",
     "card": [
       "The business cycle is the pattern of ups and downs in real GDP, which is the total output of the economy after removing price changes. Growth speeds up and slows down over time, and it does not follow a fixed timetable.",
       [
@@ -4272,6 +4380,7 @@ MADE_BANKS.eco = {
   },
   "eco-aggregate-demand-factors": {
     "title": "Aggregate demand factors",
+    "summary": "How interest rates, confidence, disposable income, the exchange rate and world growth affect total spending and shift aggregate demand.",
     "card": [
       "Aggregate demand (AD) is total planned spending on Australian goods and services: household consumption, investment, government spending and net exports. A factor that raises spending shifts AD right. One that cuts spending shifts it left.",
       [
@@ -4347,6 +4456,7 @@ MADE_BANKS.eco = {
   },
   "eco-aggregate-supply-factors": {
     "title": "Aggregate supply factors",
+    "summary": "What aggregate supply is, and how productivity, the workforce, technology, input costs and natural events can increase or decrease it.",
     "card": [
       "Aggregate supply (AS) is the total output that all firms in an economy are willing and able to produce at each price level. Factors that change firms' costs or capacity shift it.",
       [
@@ -4426,6 +4536,7 @@ MADE_BANKS.eco = {
   },
   "eco-strong-sustainable-growth": {
     "title": "Strong and sustainable growth",
+    "summary": "What strong growth and sustainable growth mean, why growth is measured with real GDP, and what growth that is both can do for living standards.",
     "card": [
       "Economic growth is a rise in real GDP, which is the value of output with the effect of price changes removed. Real GDP is used so that a rise in prices alone is not mistaken for growth.",
       "Strong growth is growth near the economy's long-run trend. For Australia this is about 3 per cent a year.",
@@ -4459,6 +4570,7 @@ MADE_BANKS.eco = {
   },
   "eco-growth-that-too-fast": {
     "title": "Growth that is too fast or too slow",
+    "summary": "What can happen when real GDP grows well above or below its long-run trend, including the effects on prices, the environment, the current account and jobs.",
     "card": [
       "Growth in real GDP is best when it stays near the economy's long-run trend. Growth well above or well below that trend can cause problems.",
       [
@@ -4498,6 +4610,7 @@ MADE_BANKS.eco = {
   },
   "eco-labour-force": {
     "title": "The labour force",
+    "summary": "Who counts as employed, unemployed, long-term unemployed, underemployed or hidden unemployed, and which of them are in the labour force.",
     "card": [
       [
         "Employed",
@@ -4538,6 +4651,7 @@ MADE_BANKS.eco = {
   },
   "eco-measuring-labour-market": {
     "title": "Measuring the labour market",
+    "summary": "What the unemployment, participation and under-utilisation rates each measure, and which group of people each one is divided by.",
     "card": [
       [
         "Unemployment rate",
@@ -4580,6 +4694,7 @@ MADE_BANKS.eco = {
   },
   "eco-types-unemployment": {
     "title": "Types of unemployment",
+    "summary": "How cyclical unemployment differs from structural unemployment in its cause and how long it tends to last, and how to tell the two apart.",
     "card": [
       [
         "Cyclical",
@@ -4619,6 +4734,7 @@ MADE_BANKS.eco = {
   },
   "eco-costs-unemployment": {
     "title": "The costs of unemployment",
+    "summary": "How high unemployment affects output, the government budget, and people and communities, and what can happen when unemployment falls too low.",
     "card": [
       "High unemployment wastes resources. Workers who want jobs are idle, so the economy produces less than it could. Real GDP ends up below its potential.",
       "The government also loses income tax from people without jobs, and it pays more in income support such as JobSeeker. This puts pressure on the budget.",
@@ -4652,6 +4768,7 @@ MADE_BANKS.eco = {
   },
   "eco-low-stable-inflation": {
     "title": "Low and stable inflation",
+    "summary": "What Australia's inflation goal is, how the consumer price index measures inflation, and why underlying inflation gives a clearer view of the trend.",
     "card": [
       "Low and stable inflation is one of Australia's three economic goals. The Reserve Bank aims for inflation of 2 to 3 per cent a year, on average over time.",
       "Inflation is measured by the consumer price index (CPI). It tracks the change in the price of a fixed basket of goods and services that households buy.",
@@ -4685,6 +4802,7 @@ MADE_BANKS.eco = {
   },
   "eco-inflation-disinflation-deflation": {
     "title": "Inflation, disinflation and deflation",
+    "summary": "How inflation, disinflation and deflation differ, and how to tell which is happening from the direction of the price level.",
     "card": [
       ["Inflation", "a sustained rise in the general price level. Prices on average are higher than before."],
       [
@@ -4724,6 +4842,7 @@ MADE_BANKS.eco = {
   },
   "eco-demand-pull-cost-push": {
     "title": "Demand-pull and cost-push inflation",
+    "summary": "What causes demand-pull and cost-push inflation, how each shows up in aggregate demand or aggregate supply, and what to ask to tell them apart.",
     "card": [
       [
         "Demand-pull",
@@ -4827,6 +4946,7 @@ MADE_BANKS.eco = {
   },
   "eco-consequences-inflation": {
     "title": "Consequences of inflation",
+    "summary": "How high inflation affects buying power, wages, spending and investment, and how inflation that is too low can cost sales and jobs.",
     "card": [
       "High inflation erodes buying power. Each dollar buys fewer goods and services, so people whose incomes rise more slowly than prices can afford less.",
       "High inflation can start a wage-price spiral. Workers ask for higher wages to keep up with prices, firms may raise prices to cover the wage costs, and prices rise again.",
@@ -4860,6 +4980,7 @@ MADE_BANKS.eco = {
   },
   "eco-explaining-recent-results": {
     "title": "Explaining recent results",
+    "summary": "How shifts in aggregate demand and aggregate supply tend to affect output, jobs and prices, and how they help explain Australia's recent inflation and labour market.",
     "card": [
       "Australia's goals are strong and sustainable growth, low unemployment and low and stable inflation. Changes in aggregate demand (total spending) and aggregate supply (total output firms can produce at each price level) help explain how well they have been met.",
       [
@@ -4932,6 +5053,7 @@ MADE_BANKS.eco = {
   },
   "eco-gains-from-trade": {
     "title": "Gains from trade",
+    "summary": "What comparative advantage is, and how trade can affect prices, choice, access to resources, the scale of production and competition.",
     "card": [
       "Trade is the buying and selling of goods and services between countries. Each country gains by specialising in what it makes at a lower opportunity cost (what it gives up to make it). This is comparative advantage, and it holds even when another country makes everything better.",
       [
@@ -4974,6 +5096,7 @@ MADE_BANKS.eco = {
   },
   "eco-balance-payments-2": {
     "title": "The balance of payments",
+    "summary": "What the balance of payments records, what goes in the current account and the capital and financial account, and how to tell credits from debits.",
     "card": [
       "The balance of payments is a record of all of a country's economic transactions with the rest of the world over a period, usually a year.",
       [
@@ -5013,6 +5136,7 @@ MADE_BANKS.eco = {
   },
   "eco-current-account-balance": {
     "title": "The current account balance",
+    "summary": "What makes up the current account balance, why Australia usually runs a deficit, and how cyclical and structural influences on it differ.",
     "card": [
       "The current account balance is the sum of the balance on goods and services, net primary income and net secondary income. A deficit means money flowing out is greater than money flowing in.",
       "Australia usually runs a current account deficit. The main cause is a deficit on net primary income, which is mostly interest and dividends paid to overseas investors.",
@@ -5052,6 +5176,7 @@ MADE_BANKS.eco = {
   },
   "eco-net-foreign-debt-equity": {
     "title": "Net foreign debt and equity",
+    "summary": "How Australia uses foreign saving to fund investment, and how net foreign debt differs from net foreign equity in what is owed and what is paid.",
     "card": [
       "When a country invests more than it saves, it needs foreign saving to fill the gap. Australia has long done this, because its saving has been lower than its investment.",
       [
@@ -5086,6 +5211,7 @@ MADE_BANKS.eco = {
   },
   "eco-factors-moving-exchange-rate": {
     "title": "Factors moving the exchange rate",
+    "summary": "How interest rates, commodity prices, demand for exports and imports, inflation and foreign investment tend to move the Australian dollar.",
     "card": [
       "The Australian dollar is priced by demand and supply in the foreign exchange market. Anything that raises demand for the dollar, or cuts its supply, tends to push it up. Anything that does the opposite tends to push it down.",
       [
@@ -5163,6 +5289,7 @@ MADE_BANKS.eco = {
   },
   "eco-international-competitiveness": {
     "title": "International competitiveness",
+    "summary": "What international competitiveness is, and how productivity, costs, natural resources, inflation and the exchange rate affect it.",
     "card": [
       "International competitiveness is how well Australian goods and services compete with those of other countries, on price and on quality. A competitive economy can sell more exports and win more of its home market from imports.",
       [
@@ -5205,6 +5332,7 @@ MADE_BANKS.eco = {
   },
   "eco-effects-change-dollar": {
     "title": "Effects on goals and living standards",
+    "summary": "How changes in the Australian dollar, the terms of trade and competitiveness tend to affect growth, jobs and inflation, and through them can affect living standards.",
     "card": [
       "A lower Australian dollar makes exports cheaper overseas and imports dearer here. Exports tend to rise and imports tend to fall, which can lift economic growth and jobs.",
       "Dearer imports, including inputs such as fuel and machinery, tend to push up inflation. A higher dollar tends to do the reverse: lower inflation, but weaker exports and fewer jobs in trade-exposed industries.",
@@ -5238,6 +5366,7 @@ MADE_BANKS.eco = {
   },
   "eco-commonwealth-budget": {
     "title": "The Commonwealth budget",
+    "summary": "What the Commonwealth budget is, and how changes to spending and taxes can steady total spending over the business cycle, alongside monetary policy.",
     "card": [
       "The Commonwealth budget is the federal government's yearly plan of how much money it expects to raise and how much it plans to spend. It is part of fiscal policy.",
       "Changes to the budget affect aggregate demand, which is total spending in the economy. More government spending or lower taxes tend to raise it. Less spending or higher taxes tend to lower it.",
@@ -5271,6 +5400,7 @@ MADE_BANKS.eco = {
   },
   "eco-government-revenue": {
     "title": "Government revenue",
+    "summary": "How direct taxes differ from indirect taxes, what makes a tax progressive, proportional or regressive, and how governments also earn revenue from their businesses and asset sales.",
     "card": [
       [
         "Direct tax",
@@ -5310,6 +5440,7 @@ MADE_BANKS.eco = {
   },
   "eco-government-spending": {
     "title": "Government spending",
+    "summary": "How current spending, capital spending and transfer payments differ, with examples such as teachers' wages, new roads and the Age Pension.",
     "card": [
       [
         "Current spending",
@@ -5352,6 +5483,7 @@ MADE_BANKS.eco = {
   },
   "eco-budget-outcomes-2": {
     "title": "Budget outcomes",
+    "summary": "What balanced, deficit and surplus budgets are, and how the underlying cash balance is measured and compared with the size of the economy.",
     "card": [
       "A budget outcome compares what the government raises in revenue with what it spends in a year. There are three outcomes.",
       ["Balanced", "revenue equals spending."],
@@ -5380,6 +5512,7 @@ MADE_BANKS.eco = {
   },
   "eco-discretionary-changes": {
     "title": "Discretionary changes",
+    "summary": "What a discretionary budget change is, how it makes up the structural part of the budget, and how governments may use it in a downturn or boom.",
     "card": [
       "A discretionary change is a deliberate decision by the government to alter tax rates or government spending. It needs a choice, such as a new law or a new budget measure.",
       "These changes make up the structural part of the budget. The structural part is the budget balance that results from the government's own policy settings. The rest of the budget is the cyclical part.",
@@ -5413,6 +5546,7 @@ MADE_BANKS.eco = {
   },
   "eco-strengths-limits-budgetary-policy": {
     "title": "Strengths and limits of budgetary policy",
+    "summary": "How budgetary policy can be aimed at particular regions or groups, how planning and passing a change can delay its effect, and how borrowing can limit future spending.",
     "card": [
       [
         "Strength",
@@ -5455,6 +5589,7 @@ MADE_BANKS.eco = {
   },
   "eco-supply-side-policies-matter": {
     "title": "Why supply-side policies matter",
+    "summary": "How supply-side policies aim to raise productive capacity, how they differ from demand policies, and why governments use the two together.",
     "card": [
       "Supply-side policies aim to raise the economy's productive capacity. They do this by improving the quantity and quality of resources such as labour and capital, by cutting business costs, and by lifting productivity (output per unit of input).",
       "Demand policies, such as changes to government spending, taxes and interest rates, work on aggregate demand. If demand grows faster than capacity, it can push up prices.",
@@ -5528,6 +5663,7 @@ MADE_BANKS.eco = {
   },
   "eco-education-training": {
     "title": "Education and training",
+    "summary": "What human capital is, and how government spending on schools, universities and vocational training aims to lift skills, labour productivity and productive capacity.",
     "card": [
       "Government spending on schools, universities and vocational education and training (VET) is a budgetary supply-side policy. It aims to lift the skills of the workforce.",
       "Skills and knowledge gained through education and training are called human capital. A worker with more human capital can produce more in each hour of work.",
@@ -5561,6 +5697,7 @@ MADE_BANKS.eco = {
   },
   "eco-research-development": {
     "title": "Research and development",
+    "summary": "What research and development is, why firms often spend less on it than is best for society, and how grants and tax breaks support it.",
     "card": [
       "Research and development (R&D) is work that creates new products, or new and better ways to make things. It can raise productivity, which is the output produced from a given amount of resources.",
       "Firms often spend less on R&D than is best for society. The results can spread to other firms, so the firm that pays for the research does not get all of the benefit.",
@@ -5594,6 +5731,7 @@ MADE_BANKS.eco = {
   },
   "eco-infrastructure": {
     "title": "Infrastructure",
+    "summary": "What infrastructure is, who funds and builds it, and how better transport and digital networks lower firms' costs and let them produce more.",
     "card": [
       "Infrastructure is the physical and digital networks that an economy runs on, such as roads, rail, ports, airports and broadband. Governments often fund it, and private firms sometimes build or run it.",
       "Better infrastructure cuts business costs. Faster freight and reliable networks mean less time lost and lower transport costs for each unit of output.",
@@ -5627,6 +5765,7 @@ MADE_BANKS.eco = {
   },
   "eco-tax-reform-2": {
     "title": "Tax reform",
+    "summary": "How changes to income tax, tax breaks on saving and investment, company tax and simpler rules can encourage work and investment and cut business costs.",
     "card": [
       "Tax reform is a change to the tax system. As a budgetary supply-side policy, its aim is to lift the economy's productive capacity, or aggregate supply, over the longer term.",
       [
@@ -5669,6 +5808,7 @@ MADE_BANKS.eco = {
   },
   "eco-microeconomics-macroeconomics": {
     "title": "Microeconomics and macroeconomics",
+    "summary": "What microeconomics and macroeconomics each study, how one event can be looked at both ways, and a simple test for telling them apart.",
     "card": [
       [
         "Microeconomics",
@@ -5708,6 +5848,7 @@ MADE_BANKS.eco = {
   },
   "eco-positive-normative-statements": {
     "title": "Positive and normative statements",
+    "summary": "How to tell a positive statement from a normative one, the words that signal a value judgement, and how economists use each when looking at a policy.",
     "card": [
       "A positive statement is about what is, was or will be. It can be tested against evidence, even if it turns out to be false.",
       "A normative statement is about what should be. It rests on a value judgement, so evidence alone cannot settle it.",
@@ -5741,6 +5882,7 @@ MADE_BANKS.eco = {
   },
   "eco-factors-production": {
     "title": "Factors of production",
+    "summary": "The four factors of production, natural resources, labour, capital and enterprise, and the reward each one earns.",
     "card": [
       [
         "Natural resources",
@@ -5778,6 +5920,7 @@ MADE_BANKS.eco = {
   },
   "eco-basic-economic-problem": {
     "title": "The basic economic problem",
+    "summary": "What scarcity is, why every society faces it, and the three questions it forces about what to make, how to make it and who gets it.",
     "card": [
       "Wants are unlimited. People always want more goods and services than they have. Resources are limited, so they are scarce.",
       "Scarcity is the gap between unlimited wants and limited resources. Every society faces it, rich or poor, so choices must be made.",
@@ -5811,6 +5954,7 @@ MADE_BANKS.eco = {
   },
   "eco-opportunity-cost": {
     "title": "Opportunity cost",
+    "summary": "What opportunity cost and trade-offs are, why the cost is not always money, and how a cost-benefit analysis helps judge whether a choice is worth making.",
     "card": [
       "Resources are scarce, so choosing one option means giving up others. Opportunity cost is the value of the next best option given up.",
       "It is only the single next best option, not every option left behind. It is not always money: time, land or effort can be what is given up.",
@@ -5844,6 +5988,7 @@ MADE_BANKS.eco = {
   },
   "eco-production-possibility-frontier": {
     "title": "The production possibility frontier",
+    "summary": "How to read a production possibility frontier: what points on, inside and outside the curve mean, and how moving along it shows opportunity cost.",
     "card": [
       "A production possibility frontier (PPF) is a curve showing the most of two goods an economy can make with all its resources. It assumes the resources and technology stay the same.",
       [
@@ -5908,6 +6053,7 @@ MADE_BANKS.eco = {
   },
   "eco-economic-systems": {
     "title": "Economic systems",
+    "summary": "How market, planned, traditional and mixed economies each decide what to make, how to make it and who gets it.",
     "card": [
       "An economic system is the way a society answers what to make, how to make it and who gets it. Systems differ in who decides.",
       ["Market", "prices and private choices decide. Most resources are privately owned."],
@@ -5939,6 +6085,7 @@ MADE_BANKS.eco = {
   },
   "eco-circular-flow-income": {
     "title": "The three-sector circular flow",
+    "summary": "How money, resources, goods and services move between households, businesses and government, including wages, spending, taxes and transfer payments.",
     "card": [
       "The circular flow is a simple model of how money, resources, goods and services move around an economy. It has three sectors: households, businesses and government.",
       [
@@ -5978,6 +6125,7 @@ MADE_BANKS.eco = {
   },
   "eco-reserve-bank-goals": {
     "title": "The Reserve Bank and its goals",
+    "summary": "What the Reserve Bank of Australia does, what its goals of price stability and full employment mean, and how its Monetary Policy Board makes decisions independently of government.",
     "card": [
       "The Reserve Bank of Australia (RBA) is the country's central bank. It runs monetary policy, which means it influences interest rates to affect spending and economic activity.",
       "The RBA works under a charter set out in the Reserve Bank Act. Under changes in force from March 2025, its monetary policy goals are price stability and full employment. Both serve an overall purpose: the economic prosperity and welfare of Australians.",
@@ -6011,6 +6159,7 @@ MADE_BANKS.eco = {
   },
   "eco-transmission-mechanism": {
     "title": "The transmission mechanism",
+    "summary": "How a change in interest rates affects spending through four channels: saving and investment, cash flow, the exchange rate, and asset prices and wealth.",
     "card": [
       [
         "Saving and investment",
@@ -6051,6 +6200,7 @@ MADE_BANKS.eco = {
   },
   "eco-stance-monetary-policy": {
     "title": "The stance of monetary policy",
+    "summary": "What the neutral cash rate is, and how comparing the cash rate with it shows whether monetary policy is expansionary, contractionary or neutral.",
     "card": [
       "The neutral rate is the cash rate that neither speeds up nor slows down the economy. It cannot be seen directly, so it is estimated.",
       "The stance of monetary policy depends on the level of the cash rate compared with neutral. Below neutral is expansionary, above is contractionary, and close to neutral is neutral.",
@@ -6084,6 +6234,7 @@ MADE_BANKS.eco = {
   },
   "eco-strengths-limits-monetary-policy": {
     "title": "Strengths and limits of monetary policy",
+    "summary": "How regular Reserve Bank meetings and independence from government help monetary policy, and how its slow full effect and country-wide reach limit it.",
     "card": [
       "Monetary policy can be changed quickly. The RBA's Monetary Policy Board meets eight times a year and can alter the cash rate target at any of those meetings.",
       "It is run by the RBA, which is independent of the government. This means decisions can be made on economic grounds, without pressure from election timing.",
@@ -6117,6 +6268,7 @@ MADE_BANKS.eco = {
   },
   "eco-skilled-immigration": {
     "title": "Skilled immigration",
+    "summary": "How skilled migrants add to the labour force, and how they can fill skill gaps, lift the participation rate and raise productivity.",
     "card": [
       "Skilled immigration lets in migrants with skills the economy needs, such as nurses, engineers or electricians. It is an aggregate supply policy because it aims to raise the economy's productive capacity.",
       "Migrants add to the population and the labour force. A larger labour force means more workers are available to produce goods and services.",
@@ -6150,6 +6302,7 @@ MADE_BANKS.eco = {
   },
   "eco-environmental-energy-policy": {
     "title": "Market-based environmental policy",
+    "summary": "How emissions trading and a carbon price make firms count the cost of pollution, and what these policies aim to protect.",
     "card": [
       "Pollution is often a cost that firms do not pay. Market-based policies put a price on it, so firms must count it in their costs.",
       [
@@ -6189,6 +6342,7 @@ MADE_BANKS.eco = {
   },
   "eco-strengths-limits-supply-side": {
     "title": "Strengths and limits of supply-side policies",
+    "summary": "What supply-side policies aim to do, how they can let the economy grow faster without adding to inflation, and why time lags and up-front costs limit them.",
     "card": [
       "Supply-side policies aim to raise productive capacity, the most the economy can produce with its resources. They work on costs, skills, efficiency and investment.",
       [

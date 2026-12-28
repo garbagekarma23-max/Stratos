@@ -4,6 +4,7 @@
 MADE_BANKS.ecb = {
   "ecb-using-economic-indicators-as": {
     "title": "Using economic indicators as evidence",
+    "summary": "What the inflation and unemployment rates measure, and how to check that a figure matches a claim and comes from a source you can trust.",
     "card": [
       "An economic indicator is a figure that measures part of the economy. The inflation rate, for example, measures how fast prices rise.",
       "The unemployment rate is the share of people in the labour force, those working or looking for work, who have no job.",
@@ -37,6 +38,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-short-term-long-term": {
     "title": "Short-term and long-term effects",
+    "summary": "How the short-term and long-term effects of a decision can differ, as with a study loan, and how to judge them for each group.",
     "card": [
       "Short-term effects happen soon after a decision. Long-term effects show up months or years later. The two can be quite different.",
       "A decision can help now and cost later, or cost now and help later. A study loan lets a student start a course without paying fees upfront. It is repaid later, but a qualification may lead to higher pay.",
@@ -70,6 +72,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-spotting-bias-source": {
     "title": "Spotting bias in a source",
+    "summary": "What can make a source biased, how to check it against sources from makers with different interests, and how data gives more evidence than opinion or emotive words.",
     "card": [
       "A source is biased when it leans one way. This can happen because of who made it, who paid for it, or what the maker wants the reader to do.",
       "Ask who made the source and why. A group that gains from a result may show only the facts that support it.",
@@ -103,6 +106,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-recommending-course-action": {
     "title": "Recommending a course of action",
+    "summary": "What a recommendation is, how criteria such as fairness show why one option beats others, and how to set out what is given up and who may gain or lose.",
     "card": [
       "A recommendation is a clear choice of the best option from the ones being considered. It states the choice plainly.",
       "It explains why that option beats the others. To do this, it judges each option against criteria, such as cost, fairness or effect on the environment.",
@@ -136,6 +140,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-economic-indicator": {
     "title": "Economic indicators",
+    "summary": "What an economic indicator is, three common ones (the growth, unemployment and inflation rates), and who uses them to make decisions.",
     "card": [
       "An economic indicator is a statistic that shows how the economy is going. It turns a big, messy picture into a number that can be tracked.",
       "Common indicators include the growth rate, the unemployment rate and the inflation rate.",
@@ -169,6 +174,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-economic-growth-gdp": {
     "title": "Economic growth and GDP",
+    "summary": "What gross domestic product (GDP) counts, what economic growth is, and why growth is measured with real GDP.",
     "card": [
       ["GDP", "Gross domestic product is the value of all the goods and services made in a country in a year."],
       [
@@ -203,6 +209,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-unemployment-rate": {
     "title": "The unemployment rate",
+    "summary": "Who counts as unemployed and who is in the labour force, how to calculate the unemployment rate, and why a lower rate may not mean more jobs.",
     "card": [
       "The labour force is everyone aged 15 or over who has a job or is actively looking for one. People who are not working and not looking, such as full-time students and retirees, are outside it.",
       "A person is unemployed if they have no job, are looking for work and are available to start. Someone who works even a few hours a week is counted as employed.",
@@ -231,6 +238,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-inflation": {
     "title": "Inflation",
+    "summary": "What inflation is, how the consumer price index (CPI) measures it in Australia, and what it does to the amount each dollar buys.",
     "card": [
       "Inflation is a general rise in prices over time. It is about prices across the economy, not one item.",
       "In Australia, inflation is measured by the consumer price index (CPI). The CPI tracks the cost of a basket of goods and services that households buy.",
@@ -264,6 +272,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-material-non-material-living": {
     "title": "Material and non-material living standards",
+    "summary": "What material and non-material living standards include, and how one can rise while the other falls, as when a mining boom adds pollution.",
     "card": [
       [
         "Living standards",
@@ -306,6 +315,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-government-s-economic-objectives": {
     "title": "The government's economic objectives",
+    "summary": "The Australian Government's three economic objectives: total output that grows steadily, jobs for almost everyone who wants one, and prices that rise slowly and predictably.",
     "card": [
       "The Australian Government sets economic objectives: goals it tries to reach through its decisions. The main aim is to keep living standards rising over time.",
       [
@@ -343,6 +353,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-responding-indicators": {
     "title": "Responding to indicators",
+    "summary": "How the government watches economic indicators and matches its action to the one that has changed, such as funding training places when unemployment rises.",
     "card": [
       "An economic indicator is a measure that shows how the economy is doing. Examples are the unemployment rate, the inflation rate and the growth rate of GDP.",
       "The government watches these indicators. When one moves away from what it wants, it may act to move it back.",
@@ -376,6 +387,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-fiscal-policy": {
     "title": "Fiscal policy",
+    "summary": "What fiscal policy is, and how expansionary and contractionary policy use government spending and taxes to try to lift or slow the economy.",
     "card": [
       "Fiscal policy is the government's use of its spending and taxes to influence the economy. The Australian Government sets it, usually through the federal Budget.",
       [
@@ -415,6 +427,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-federal-budget": {
     "title": "The federal Budget",
+    "summary": "What the federal Budget sets out each year, where revenue comes from and what it is spent on, and how a deficit differs from a surplus.",
     "card": [
       "The federal Budget is a yearly plan. It sets out how much the Australian Government expects to spend and how much revenue it expects to collect over the coming year.",
       "Revenue is the money the government collects, mostly from taxes. Spending is what it pays out, such as on health, schools, roads and payments to people.",
@@ -443,6 +456,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-income-wealth": {
     "title": "Income and wealth",
+    "summary": "How income differs from wealth, how debts reduce wealth, and how a person can have a lot of one and little of the other.",
     "card": [
       [
         "Income",
@@ -482,6 +496,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-living-standards-differ": {
     "title": "Why living standards differ",
+    "summary": "How unemployment, low pay, illness and where people live can affect a household's living standards, and when a household may be in poverty.",
     "card": [
       "Living standards describe how well off people are, such as whether they can afford food, housing, health care and education. They differ between Australians.",
       "Unemployment and low pay cut the income a household has to spend. A household with little income may struggle to pay for basic needs.",
@@ -515,6 +530,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-progressive-taxation": {
     "title": "Progressive taxation",
+    "summary": "What a progressive tax is, how Australia's income tax bands work, and how this narrows the gap between high and low incomes.",
     "card": [
       "A tax rate is the share of income paid as tax. A progressive tax takes a larger share of income as income rises.",
       "Australia's income tax works this way. Income is split into bands, and each higher band is taxed at a higher rate.",
@@ -548,6 +564,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-transfer-payments": {
     "title": "Transfer payments",
+    "summary": "What transfer payments are, Australian examples such as the Age Pension, and how means testing aims to direct help to people who need it most.",
     "card": [
       "A transfer payment is money the government pays to people who need support. The person pays nothing back and does not provide a good or service in return.",
       "Examples in Australia are the Age Pension, Youth Allowance and JobSeeker Payment. Each is paid to people in a particular situation, such as older age, study or looking for work.",
@@ -581,6 +598,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-services-everyone": {
     "title": "Services for everyone",
+    "summary": "What Medicare and public schools provide, how they are paid for, and how they lift the living standards of families on low incomes.",
     "card": [
       "Some services are provided by governments so that everyone can use them, whatever their income. Two examples are health care and education.",
       [
@@ -620,6 +638,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-minor-major-decisions": {
     "title": "Minor and major decisions",
+    "summary": "How minor and major decisions differ in cost, how long they affect you and how easily they can be undone, and why major ones need planning.",
     "card": [
       [
         "Minor decision",
@@ -659,6 +678,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-influences-major-purchase": {
     "title": "What influences a major purchase",
+    "summary": "How price, finance, marketing, convenience, age, and ethical or environmental concerns can each influence what people buy.",
     "card": [
       "Many things shape what people decide to buy. Price is one: a person has a budget, so what they can afford limits their choices.",
       "The finance available matters too. Whether a person can borrow, and on what terms, can decide what they are able to buy.",
@@ -687,6 +707,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-cost-borrowing": {
     "title": "The cost of borrowing",
+    "summary": "How interest and fees add to what you repay on a loan, what to check before borrowing, and how a longer loan affects repayments and total interest.",
     "card": [
       "When you borrow money, you repay more than you borrowed. The extra is the cost of the loan.",
       [
@@ -726,6 +747,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-full-cost-car": {
     "title": "The full cost of a car",
+    "summary": "What the running costs of a car cover, from keeping it legal on the road to regular maintenance, and why depreciation, its fall in value, is a real cost.",
     "card": [
       "The price you pay for a car is only the start. Owning it brings running costs that continue for as long as you have it.",
       [
@@ -768,6 +790,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-buying-home": {
     "title": "Buying a home",
+    "summary": "What a deposit and a mortgage are, how interest adds up over a long loan, and the ongoing costs of owning a home.",
     "card": [
       [
         "Deposit",
@@ -807,6 +830,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-superannuation": {
     "title": "What superannuation is",
+    "summary": "What superannuation, or super, is, how a super fund invests it, and when people can usually take it out.",
     "card": [
       "Superannuation, or super, is money set aside during a person's working life. It is kept until retirement so they have an income when they stop work.",
       "The money is held by a super fund. The fund invests it, for example in shares and property, so it can grow over time.",
@@ -840,6 +864,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-superannuation-guarantee": {
     "title": "The superannuation guarantee",
+    "summary": "What employers must pay under the superannuation guarantee, how workers can add voluntary contributions, and how the Australian Taxation Office can make employers pay unpaid amounts, plus extra charges.",
     "card": [
       "The superannuation guarantee (SG) is a law that requires employers to pay a set share of each worker's wages into a super fund. The share is set by law and has risen over time.",
       "The employer pays this money on top of the wages. It is paid into the worker's super fund, not into their everyday bank account.",
@@ -873,6 +898,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-superannuation-investment-options": {
     "title": "Superannuation investment options",
+    "summary": "How conservative and growth options in a super fund differ in risk and return, and why younger and older workers often choose differently.",
     "card": [
       "A super fund invests members' money. Most funds let members choose between investment options, which range from safer to riskier.",
       [
@@ -912,6 +938,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-managing-your-superannuation": {
     "title": "Managing your superannuation",
+    "summary": "Why to compare the fees and returns of superannuation funds, how several accounts can mean extra fees, and who can help you find lost super.",
     "card": [
       [
         "Fees and returns",
@@ -954,6 +981,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-superannuation-age-pension": {
     "title": "Superannuation and the Age Pension",
+    "summary": "What the Age Pension is, why an ageing population pushes up its total cost, and how superannuation can ease that cost.",
     "card": [
       "The Age Pension is a regular payment from the Australian Government to older people who need support. It is paid for from taxes.",
       "People with more super have more of their own income in retirement. Fewer of them need the full Age Pension.",
@@ -987,6 +1015,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-productivity": {
     "title": "What productivity is",
+    "summary": "What productivity is, how it can rise, why more output alone does not prove it has, and how it can support higher wages and living standards.",
     "card": [
       "Productivity is how much is produced from the resources used. A common measure is labour productivity: output per hour worked.",
       "Productivity rises when the same resources make more output, or when fewer resources make the same output.",
@@ -1020,6 +1049,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-ways-raise-productivity": {
     "title": "Ways to raise productivity",
+    "summary": "How trained workers, new machines and software, research into faster ways to work, and just-in-time stock that arrives as needed can raise productivity.",
     "card": [
       ["Training", "gives workers more skill, so they work faster and make fewer errors."],
       ["Equipment and technology", "new machines and software can let each worker make more in the same time."],
@@ -1059,6 +1089,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-organisational-structures": {
     "title": "Organisational structures",
+    "summary": "What an organisational structure shows, and how vertical and flat structures differ in levels of managers, supervision, speed of decisions and workers' freedom.",
     "card": [
       "An organisational structure shows who reports to whom in a business. It sets out the levels of authority from the top down.",
       [
@@ -1098,6 +1129,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-managing-workforce": {
     "title": "Managing a workforce",
+    "summary": "Why businesses try to keep good workers, and how fair pay, flexible hours, paid parental leave, safety and chances to use initiative can help.",
     "card": [
       "Good workers are costly to replace. Hiring and training new staff takes time and money, so businesses try to keep the workers they have.",
       "Fair pay shows workers that their effort is valued. Flexible hours and paid parental leave help workers balance work with family and other duties.",
@@ -1131,6 +1163,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-first-nations-workforce-business": {
     "title": "First Nations workforce and business programs",
+    "summary": "How cross-cultural training, employment targets and chambers of commerce can help First Nations Australians find and keep work, or start and grow their own businesses.",
     "card": [
       "Some programs help First Nations Australians find and keep work. Others help them start and grow their own businesses.",
       [
@@ -1173,6 +1206,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-entrepreneurs-change": {
     "title": "Entrepreneurs and change",
+    "summary": "How new technology, changing wants and environmental concern can create needs, and how entrepreneurs respond, such as with solar panels or bricks made from recycled plastic.",
     "card": [
       "An entrepreneur is a person who spots an opportunity and takes a risk to start or grow a business. They may lose money if the idea fails.",
       "Conditions change over time. Examples are new technology, shifts in what people want, and concern about the environment. Each change can create a need that no business yet meets.",
@@ -1206,6 +1240,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-five-concepts-economics-business": {
     "title": "The five concepts of economics and business",
+    "summary": "The five concepts of economics and business: resource allocation and decision-making, the business environment, entrepreneurship, work and work futures, and consumer and financial literacy.",
     "card": [
       "The subject is built on five concepts, each a different way to look at an issue. One is resource allocation and decision-making: how people and businesses choose to use limited resources, such as money, time and materials.",
       [
@@ -1237,6 +1272,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-asking-inquiry-question": {
     "title": "Asking an inquiry question",
+    "summary": "What an inquiry question is, and how to tell whether one is open, focused and able to be answered with evidence such as prices or survey results.",
     "card": [
       "An inquiry question is the question you set out to answer when you research an economic or business issue. A good one guides what you look for.",
       [
@@ -1279,6 +1315,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-finding-organising-information": {
     "title": "Finding and organising information",
+    "summary": "Four common sources of information (government statistics, news reports, businesses and surveys), why to note who made each one and when, and why to sort facts under headings.",
     "card": [
       "Information for an economics or business inquiry can come from many places. Four common ones are government statistics, news reports, businesses and surveys.",
       "Each source is made by someone for a reason. Note who made it, so you can judge whether they might leave out or stress some facts.",
@@ -1312,6 +1349,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-cause-effect-economics": {
     "title": "Cause and effect in economics",
+    "summary": "What a cause and an effect are, how a drought can lead to a higher price for fruit, and why claiming a cause needs a reason that explains the link.",
     "card": [
       "A cause is a change that makes something else happen. An effect is the change that follows.",
       "A cause-and-effect relationship explains how one change leads to another. It links them in steps.",
@@ -1345,6 +1383,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-costs-benefits-decision": {
     "title": "Costs and benefits of a decision",
+    "summary": "What counts as a benefit or a cost of a choice, and how to compare choices by listing what each gives and takes, for you and for others.",
     "card": [
       "Every choice gives you something and takes something away. Before deciding, list what each choice gives and what it takes.",
       [
@@ -1384,6 +1423,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business": {
     "title": "What a business is",
+    "summary": "What a business does, how needs differ from wants, what profit is, and how workers earn money by helping a business run.",
     "card": [
       "A business makes and sells goods or services to customers. Customers are the people who buy from it.",
       "Businesses exist to meet people's needs and wants. Needs are things people must have, such as food. Wants are things people would like, such as a new game.",
@@ -1412,6 +1452,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-goods-services": {
     "title": "Goods and services",
+    "summary": "How goods differ from services, how one business such as a café can sell both, and a question to ask to tell them apart.",
     "card": [
       [
         "Goods",
@@ -1451,6 +1492,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-ways-businesses-reach-customers": {
     "title": "Ways businesses reach customers",
+    "summary": "How shopping centres, markets, small local stores, remote community stores and online shops each reach customers, from many shops under one roof to goods delivered to them.",
     "card": [
       "Businesses need ways to reach their customers. A shopping centre has many shops under one roof, so people can visit lots of businesses in one trip.",
       "A market is a place where many sellers set up stalls, often on certain days. A small local store is a single shop in a suburb or town that serves people living nearby, such as a corner shop.",
@@ -1474,6 +1516,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business-owned-by-first": {
     "title": "First Nations Australians in business",
+    "summary": "Businesses run by First Nations Australians in areas such as tourism, art, food and construction, and how many aim to create jobs and may also pass on culture.",
     "card": [
       "Many First Nations Australians run businesses. They work in areas such as tourism, art, food and construction.",
       "A tourism business may guide visitors on Country, meaning traditional lands and waters. A construction business may build homes or roads.",
@@ -1507,6 +1550,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-sole-traders": {
     "title": "Sole traders",
+    "summary": "What a sole trader is, who keeps the profit, who is responsible for the debts and who makes the decisions.",
     "card": [
       [
         "Sole trader",
@@ -1543,6 +1587,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-partnerships": {
     "title": "Partnerships",
+    "summary": "What a partnership is, what its owners share, from work and profits to debts the business cannot pay, and common examples such as firms of lawyers, doctors or accountants.",
     "card": [
       "A partnership is a business owned by two or more people. The owners are called partners.",
       "Partners share the work of running the business. They also share the profits.",
@@ -1576,6 +1621,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-companies": {
     "title": "Companies",
+    "summary": "What companies and shareholders are, how being legally separate from its owners limits what they can lose, and how a company can raise money by selling shares.",
     "card": [
       [
         "Company",
@@ -1612,6 +1658,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-franchises": {
     "title": "Franchises",
+    "summary": "How a franchise lets a business owner, the franchisee, pay to use the name, products and way of operating of another company, the franchisor, as in many fast food chains.",
     "card": [
       "A franchise is a way of running a business. The owner pays another company to use its name, products and way of operating.",
       ["Franchisor", "the company that owns the name and system and lets others use them."],
@@ -1645,6 +1692,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-cooperatives-not-profits": {
     "title": "Cooperatives and not-for-profits",
+    "summary": "What cooperatives and not-for-profits are, who benefits from each, and what a not-for-profit does with money left over after costs.",
     "card": [
       [
         "Cooperative",
@@ -1679,6 +1727,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-entrepreneur": {
     "title": "What an entrepreneur is",
+    "summary": "What an entrepreneur is, and how they notice needs people would pay to have met, risk money, time or effort, and organise equipment, materials and workers.",
     "card": [
       "An entrepreneur is a person who starts a new business, or grows one, in the hope of making a profit.",
       [
@@ -1716,6 +1765,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-qualities-entrepreneurs": {
     "title": "Qualities of entrepreneurs",
+    "summary": "Qualities of entrepreneurs: acting without being told, coming up with new ideas, risking time and money, keeping going when things get hard, and guiding others toward a shared vision.",
     "card": [
       [
         "Initiative",
@@ -1748,6 +1798,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-values-business-decisions": {
     "title": "Values in business decisions",
+    "summary": "What values are, and how valuing honesty, fairness and following the law can shape the way an entrepreneur treats customers and workers.",
     "card": [
       "Values are the beliefs a person thinks are important, such as honesty and fairness. An entrepreneur's values can shape the choices they make in their business.",
       [
@@ -1782,6 +1833,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-first-nations-entrepreneurs": {
     "title": "First Nations entrepreneurs",
+    "summary": "Who First Nations entrepreneurs are, and how running a business on Country links work to the community's land and people, as the Gumatj Aboriginal Corporation does in north-east Arnhem Land.",
     "card": [
       "First Nations entrepreneurs are Aboriginal and Torres Strait Islander people who start or grow businesses. Some work alone. Others run businesses through community-run companies.",
       "The Gumatj Aboriginal Corporation is a community-run company in north-east Arnhem Land, in the Northern Territory. It is owned and run by the Gumatj people.",
@@ -1815,6 +1867,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-makes-business-succeed": {
     "title": "What makes a business succeed",
+    "summary": "What successful businesses usually do well: sell something people will pay for, plan ahead, keep track of earnings and spending, treat customers well and change with new rivals or tastes.",
     "card": [
       "No single thing makes a business succeed. Successful businesses usually do several things well at the same time.",
       [
@@ -1857,6 +1910,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-people-work": {
     "title": "Why people work",
+    "summary": "What income pays for, and other reasons people may have for working, such as feeling that what they do matters, building teamwork skills, making friendships or caring for others.",
     "card": [
       "People work to earn income. Income is the money a person receives, and they use it to pay for what they need and want.",
       "Money is not the only reason. Many people work for a sense of purpose, which means feeling that what they do matters.",
@@ -1890,6 +1944,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-types-work": {
     "title": "Types of work",
+    "summary": "How full-time, part-time and casual jobs differ in their hours, and what counts as unpaid work, such as volunteering or caring for family.",
     "card": [
       [
         "Full-time",
@@ -1930,6 +1985,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-ways-earn-income": {
     "title": "Ways to earn an income",
+    "summary": "What wages, a salary, profit, dividends, rent and government payments are, and who receives each kind of income.",
     "card": [
       "Income is money a person receives. People can earn it in several ways, and many people use more than one.",
       [
@@ -1962,6 +2018,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-work-identity": {
     "title": "Work and identity",
+    "summary": "How work can be part of a person's identity and role in the community, how income affects standard of living, and what else shapes identity, such as family and culture.",
     "card": [
       "Identity is how a person sees themselves and what they think makes them who they are. Work can be part of this. A person may say \"I am a nurse\" or \"I am a farmer\" when they describe themselves.",
       "Work can also shape a person's role in the community. A teacher, a volunteer firefighter or a shop owner is often known and relied on by others for what they do.",
@@ -1995,6 +2052,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-rights-responsibilities": {
     "title": "Rights and responsibilities",
+    "summary": "How rights differ from responsibilities, and how consumers and businesses each have both, such as a business's right to be paid and its responsibility to describe products honestly.",
     "card": [
       [
         "Right",
@@ -2034,6 +2092,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-consumer-guarantees": {
     "title": "Consumer guarantees",
+    "summary": "The consumer guarantees in Australian Consumer Law about a product's safety, description and how long it lasts, and what you can ask for if it fails one.",
     "card": [
       "Australian Consumer Law gives buyers consumer guarantees: rules that apply automatically when you buy a product from a business. They cover problems with the product, not a change of mind.",
       "A product must be safe to use. It must also work as the seller or the packaging described it.",
@@ -2067,6 +2126,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-cooling-off-periods": {
     "title": "Cooling-off periods",
+    "summary": "What a cooling-off period is, how long it lasts for door-to-door sales, and how it aims to protect buyers from pressure.",
     "card": [
       "A cooling-off period is a set time after signing a contract in which the buyer can change their mind and cancel. The buyer does not need a reason.",
       "Not every purchase has one. Some sales have a cooling-off period, such as those made by a door-to-door seller. Buying something in a shop usually does not.",
@@ -2100,6 +2160,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business-responsibilities-consumers": {
     "title": "Business responsibilities to consumers",
+    "summary": "The duties a business has to its customers on product safety and honest information, and what happens when an unsafe product is recalled.",
     "card": [
       "A business has duties to the people who buy from it. Australian law sets many of these duties, and the government can act when a business breaks them.",
       ["Safety", "Products must meet safety standards, so they do not harm people when used as intended."],
@@ -2139,6 +2200,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-budgeting-before-you-buy": {
     "title": "Budgeting before you buy",
+    "summary": "How a budget compares income with spending, and how to work out how many weeks of saving you need to buy something costly.",
     "card": [
       "A budget is a plan that compares the money coming in (income) with the money going out (spending).",
       "Income can be pocket money, wages or gifts. Spending can be things you need, such as bus fares, and things you want, such as games.",
@@ -2167,6 +2229,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-relevant-reliable-sources": {
     "title": "Relevant and reliable sources",
+    "summary": "What makes a source relevant to your question, what makes it reliable, and how a source can be one without the other.",
     "card": [
       [
         "Relevant",
@@ -2206,6 +2269,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-finding-trends-economic-data": {
     "title": "Finding trends in economic data",
+    "summary": "What a trend is, how to find one in data over several years, and how one year can dip without cancelling an overall rise.",
     "card": [
       "A trend is the general direction data moves over time. It can be rising, falling or steady.",
       "Look at the first and last points in a period, then check the points in between. A line graph helps you see the overall direction.",
@@ -2274,6 +2338,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-costs-benefits-different-groups": {
     "title": "Costs and benefits for different groups",
+    "summary": "How one decision can affect consumers, workers, businesses and government in different ways, such as a council letting a large supermarket open in a town.",
     "card": [
       "One decision can affect different groups in different ways. A group can gain from it while another group loses.",
       "Four groups to look at are consumers (people who buy), workers (people who are employed), businesses (owners and sellers) and government.",
@@ -2307,6 +2372,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-using-economic-terms-explanations": {
     "title": "Using economic terms in explanations",
+    "summary": "How to build an economic explanation from a claim, a reason and evidence, and what the terms demand and opportunity cost mean.",
     "card": [
       "An economic explanation says what happened and why. It makes a claim, gives a reason, and backs it up.",
       [
@@ -2349,6 +2415,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-market": {
     "title": "What a market is",
+    "summary": "What a market is, how it can be a place, a website or the share market, and a question to ask to tell whether something is one.",
     "card": [
       "A market is any place or way that buyers and sellers come together to trade goods or services.",
       "Some markets are in one place, such as a weekend farmers market. Others are online, such as a website that sells second-hand clothes.",
@@ -2382,6 +2449,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-sectors-economy": {
     "title": "Sectors of the economy",
+    "summary": "What households, businesses, the financial sector and government each do in the economy, and why banks are grouped as their own sector.",
     "card": [
       [
         "Households",
@@ -2414,6 +2482,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-circular-flow-income": {
     "title": "The circular flow of income",
+    "summary": "How money flows in a circle between households and businesses, through labour, wages and spending on goods and services.",
     "card": [
       "Households own labour, which is the work people do. They sell their labour to businesses.",
       "Businesses pay households income, such as wages, for that work.",
@@ -2447,6 +2516,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-markets-answer-economic-questions": {
     "title": "How markets answer the economic questions",
+    "summary": "The three questions every economy must answer (what to produce, how, and who gets it), and how prices, profits and costs guide the answers in a market economy.",
     "card": [
       "Every economy must decide what to produce, how to produce it and who gets it. This is because resources are limited and wants are not.",
       "In a market economy, buyers and sellers trading freely make these decisions. No single person or group plans the whole thing.",
@@ -2481,6 +2551,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-demand": {
     "title": "Demand",
+    "summary": "What demand is, why people usually buy less as the price rises, and how demand schedules and demand curves show it.",
     "card": [
       "Demand is how much of a product buyers want and can afford at each price. Wanting something is not enough. A buyer must also be able to pay for it.",
       "As the price of a product rises, people usually buy less of it. As the price falls, they usually buy more.",
@@ -2533,6 +2604,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-supply": {
     "title": "Supply",
+    "summary": "What supply is, and why sellers usually offer more of a product as its price rises and less as it falls.",
     "card": [
       "Supply is how much of a product sellers will offer for sale at each price.",
       "As the price rises, sellers usually offer more. A higher price means more money for each item sold.",
@@ -2582,6 +2654,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-equilibrium-price": {
     "title": "The equilibrium price",
+    "summary": "What the equilibrium price is, and how a shortage or a surplus moves the price until buyers want exactly what sellers offer.",
     "card": [
       "The equilibrium price is the price where the amount buyers want equals the amount sellers offer. At this price, buyers want to buy exactly what sellers want to sell.",
       [
@@ -2651,6 +2724,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-changes-price": {
     "title": "What changes a price",
+    "summary": "What can make a price rise or fall, such as more buyers wanting a product, sellers offering less, higher costs for materials or wages, or many sellers competing.",
     "card": [
       "A price can change when demand changes. If more buyers want a product, its price tends to rise. If fewer want it, the price tends to fall.",
       "A price can change when supply changes. If sellers offer less of a product, its price tends to rise. If they offer more, it tends to fall.",
@@ -2724,6 +2798,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-prices-direct-resources": {
     "title": "Prices direct resources",
+    "summary": "What resources are, such as workers, land, machinery and materials, and how prices act as signals that guide them towards products buyers are willing to pay more for.",
     "card": [
       "Resources are what businesses use to make products, such as workers, land, machinery and materials.",
       "When the price of a product rises, making it becomes more profitable. A business can earn more from each item it sells.",
@@ -2757,6 +2832,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-gaps-niches-market": {
     "title": "Gaps and niches in the market",
+    "summary": "What gaps and niches in a market are, why they can be left for small businesses, and how businesses find them.",
     "card": [
       [
         "Gap",
@@ -2796,6 +2872,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-innovation": {
     "title": "Innovation",
+    "summary": "What innovation is, how product innovation differs from process innovation, and how an innovation can open a new market.",
     "card": [
       "Innovation is a new or better product, or a new or better way of working. It can be a brand new idea or an improvement on something that already exists.",
       [
@@ -2835,6 +2912,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-technology-new-business-models": {
     "title": "Technology and new business models",
+    "summary": "What a business model is, and how ride sharing, online shops and food delivery use apps or the internet to earn money.",
     "card": [
       "A business model is the way a business earns money. Apps can create new models, but an app used just for a side task, such as staff rosters, leaves the model the same.",
       [
@@ -2877,6 +2955,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-technology-jobs": {
     "title": "Technology and jobs",
+    "summary": "How new technology can shrink jobs such as checkout work, the jobs it creates in designing, building, running and fixing it, and how the two often need different skills.",
     "card": [
       "New technology can do some tasks faster or more cheaply than people. Some jobs shrink or disappear as a result, such as checkout work when self-serve machines are used.",
       "Technology also creates new jobs. People are needed to design, build, run and fix it, in areas such as software and data.",
@@ -2910,6 +2989,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-casual-gig-work": {
     "title": "Casual and gig work",
+    "summary": "What casual work, casual loading and gig work are, how these workers are paid, and how flexible work can come with uncertain income.",
     "card": [
       [
         "Casual work",
@@ -2952,6 +3032,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-outsourcing-offshoring": {
     "title": "Outsourcing and offshoring",
+    "summary": "How outsourcing differs from offshoring, how businesses may use either to cut costs, and how Australian workers can lose jobs, though new ones may appear elsewhere.",
     "card": [
       [
         "Outsourcing",
@@ -2991,6 +3072,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-changing-workforce": {
     "title": "A changing workforce",
+    "summary": "How Australia's workforce is changing: many people retiring later, more women in paid work, new laws on pay, safety and fair treatment, and some businesses taking social and environmental responsibility.",
     "card": [
       "Australia's population is getting older. More workers are in older age groups, and many people work for longer before they retire.",
       "More women are now in paid work than in the past. This has changed who is in the workforce and the kinds of jobs they do.",
@@ -3024,6 +3106,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-first-nations-partnerships-cooperatives": {
     "title": "First Nations partnerships and cooperatives",
+    "summary": "What partnerships and cooperatives are, and how sharing land, equipment, skills and money can help a small First Nations business do more, and a group take on larger orders.",
     "card": [
       [
         "Partnership",
@@ -3063,6 +3146,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-cultural-tourism": {
     "title": "Cultural tourism",
+    "summary": "What First Nations-run cultural tourism is, what visitors might do, and how the community sets the terms for what is shared, photographed or kept private.",
     "card": [
       "Cultural tourism is travel to learn about a people's culture. First Nations-run cultural tourism is owned or led by First Nations people, who guide the visit.",
       "Visitors might join a walk on Country, an art session or a night of storytelling. Country means the land, waters and living things a First Nations group belongs to.",
@@ -3096,6 +3180,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-bush-foods-products-from": {
     "title": "Bush foods and products from Country",
+    "summary": "How some First Nations businesses make products from native plants using knowledge First Nations peoples have held for thousands of years, and how a business may protect its use.",
     "card": [
       "Some First Nations businesses make food, skin care and medicines from native plants. Examples are products made with finger lime, Kakadu plum or wattleseed.",
       "These businesses draw on knowledge about plants that First Nations peoples have held for thousands of years. Elders have passed this knowledge on over many generations.",
@@ -3129,6 +3214,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-barriers-markets": {
     "title": "Barriers to markets",
+    "summary": "How transport costs and limited finance can make it harder for remote First Nations businesses to sell, and how governments and large firms can buy from them through Supply Nation.",
     "card": [
       "A barrier to a market is anything that makes it harder for a business to sell its goods or services there. Remote First Nations businesses can face several.",
       [
@@ -3171,6 +3257,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-governments-collect-tax": {
     "title": "Why governments collect tax",
+    "summary": "What tax is, and what governments in Australia use it to pay for, from hospitals, schools, roads and defence to support payments.",
     "card": [
       "Tax is money that people and businesses must pay to the government. Governments in Australia collect it from many sources.",
       "Governments use tax to pay for services that many people share, such as hospitals, schools, roads and defence.",
@@ -3204,6 +3291,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-income-tax": {
     "title": "Income tax",
+    "summary": "What income tax is, and how the tax-free threshold and tax brackets decide the rate paid on each part of a person's income.",
     "card": [
       "Income tax is a tax taken from the money people earn, such as wages and salaries.",
       [
@@ -3243,6 +3331,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-young-people-tax": {
     "title": "Young people and tax",
+    "summary": "What a young worker needs to know about tax: the tax file number, tax taken from each pay, the yearly tax return and a possible refund.",
     "card": [
       "A young person who starts a job needs a tax file number (TFN). It is a personal number that the tax office uses to keep track of their tax.",
       "When they start the job, the worker gives their TFN to their employer. The employer then takes tax out of each pay and sends it to the government.",
@@ -3276,6 +3365,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-goods-services-tax": {
     "title": "The goods and services tax",
+    "summary": "How the 10 per cent goods and services tax (GST) is worked out and collected, what is left out of it, and where the money goes.",
     "card": [
       "The goods and services tax (GST) is a tax of 10 per cent added to the price of most goods and services. The seller collects it from the buyer and passes it on to the government.",
       "If an item costs $50 before tax, GST adds $5, so the buyer pays $55. To find the GST, divide the price before tax by 10.",
@@ -3304,6 +3394,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-excise-import-duties": {
     "title": "Excise and import duties",
+    "summary": "What excise and import duty are, which goods each one applies to, and how higher prices can lead some people to buy less.",
     "card": [
       [
         "Excise",
@@ -3343,6 +3434,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-short-long-term-financial": {
     "title": "Short and long-term financial goals",
+    "summary": "How to sort financial goals into short-term and long-term by the time they take, and what a savings plan is.",
     "card": [
       [
         "Short-term goal",
@@ -3379,6 +3471,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-making-personal-budget": {
     "title": "Making a personal budget",
+    "summary": "How to make a budget from your income, fixed costs and changing costs, and what to do if it shows a shortfall.",
     "card": [
       "A budget is a plan that lists the money you expect to receive (income) and the money you expect to spend (expenses) over a period, such as a month.",
       ["Fixed costs", "expenses that stay the same each time, such as a phone plan or a gym fee."],
@@ -3412,6 +3505,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-saving-interest": {
     "title": "Saving and interest",
+    "summary": "Why banks pay interest on savings, what changes how much you earn, and how simple interest differs from compound interest.",
     "card": [
       "Interest is money a bank pays you for keeping your money in a savings account. The bank pays it because it can use your deposit to lend to others.",
       "Interest is worked out as a percentage of your balance, called the interest rate. A higher rate or a bigger balance means more interest.",
@@ -3477,6 +3571,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business-financial-records": {
     "title": "Business financial records",
+    "summary": "What an income statement, a balance sheet and a cash flow statement each show, and how a business making a profit can still run short of cash.",
     "card": [
       [
         "Income statement",
@@ -3503,6 +3598,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business-plans-borrowing": {
     "title": "Business plans and borrowing",
+    "summary": "What a business plan sets out, and how lenders such as banks use it to judge whether a business is likely to repay a loan.",
     "card": [
       "A business plan sets out a business's goals and how it will reach them. It can cover the product, customers, costs and expected income.",
       "Many businesses need to borrow money to start or to grow. Lenders, such as banks, are the ones who lend it.",
@@ -3536,6 +3632,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-percentage-change": {
     "title": "Percentage change",
+    "summary": "How to work out percentage change with a formula, what a positive or negative answer means, and which value to divide by.",
     "card": [
       "Percentage change shows how much a value grew or fell compared with where it started. It lets you compare changes between things of different sizes.",
       "Formula: percentage change = (new value - old value) ÷ old value × 100.",
@@ -3564,6 +3661,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-predicting-consumer-financial-impacts": {
     "title": "Predicting consumer and financial impacts",
+    "summary": "How to use a trend, such as rising interest rates, to predict who is likely to be affected and how, and what can change the outcome.",
     "card": [
       "A trend is a pattern of change over time, such as prices or interest rates rising for several months.",
       "To predict effects, find the likely cause of the trend. Then ask who is affected and how.",
@@ -3597,6 +3695,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-deciding-with-criteria": {
     "title": "Deciding with criteria",
+    "summary": "How to choose between options by scoring each one against criteria such as cost, risk and fairness, and how extra weight can change the result.",
     "card": [
       "Criteria are the things that matter when you choose, such as cost, risk and fairness. Choose them before you look at the options.",
       "Score each option against each criterion, for example from 1 (poor) to 5 (very good).",
@@ -3630,6 +3729,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-building-argument-with-evidence": {
     "title": "Building an argument with evidence",
+    "summary": "What it means to take a position, how reasons and evidence back it up, why to name your sources, and how a strong argument answers the main view against it.",
     "card": [
       [
         "Position",
@@ -3675,6 +3775,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-financial-institutions": {
     "title": "Financial institutions",
+    "summary": "What banks, credit unions and building societies do, from keeping deposits safe and making card and bill payments to lending for a home, a car or a new shop.",
     "card": [
       "Financial institutions are organisations that look after money for people and businesses. Banks, credit unions and building societies are three common kinds in Australia.",
       "They take deposits and keep the money safe. People can then take it out when they need it.",
@@ -3708,6 +3809,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-banks-lend-savings": {
     "title": "How banks lend savings",
+    "summary": "How a bank pools savers' deposits, lends part of them to borrowers, and makes a profit from the interest it charges and pays.",
     "card": [
       "A bank collects deposits from many savers and pools them into one large amount of money. Savers can still take out their money when they need it.",
       "The bank lends part of this pool to borrowers, such as a family buying a home or a business buying equipment.",
@@ -3744,6 +3846,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-shapes-financial-sector": {
     "title": "What shapes the financial sector",
+    "summary": "How easing government rules (deregulation) can let new firms enter, how new technology lets customers use services at any time, and how confidence can change borrowing, spending and saving.",
     "card": [
       [
         "Deregulation",
@@ -3781,6 +3884,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-finance-global-business": {
     "title": "Finance for global business",
+    "summary": "How banks help businesses trade overseas by swapping currencies, sending payments and lending for stock, and how insurers cover goods lost or damaged on the way to a buyer.",
     "card": [
       [
         "Changing currencies",
@@ -3820,6 +3924,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-ways-invest": {
     "title": "Ways to invest",
+    "summary": "What investing is, and how shares, term deposits, managed funds, property and superannuation each work.",
     "card": [
       "To invest is to put money into something now, hoping it will give you more money or value in the future. Income can come as payments, or as a rise in the value of what you own.",
       "A share is a small part of ownership in a company. Owners may get a payment from its profit, and the share price can rise or fall. A term deposit is money lent to a bank for a set time at an agreed interest rate.",
@@ -3853,6 +3958,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-risk-return": {
     "title": "Risk and return",
+    "summary": "What risk and return mean, how shares compare with term deposits, and how spreading money across different investments can reduce the harm if one does badly.",
     "card": [
       "Return is what an investment earns, such as interest, payments or a rise in value. Risk is the chance you earn less than you hoped, or lose some of your money.",
       "Investments that can earn more usually carry more risk. Shares can rise a lot in value, but their price can also fall, so you might get back less than you put in.",
@@ -3886,6 +3992,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-good-debt-bad-debt": {
     "title": "Good debt and bad debt",
+    "summary": "How good debt and bad debt differ in what the money pays for, and how even a good debt can cause trouble if a person cannot afford the repayments.",
     "card": [
       "Debt is money you borrow and must pay back, usually with interest. Interest is the extra amount the lender charges for the loan.",
       [
@@ -3925,6 +4032,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-managing-debt": {
     "title": "Managing debt",
+    "summary": "What debt and interest are, how to check a loan is affordable, why extra money should go to the highest-interest debt, and how savings can help you avoid borrowing again.",
     "card": [
       "Debt is money you borrow and must pay back, usually with interest. Interest is the extra amount the lender charges for the loan.",
       [
@@ -3967,6 +4075,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-interdependent-economy": {
     "title": "An interdependent economy",
+    "summary": "How consumers, businesses, the financial sector and government rely on each other, and how a rise in loan interest rates can affect businesses and workers.",
     "card": [
       "An economy has four main groups: consumers, businesses, the financial sector (such as banks) and government. Each one relies on the others.",
       "Consumers earn income by working for businesses and spend it on what businesses sell. Businesses need that spending to pay wages and stay open.",
@@ -4000,6 +4109,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-globalisation": {
     "title": "Globalisation",
+    "summary": "What globalisation is, and how countries link when phones are sold across borders, money is invested overseas, people move to work or study, and ideas spread through apps.",
     "card": [
       "Globalisation is the growing links between countries. Trade is one link: goods and services bought and sold across borders, such as phones made in one country and sold in another.",
       [
@@ -4042,6 +4152,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-global-supply-chains": {
     "title": "Global supply chains",
+    "summary": "What transnational corporations and global supply chains are, why firms spread production across countries, and how events far away can disrupt a chain.",
     "card": [
       "A transnational corporation is a business that operates in many countries. Many of them design, make and sell their products in different places.",
       "A global supply chain is the series of steps, across many countries, that turns materials into a product in a shop. A phone may have its design in one country, its parts in a second and its assembly in a third.",
@@ -4075,6 +4186,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-one-economy-affects-another": {
     "title": "How one economy affects another",
+    "summary": "How a slowdown in one economy can spread to others, from less spending on imports to lost sales, production and jobs in the countries that export to it.",
     "card": [
       "Countries trade by selling exports to other countries and buying imports from them. One country's imports are another country's exports.",
       "When an economy slows, people earn less or worry about their jobs. They spend less, including on imported goods.",
@@ -4108,6 +4220,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-countries-trade": {
     "title": "Why countries trade",
+    "summary": "How differences in land, climate and workers' skills lead countries to trade: selling what they have spare, and buying what they cannot make or others make better or more cheaply.",
     "card": [
       "No country has every resource or skill it needs. Resources include land, minerals, water, climate and workers' skills.",
       "Countries have different resources and skills. One may have plenty of farmland, while another has little farmland but many skilled workers.",
@@ -4141,6 +4254,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-specialisation-benefits-trade": {
     "title": "Specialisation and the benefits of trade",
+    "summary": "What specialisation is, how trade makes it possible, and the benefits it can bring: higher production and incomes, wider choice, and ties between countries.",
     "card": [
       "Specialisation is when a country puts its resources into making the goods and services it does best. It then makes a lot of them.",
       "Trade lets a country do this. It can sell what it makes in large amounts and buy the other things it needs from other countries.",
@@ -4174,6 +4288,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-exports-imports": {
     "title": "Exports and imports",
+    "summary": "What exports and imports are, which way the money moves, and how services such as hotel stays and streaming subscriptions count too.",
     "card": [
       ["Export", "a good or service sold to buyers in another country. The money comes into the seller's country."],
       [
@@ -4205,6 +4320,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-composition-direction-trade": {
     "title": "Composition and direction of trade",
+    "summary": "The difference between the composition and the direction of a country's trade, and how one can change without the other.",
     "card": [
       ["Composition", "the mix of goods and services a country buys and sells, such as wine, machinery or tourism."],
       [
@@ -4241,6 +4357,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-australia-s-trade-with": {
     "title": "Australia's trade with Asia",
+    "summary": "What Australia sells to Asia, including minerals, energy and education, and four major partners: China, Japan, South Korea and India.",
     "card": [
       "Asia is the region that buys most of Australia's exports. This makes Asia Australia's most important group of trading partners.",
       "Many of the exports are minerals and energy, such as iron ore, coal and gas. These are used in Asian factories, power stations and steel making.",
@@ -4274,6 +4391,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-australia-s-trade-has": {
     "title": "How Australia's trade has changed",
+    "summary": "How Australia's main trading partner changed from Britain in the 1950s to Japan and then China, and how its leading exports moved from farm products to minerals and energy.",
     "card": [
       "In the 1950s, Britain was Australia's main trading partner. Wool and wheat led Australia's exports.",
       "Later, Japan took over as the main partner. It bought large amounts of Australian minerals and energy, such as iron ore and coal.",
@@ -4307,6 +4425,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-competitive-advantage": {
     "title": "What competitive advantage is",
+    "summary": "What rivals and competitive advantage are, how an advantage can be seen or behind the scenes, and how it can help a business earn more profit.",
     "card": [
       "Rivals are businesses that sell similar goods or services to the same customers. Customers choose between them.",
       "A competitive advantage is something a business has that makes customers choose it over its rivals.",
@@ -4340,6 +4459,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-lower-costs": {
     "title": "Lower costs",
+    "summary": "How research, efficient methods, local resources and outsourcing can help a business produce more cheaply than its rivals.",
     "card": [
       "A business can compete by producing more cheaply than its rivals. It can then charge a lower price, or keep its price and earn more profit on each sale.",
       "Research can find cheaper materials or a better way to make a product. Efficient methods make more with the same inputs, such as by wasting fewer materials.",
@@ -4368,6 +4488,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-differentiation": {
     "title": "Differentiation",
+    "summary": "What differentiation is, how quality, design, customer service or a strong brand can make a business stand out, and how advertising and social media make it known.",
     "card": [
       "Differentiation means a business makes its product or service different from its rivals' in a way customers want. It is one way to gain a competitive advantage.",
       "A business can stand out through better quality, a distinctive design, better customer service or a strong brand. A brand is the name, logo and reputation that customers link to a business.",
@@ -4401,6 +4522,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-working-with-others-compete": {
     "title": "Working with others to compete",
+    "summary": "How a business can compete by sharing promotion with its industry, getting government help to export, and training skilled staff.",
     "card": [
       "A business does not have to build its competitive advantage alone. It can work with other businesses in its industry, with government, and with training providers.",
       [
@@ -4443,6 +4565,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-first-nations-cultural-intellectual": {
     "title": "First Nations cultural and intellectual property",
+    "summary": "How copyright and licensing let owners of First Nations works control copying and use, and what copyright does not protect: traditional styles, stories or knowledge shared by a community.",
     "card": [
       "First Nations art, designs and stories are part of living cultures. Many First Nations businesses sell products based on them, such as paintings, fabric and books.",
       [
@@ -4477,6 +4600,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-scams-identity-theft": {
     "title": "Scams and identity theft",
+    "summary": "What scams and identity theft are, how one can lead to the other, and the warning signs of a scam message.",
     "card": [
       [
         "Scam",
@@ -4516,6 +4640,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-managing-financial-risk": {
     "title": "Managing financial risk",
+    "summary": "What financial risk is, how goals help planning, how savings and insurance cover surprise costs and large losses, and how to check who is asking before paying or sharing details.",
     "card": [
       "Financial risk is the chance of losing money or not reaching a money goal. People cannot remove it, but they can reduce it.",
       [
@@ -4558,6 +4683,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-consumer-rewards": {
     "title": "Consumer rewards",
+    "summary": "What loyalty programs, interest and investment returns give consumers, how investment returns compare with interest, and how loyalty programs collect data and can encourage you to spend more.",
     "card": [
       [
         "Loyalty program",
@@ -4597,6 +4723,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-ethical-consumer-decisions": {
     "title": "Ethical consumer decisions",
+    "summary": "The effects on people and the environment that an ethical consumer decision weighs, and the trade-offs it often brings, such as a higher price or fewer choices.",
     "card": [
       "An ethical consumer decision weighs the effects of a purchase on other people and the environment, not only price and quality.",
       "Effects on people can include how workers are treated and paid, and whether children were used as labour to make the product.",
@@ -4630,6 +4757,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-corporate-social-responsibility": {
     "title": "Corporate social responsibility",
+    "summary": "What corporate social responsibility (CSR) means, how it differs from only obeying the law, and how it can cost money in the short term but may improve a business's reputation.",
     "card": [
       "Corporate social responsibility (CSR) means a business acts for the good of workers, communities and the environment, not only for profit. It goes beyond what the law requires.",
       "Obeying the law is the minimum. A business that only does what the law demands is not showing CSR.",
@@ -4663,6 +4791,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-needs-wants-vic": {
     "title": "Needs and wants",
+    "summary": "The difference between a need and a want, a question for sorting items into each, and how the same type of item, such as a coat, can be either.",
     "card": [
       ["Needs", "Things people must have to survive, such as food, water, clothing and shelter."],
       ["Wants", "Things people would like to have but can live without, such as a games console or a holiday."],
@@ -4696,6 +4825,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-economic-resources": {
     "title": "Economic resources",
+    "summary": "What goods and services are, and the three types of economic resources used to make them: natural, human and capital.",
     "card": [
       "Goods are things you can touch, such as bread or a bike. Services are things done for you, such as a haircut. Both are made using economic resources.",
       ["Natural", "things that come from nature, such as land, water and minerals."],
@@ -4729,6 +4859,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-basic-economic-problem": {
     "title": "The basic economic problem",
+    "summary": "What scarcity is, how it combines with wants that have no end to make the basic economic problem, and who has to make choices because of it.",
     "card": [
       "People's wants have no end. When one want is met, new ones soon appear.",
       "Resources are limited. There is only so much land, labour and equipment to make goods and services. This shortage is called scarcity.",
@@ -4762,6 +4893,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-three-economic-questions-vic": {
     "title": "The three economic questions",
+    "summary": "Why every society must answer three economic questions, and what each asks about the goods made, the resources and methods used, and how goods are shared.",
     "card": [
       "Resources are scarce, so every society must answer three questions about how to use them.",
       ["What to produce", "which goods and services to make, and how much of each."],
@@ -4785,6 +4917,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-opportunity-cost-vic": {
     "title": "Opportunity cost",
+    "summary": "What the opportunity cost of a choice is, how to find it in an example about spending a Saturday, and how it can be time or resources, not only money.",
     "card": [
       "Because resources are limited, choosing one thing means not choosing others. Every choice has something given up.",
       "The opportunity cost of a choice is the next best option you give up. It is only one thing, not a list of everything you missed out on.",
@@ -4813,6 +4946,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-weighing-costs-benefits": {
     "title": "Weighing costs and benefits",
+    "summary": "What counts as a benefit and a cost, including opportunity cost, and how to use net benefit to compare options and make a choice.",
     "card": [
       ["Benefits", "what an option gives you, such as money, enjoyment or something useful."],
       [
@@ -4849,6 +4983,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-incentives": {
     "title": "Incentives",
+    "summary": "What incentives and disincentives are, how they can change what people decide, and how one thing, such as a tax on cigarettes, can be both.",
     "card": [
       [
         "Incentive",
@@ -4888,6 +5023,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-demand-vic": {
     "title": "Demand",
+    "summary": "What demand is, two reasons buyers usually buy less when prices rise, and how a demand schedule and a demand curve show how much buyers want at each price.",
     "card": [
       "Demand is how much of a product buyers want and can afford at each price. Wanting something is not enough. A buyer must also be able to pay for it.",
       "As the price of a product rises, people usually buy less of it. As the price falls, they usually buy more.",
@@ -4940,6 +5076,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-supply-vic": {
     "title": "Supply",
+    "summary": "What supply is, and why sellers usually offer more of a product when its price rises and less when its price falls.",
     "card": [
       "Supply is how much of a product sellers will offer for sale at each price.",
       "As the price rises, sellers usually offer more. A higher price means more money for each item sold.",
@@ -4989,6 +5126,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-equilibrium-price-vic": {
     "title": "Equilibrium price",
+    "summary": "What equilibrium price and equilibrium quantity are, how to find them on a graph of demand and supply, and how market prices tend to move towards equilibrium.",
     "card": [
       "Buyers want a certain amount at each price. Sellers offer a certain amount at each price. The two amounts only match at one price.",
       "That price is the equilibrium price. At it, the amount buyers want equals the amount sellers offer. The amount traded is the equilibrium quantity.",
@@ -5036,6 +5174,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-shortages-surpluses": {
     "title": "Shortages and surpluses",
+    "summary": "What causes a shortage or a surplus in a market, and how each one tends to push the price back towards equilibrium.",
     "card": [
       ["Shortage", "When the price is below equilibrium, buyers want more than sellers offer. Some buyers miss out."],
       ["Surplus", "When the price is above equilibrium, sellers offer more than buyers want. Unsold stock builds up."],
@@ -5085,6 +5224,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-price-mechanism-vic": {
     "title": "The price mechanism",
+    "summary": "How the price mechanism steers scarce resources, and what rising and falling prices signal to businesses and buyers.",
     "card": [
       "Resources such as land, workers and materials are scarce. They cannot make everything people want, so they must be steered to where they are most wanted.",
       "The price mechanism does this steering through prices. A price is a signal that tells buyers and sellers what to do.",
@@ -5124,6 +5264,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-consumer-sovereignty": {
     "title": "Consumer sovereignty",
+    "summary": "What consumer sovereignty is, and how buying or not buying a product in a free market can change what businesses make.",
     "card": [
       "Consumer sovereignty means consumers have the power to decide what is produced. They do this through what they choose to buy and what they leave on the shelf.",
       "When many people buy a product, sales rise. Businesses see this and may make more of it, or make similar products.",
@@ -5157,6 +5298,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-purposes-business": {
     "title": "The purposes of business",
+    "summary": "What a business is and its two main purposes, providing goods and services and making a profit, plus the extra aim of social enterprises.",
     "card": [
       "A business is an organisation that makes or sells goods and services to customers, such as shoes or haircuts.",
       "One purpose of a business is to provide the goods and services that people want. If nobody wants what it sells, a business will struggle to carry on.",
@@ -5190,6 +5332,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business-goals": {
     "title": "Business goals",
+    "summary": "What business goals are for, and what five of them mean: making a profit, growth, market share, serving customers well and acting sustainably.",
     "card": [
       "A goal is something a business sets out to achieve. Goals give owners and workers a clear target, and a business can have several at once.",
       "Making a profit means earning more from sales than the business spends on costs. Growth means getting bigger, such as selling more or opening new shops.",
@@ -5213,6 +5356,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business-ownership-structures": {
     "title": "Business ownership structures",
+    "summary": "Who owns a sole trader, a partnership and a company, which one is a separate legal entity, and what sole traders and partners can lose if their business fails.",
     "card": [
       [
         "Sole trader",
@@ -5252,6 +5396,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-goods-services-businesses": {
     "title": "Goods and services businesses",
+    "summary": "How businesses are grouped by what they sell, goods or services, and by industry: primary, secondary and tertiary.",
     "card": [
       [
         "Goods",
@@ -5291,6 +5436,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-target-markets": {
     "title": "Target markets",
+    "summary": "What a target market is, four ways to describe one, and how knowing it helps a business decide what to sell, what to charge and how to tell people.",
     "card": [
       "A target market is the group of customers a business aims to sell to. A business cannot suit everyone, so it picks the people most likely to buy.",
       "A target market can be described by age, income, location and interests. For example, a skate shop might aim at teenagers who live near a skate park.",
@@ -5324,6 +5470,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-spotting-market-opportunity": {
     "title": "Spotting a market opportunity",
+    "summary": "What a market opportunity is, and how market research, new technology and changes in lifestyle can each show or create one.",
     "card": [
       "A market opportunity is an unmet need or a gap in what is on offer. A business that can fill it has a chance to gain customers.",
       [
@@ -5366,6 +5513,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-entrepreneur-does": {
     "title": "What an entrepreneur does",
+    "summary": "What an entrepreneur is, and what spotting an opportunity, taking a risk and organising resources each involve when starting or growing a business.",
     "card": [
       "An entrepreneur starts a new business, or grows one, in the hope of making a profit. They bring resources together to make something new or better.",
       [
@@ -5408,6 +5556,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-entrepreneurship-business-success": {
     "title": "Entrepreneurship and business success",
+    "summary": "How creativity helps a business offer something people want, why persistence matters when customers take time to win, and what taking risks and learning from failure involve.",
     "card": [
       "Many entrepreneurs start with a good idea. Some traits can help them turn that idea into a business that lasts.",
       [
@@ -5445,6 +5594,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-innovation-vic": {
     "title": "Innovation",
+    "summary": "What innovation is, the difference between product and process innovation, how it can help a business, and what does not count as innovation.",
     "card": [
       "Innovation is a new or better product, or a new or better way of working. It can be a brand new idea or an improvement on something that already exists.",
       [
@@ -5484,6 +5634,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-aboriginal-torres-strait-islander": {
     "title": "Aboriginal and Torres Strait Islander businesses",
+    "summary": "What an Aboriginal or Torres Strait Islander business is, the aims many have for community and culture, examples of caring for Country, and government targets to buy from them.",
     "card": [
       "An Aboriginal or Torres Strait Islander business is at least half owned by Aboriginal or Torres Strait Islander people. There are thousands of them, the number is growing, and they work in many industries, such as building, tourism, food, cleaning and the arts.",
       "Like any business, they aim to earn a profit. Many also aim to help their community, such as by hiring and training local Aboriginal people, and to keep culture strong.",
@@ -5517,6 +5668,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-risk-reward-starting-business": {
     "title": "Risk and reward in starting a business",
+    "summary": "How starting a business can reward an owner with profit, independence and pride, what the owner risks losing, and why owners weigh the two before they start.",
     "card": [
       [
         "Reward",
@@ -5556,6 +5708,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-people-work-vic": {
     "title": "Why people work",
+    "summary": "What work is, what it can give people besides income, from satisfaction and purpose to skills, friendships and identity, and how people weigh these reasons differently.",
     "card": [
       "Work is effort that people put into making goods or providing services. Most people work to earn income, which is money received. Income pays for needs such as food and housing, and for wants.",
       "Many people also work for satisfaction. They enjoy the job, or feel proud when they do it well.",
@@ -5589,6 +5742,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-wages-salaries": {
     "title": "Wages and salaries",
+    "summary": "What income from employment is, and how a wage and a salary differ in the way the pay is worked out.",
     "card": [
       [
         "Income",
@@ -5626,6 +5780,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-other-sources-income": {
     "title": "Other sources of income",
+    "summary": "What profit, interest, dividends, rent and government payments each are, and who receives them, as sources of income other than work.",
     "card": [
       "Income is money received. Many Australians earn it from work, but it can come from other sources too.",
       ["Profit", "money left for the owner of a business after all its costs are paid."],
@@ -5655,6 +5810,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-types-employment": {
     "title": "Types of employment",
+    "summary": "How full-time, part-time, casual and contract work differ in hours, paid leave and pay, and the trade-offs that come with each type.",
     "card": [
       [
         "Full-time and part-time",
@@ -5692,6 +5848,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-paid-unpaid-work": {
     "title": "Paid and unpaid work",
+    "summary": "What paid and unpaid work are, how unpaid work such as caring and volunteering has value, and how the same task can be either.",
     "card": [
       [
         "Paid work",
@@ -5728,6 +5885,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-from-making-goods-providing": {
     "title": "From making goods to providing services",
+    "summary": "How most Australians once worked in farming, mining or factories and now work in services such as health care, education and retail, while goods are still made here.",
     "card": [
       "Goods are things you can touch, such as wheat, wool and cars. Services are things people do for others, such as teaching, nursing and cutting hair.",
       "A long time ago, most Australians worked in farming, mining or factories. These jobs produce goods.",
@@ -5761,6 +5919,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-technology-automation": {
     "title": "Technology and jobs",
+    "summary": "What automation is, the kinds of jobs technology can shrink or create, and why workers who lose a job may not have the skills for a new one.",
     "card": [
       "Technology such as machines, robots and artificial intelligence can do some tasks faster or more cheaply than people. This is called automation. Some jobs shrink or disappear as a result, such as checkout work when self-serve machines are used.",
       "Technology also creates new jobs. People are needed to design, build, run and fix it, in areas such as software and data.",
@@ -5794,6 +5953,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-gig-economy": {
     "title": "The gig economy",
+    "summary": "What the gig economy is, why its flexibility suits some people, and how gig workers often lack steady pay and paid leave and may have little super (retirement savings).",
     "card": [
       "The gig economy is a way of working where people do short jobs, called gigs, that they find through an app or website. Food delivery and ride sharing are common examples.",
       "Gig workers can often choose when they work and how many gigs they take. This flexibility suits people who want to fit work around study, family or other jobs.",
@@ -5827,6 +5987,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-flexible-remote-work": {
     "title": "Flexible and remote work",
+    "summary": "What remote work and flexible work are, how they can save travel time and leave room for family, study or sport, and how it can be hard to switch off.",
     "card": [
       [
         "Remote work",
@@ -5866,6 +6027,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-future-work": {
     "title": "The future of work",
+    "summary": "Why skills that suit many jobs are expected to matter more, including problem solving, digital skills and adaptability, and how lifelong learning helps workers adapt to change.",
     "card": [
       "Work keeps changing. Some jobs shrink or disappear, and new jobs appear that did not exist before.",
       "Nobody can say exactly which jobs will exist in 20 years. This is why skills that suit many jobs are expected to matter more than training for one job only.",
@@ -5899,6 +6061,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-australian-consumer-law": {
     "title": "The Australian Consumer Law",
+    "summary": "What the Australian Consumer Law is, who it applies to, and what it means for a product to be safe, work as it should and match its description.",
     "card": [
       "The Australian Consumer Law (ACL) is a set of rules that protects buyers in every state and territory. It applies to businesses that sell goods and services to consumers.",
       ["Safe", "Products must be safe to use in the ways they are meant to be used."],
@@ -5935,6 +6098,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-repair-replace-or-refund": {
     "title": "Repair, replace or refund",
+    "summary": "How major and minor faults differ, who chooses between a repair, replacement or refund, and what the law says about \"no refunds\" signs and changing your mind.",
     "card": [
       [
         "Major fault",
@@ -5969,6 +6133,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-misleading-deceptive-conduct": {
     "title": "Misleading and deceptive conduct",
+    "summary": "What misleading and deceptive conduct is, including false claims, fake prices, hidden fees and missing facts, and the two bodies that enforce the rules.",
     "card": [
       "Misleading and deceptive conduct is when a business gives a false picture of what it sells, so buyers are tricked or left with the wrong idea. It is against the Australian Consumer Law.",
       "Three common examples are false claims about a product, fake prices and hidden fees. A fake price is a \"was\" price that was never really charged. A hidden fee is a cost the buyer is not told about until late.",
@@ -6002,6 +6167,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-consumer-responsibilities": {
     "title": "Consumer responsibilities",
+    "summary": "How consumers can protect themselves, from what to read before buying and why to keep receipts to using products properly and where to take a problem.",
     "card": [
       "Consumers have rights under the law, and they also have responsibilities. Meeting them helps buyers protect themselves and makes it easier to sort out a problem.",
       [
@@ -6044,6 +6210,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-ethical-business-behaviour": {
     "title": "Ethical business behaviour",
+    "summary": "What makes a business ethical, and how it can act ethically in its treatment of workers, its honesty and its care for the environment.",
     "card": [
       "Ethics are ideas about what is right and wrong. An ethical business tries to do what is right, not only what the law says it must do.",
       ["Workers", "Treating workers fairly, such as paying them properly and keeping their workplace safe."],
@@ -6072,6 +6239,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-comparing-before-you-buy": {
     "title": "Comparing before you buy",
+    "summary": "Why the cheapest item is not always the best choice, and how unit pricing, several reviews and the full cost with fees help you compare products.",
     "card": [
       "A smart consumer compares prices and quality at more than one shop before buying. The cheapest item is not always the best choice if it breaks quickly.",
       "Unit pricing shows the cost per standard amount, such as per 100 grams or per litre. It lets you compare packs of different sizes fairly.",
@@ -6105,6 +6273,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-advertising-persuades": {
     "title": "How advertising persuades",
+    "summary": "How four advertising methods persuade people to buy: celebrity endorsements, limited-time offers, bandwagon appeal and influencer posts.",
     "card": [
       [
         "Celebrity endorsement",
@@ -6145,6 +6314,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-common-financial-scams": {
     "title": "Common financial scams",
+    "summary": "What a scam is, and how three common types work: phishing messages, fake online shops, and fake prizes or offers of quick riches.",
     "card": [
       "A scam is a trick to take money or personal details from people. Scammers often pretend to be a real business, bank or person.",
       [
@@ -6177,6 +6347,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-spotting-avoiding-scams": {
     "title": "Spotting and avoiding scams",
+    "summary": "The warning signs of a scam, from pressure to act fast to deals that look too good to be true, and where to check if you are unsure.",
     "card": [
       "Scams have warning signs. One is pressure to act fast, such as \"pay in the next hour or lose your chance\".",
       "Another is a request to pay with gift cards, or to share a password or a code sent to your phone. Real businesses do not ask you for these.",
@@ -6210,6 +6381,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-tax-we-pay-it": {
     "title": "What tax is and why we pay it",
+    "summary": "What tax is, why people and businesses must pay it, and how it pays for shared services such as schools, hospitals, roads and defence.",
     "card": [
       "Tax is money that people and businesses must pay to government. Paying it is not a choice: the law requires it.",
       "Governments use tax to pay for services that everyone shares, such as schools, hospitals, roads and defence.",
@@ -6243,6 +6415,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-income-tax-vic": {
     "title": "Income tax",
+    "summary": "What income tax is, and how the tax-free threshold and tax brackets work so that higher rates apply only to part of a person's income.",
     "card": [
       "Income tax is a tax taken from the money people earn, such as wages and salaries.",
       [
@@ -6282,6 +6455,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-goods-services-tax-vic": {
     "title": "The goods and services tax",
+    "summary": "How the 10 per cent goods and services tax (GST) is added to prices, how to work it out, what is left out of it, and where the money goes.",
     "card": [
       "The goods and services tax (GST) is a tax of 10 per cent added to the price of most goods and services. The seller collects it from the buyer and passes it on to the government.",
       "If an item costs $50 before tax, GST adds $5, so the buyer pays $55. To find the GST, divide the price before tax by 10.",
@@ -6310,6 +6484,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-lodging-tax-return": {
     "title": "Young people and tax",
+    "summary": "What a tax file number and a tax return are for, how tax is taken from each pay, and why a worker may get a refund or owe more.",
     "card": [
       "A young person who starts a job needs a tax file number (TFN). It is a personal number that the Australian Taxation Office (ATO) uses to keep track of their tax.",
       "When they start the job, the worker gives their TFN to their employer. The employer then takes tax out of each pay and sends it to the government.",
@@ -6343,6 +6518,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-tax-revenue-spent": {
     "title": "How tax revenue is spent",
+    "summary": "How governments spend tax, with the most going to social security and welfare, health, education and defence, who welfare payments help, and what infrastructure includes.",
     "card": [
       "The government collects tax and then spends it. It spends on services and support that people share.",
       "The biggest areas of spending are social security and welfare, health, education and defence.",
@@ -6382,6 +6558,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-setting-financial-goals": {
     "title": "Setting financial goals",
+    "summary": "How long it takes to reach short, medium and long-term financial goals, with examples such as a movie ticket and a home, and what makes a goal clear.",
     "card": [
       [
         "Short term",
@@ -6418,6 +6595,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-making-budget": {
     "title": "Making a personal budget",
+    "summary": "What a budget is, the difference between fixed and variable costs, and how to work out whether there is money left to save or a shortfall.",
     "card": [
       "A budget is a plan that lists the money you expect to receive (income) and the money you expect to spend (expenses) over a period, such as a month.",
       ["Fixed costs", "expenses that stay the same each time, such as a phone plan or a gym fee."],
@@ -6451,6 +6629,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-debt-credit": {
     "title": "Debt and credit",
+    "summary": "What debt is, ways to borrow, how interest and fees can add to the cost, and how missed payments can harm a credit record.",
     "card": [
       "Debt is money you owe. You can borrow with a credit card, a loan or buy now pay later (BNPL), which lets you take an item home and pay for it in parts.",
       "Borrowing can cost more than paying upfront. Interest is a charge for borrowing money, and some products also add fees.",
@@ -6484,6 +6663,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-questions-investigation": {
     "title": "Questions for an investigation",
+    "summary": "What an investigation question is, what makes one open and focused, and why evidence can answer some questions but not those that depend on opinion.",
     "card": [
       "An investigation question is the question you set out to answer when you research an economic or business issue. A good one guides what you look for.",
       [
@@ -6526,6 +6706,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-checking-sources": {
     "title": "Checking sources",
+    "summary": "What a source is, and how its maker, date and purpose, and whether other sources agree, help you decide how far to trust it.",
     "card": [
       "A source is where information comes from, such as a website, a news article, a report or a video. Not every source is accurate or fair, so check it before you use it.",
       [
@@ -6568,6 +6749,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-reading-economic-graphs": {
     "title": "Reading economic graphs",
+    "summary": "What line graphs, bar graphs and supply and demand models each show, and what to check before reading a graph.",
     "card": [
       [
         "Line graph",
@@ -6651,6 +6833,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-analysing-response-issue": {
     "title": "Analysing a response to an issue",
+    "summary": "What a response to an economic or business issue is, and how to judge one by listing and weighing its likely costs and benefits for each group affected.",
     "card": [
       "A response is an action someone takes to deal with an economic or business issue. A government might make a new rule. A business might change its prices.",
       "Most responses affect different groups in different ways. List the groups affected, such as consumers, workers, businesses and the government.",
@@ -6684,6 +6867,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-two-sector-circular-flow": {
     "title": "The two-sector circular flow model",
+    "summary": "How households and businesses are linked in the two-sector circular flow model, through the four factors of production, the income paid for each, and household spending.",
     "card": [
       "The two-sector circular flow model has two sectors: households and businesses. Households own the resources businesses need to make goods and services. These are called factors of production.",
       "There are four factors. Land is natural resources. Labour is people's work. Capital is equipment, machines and buildings. Enterprise is the skill and risk of starting and running a business.",
@@ -6724,6 +6908,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-adding-government-finance-overseas": {
     "title": "Adding government, finance and the overseas sector",
+    "summary": "How the government, financial institutions and the overseas sector join households and businesses in the five-sector model, and the money that flows between them.",
     "card": [
       "The two-sector model has only households and businesses. The five-sector model adds three more sectors to match a real economy.",
       [
@@ -6773,6 +6958,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-leakages-injections": {
     "title": "Leakages and injections",
+    "summary": "What leakages and injections are, the three pairs of them in the circular flow, and how the balance between them makes the economy grow or shrink.",
     "card": [
       [
         "Leakages",
@@ -6812,6 +6998,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-sectors-depend-each-other": {
     "title": "How the sectors depend on each other",
+    "summary": "How households, businesses and government rely on each other in the circular flow, and how a cut in household spending can spread between them.",
     "card": [
       "Each sector in the circular flow relies on the others. Households need businesses for goods and jobs. Businesses need households to buy what they make.",
       "Spending by one sector is income for another. Household spending is the sales of businesses.",
@@ -6845,6 +7032,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-economic-growth-gdp-vic": {
     "title": "Economic growth and GDP",
+    "summary": "What gross domestic product (GDP) counts, what economic growth is, and why growth is measured with real GDP.",
     "card": [
       ["GDP", "Gross domestic product is the value of all final goods and services made in a country in a year."],
       [
@@ -6879,6 +7067,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-unemployment-rate-vic": {
     "title": "The unemployment rate",
+    "summary": "Who counts as unemployed and who is in the labour force, how to calculate the unemployment rate, and how high unemployment wastes resources and lowers living standards.",
     "card": [
       "The labour force is everyone aged 15 or over who has a job or is actively looking for one. People who are not working and not looking, such as full-time students and retirees, are outside it.",
       "A person is unemployed if they have no job, are looking for work and are available to start. Someone who works even a few hours a week is counted as employed.",
@@ -6907,6 +7096,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business-cycle-vic": {
     "title": "The business cycle",
+    "summary": "What the business cycle is, what happens to growth, jobs and prices in a boom and a slowdown, and how indicators show the phase the economy is in.",
     "card": [
       "The economy does not grow at an even pace. It moves through ups and downs over time. This pattern is called the business cycle.",
       [
@@ -6953,6 +7143,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-indicators-guide-decisions": {
     "title": "How indicators guide decisions",
+    "summary": "How government, the Reserve Bank, businesses and households use figures such as economic growth, unemployment and inflation to help decide what to do.",
     "card": [
       "Economic indicators are figures such as GDP growth, unemployment and inflation. Different groups watch them to help decide what to do.",
       [
@@ -6995,6 +7186,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-living-standards": {
     "title": "Material and non-material living standards",
+    "summary": "What material and non-material living standards are, how the material side is commonly measured, and how one can rise while the other falls.",
     "card": [
       [
         "Living standards",
@@ -7037,6 +7229,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-government-s-economic-aims": {
     "title": "Government's economic aims",
+    "summary": "What each of the government's four economic aims means: strong and steady growth, low unemployment, stable prices and a fair share of income.",
     "card": [
       [
         "Growth",
@@ -7071,6 +7264,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-other-ways-government-intervenes": {
     "title": "Other ways government intervenes",
+    "summary": "How welfare payments, regulations, subsidies and competition laws work as ways for government to intervene, and who each one supports or protects.",
     "card": [
       [
         "Welfare payments",
@@ -7106,6 +7300,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-reserve-bank-australia": {
     "title": "The Reserve Bank of Australia",
+    "summary": "What the Reserve Bank of Australia and monetary policy are, who makes its decisions, what independence from the government means, and its aims for prices and employment.",
     "card": [
       "The Reserve Bank of Australia (RBA) is Australia's central bank. It is owned by the nation, not by a private company.",
       "Monetary policy means using interest rates to influence how much people and businesses spend. The RBA's Monetary Policy Board makes these decisions.",
@@ -7139,6 +7334,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-cash-rate": {
     "title": "The cash rate",
+    "summary": "What the cash rate is, who sets its target, and how changes to it tend to affect the home loan and savings rates banks offer.",
     "card": [
       "Banks lend money to each other overnight to manage their daily cash needs. The interest rate on these loans is called the cash rate.",
       "The Reserve Bank of Australia (RBA) sets a target for the cash rate. It can change the target at its meetings during the year.",
@@ -7172,6 +7368,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-interest-rates-affect-spending": {
     "title": "How interest rates affect spending",
+    "summary": "How a rise in the cash rate tends to change borrowing, saving, spending and inflation, and how a cut does the opposite.",
     "card": [
       "When the RBA raises the cash rate, banks tend to raise their rates too. Borrowing becomes dearer, because loans such as home loans cost more in interest.",
       "Saving also becomes more rewarding, because savers earn more interest on their deposits. Some people choose to save more and spend less.",
@@ -7205,6 +7402,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-inflation-target": {
     "title": "The inflation target",
+    "summary": "What inflation is, what the Reserve Bank's target of 2 to 3 per cent on average means, and why the target is low but above zero.",
     "card": [
       "Inflation is a rise in the general level of prices over time. The RBA's target is to keep inflation between 2 and 3 per cent a year, on average.",
       "On average means over time, not every month. Inflation can sit above or below the range for a while, and the aim is to bring it back.",
@@ -7238,6 +7436,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-australia-s-changing-trade": {
     "title": "Australia's changing trade partners",
+    "summary": "How Australia's main trade partners changed from the United Kingdom to mostly Asian countries, and some reasons for the change.",
     "card": [
       "Trade partners are the countries Australia buys from and sells to. For much of the 1800s and early 1900s, the United Kingdom was Australia's main trade partner.",
       "After World War II, this began to change. In 1973 the United Kingdom joined the European Economic Community, which later became the European Union. This made it harder for Australia to sell farm goods there.",
@@ -7266,6 +7465,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-costs-benefits-globalisation": {
     "title": "Costs and benefits of globalisation",
+    "summary": "How globalisation can affect prices, markets, jobs and inequality, how it can spread a crisis between countries, and why one person may gain while another loses.",
     "card": [
       [
         "Benefits",
@@ -7308,6 +7508,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-trade-agreements-tariffs": {
     "title": "Trade agreements and tariffs",
+    "summary": "What a tariff is and who pays it, how it can affect local producers and shoppers, and what countries agree to in a free trade agreement.",
     "card": [
       [
         "Tariff",
@@ -7353,6 +7554,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-competitive-advantage-vic": {
     "title": "What competitive advantage is",
+    "summary": "What business rivals and a competitive advantage are, the forms an advantage can take, and how it can help a business win sales and earn more profit.",
     "card": [
       "Rivals are businesses that sell similar goods or services to the same customers. Customers choose between them.",
       "A competitive advantage is something a business has that makes customers choose it over its rivals.",
@@ -7386,6 +7588,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-cost-leadership-differentiation": {
     "title": "Cost leadership and differentiation",
+    "summary": "How cost leadership and differentiation work as two ways to compete, what each spends or saves money on, and the customers each one attracts.",
     "card": [
       [
         "Cost leadership",
@@ -7425,6 +7628,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-marketing-mix": {
     "title": "The marketing mix",
+    "summary": "What the marketing mix is, and what product, price, place and promotion, known as the 4 Ps, each cover.",
     "card": [
       "The marketing mix is the set of choices a business makes to sell its good or service. It is often called the 4 Ps: product, price, place and promotion.",
       ["Product", "what is sold, including its features, quality, design and packaging."],
@@ -7456,6 +7660,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-branding-digital-marketing": {
     "title": "Branding and digital marketing",
+    "summary": "What a brand is, and how businesses use social media, influencers and targeted ads to reach customers.",
     "card": [
       [
         "Brand",
@@ -7496,6 +7701,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-keeping-advantage-through-entrepreneurship": {
     "title": "Keeping an advantage through entrepreneurship",
+    "summary": "Why a competitive advantage shrinks when rivals copy it, and what innovating, improving products and selling in new markets each offer a business.",
     "card": [
       "An advantage does not last on its own. When a business does well with an idea, rivals can copy it, and the edge shrinks.",
       [
@@ -7538,6 +7744,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-human-resource-management": {
     "title": "Human resource management",
+    "summary": "What human resource management covers, from finding, training and rewarding staff to looking after them, and how it aims to help a business compete.",
     "card": [
       "Human resource management (HRM) is how a business manages its staff. It covers finding, training, rewarding and looking after them.",
       "Finding staff means recruiting and choosing people with the right skills. Training helps them do their jobs well. Rewarding means pay and other benefits.",
@@ -7571,6 +7778,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-recruiting-selecting-staff": {
     "title": "Recruiting and selecting staff",
+    "summary": "How a business recruits and selects staff, from advertising the role and making a shortlist to holding interviews and contacting referees.",
     "card": [
       [
         "Recruiting",
@@ -7610,6 +7818,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-training-development": {
     "title": "Training and development",
+    "summary": "The difference between training and development, and how both can raise productivity and help a business keep good staff.",
     "card": [
       [
         "Training",
@@ -7649,6 +7858,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-motivating-employees": {
     "title": "Motivating employees",
+    "summary": "What motivation is, and the financial and non-financial rewards a business can use to motivate its staff, from bonuses to praise and flexible hours.",
     "card": [
       "Motivation is the drive that makes staff want to do their work well. Motivated staff tend to try harder and are more likely to stay.",
       ["Financial", "rewards that give staff money, such as pay rises, bonuses and commission on sales."],
@@ -7685,6 +7895,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-productivity-competitiveness": {
     "title": "Productivity and competitiveness",
+    "summary": "What productivity is, how well-managed and motivated staff tend to raise it, and how it lowers the cost of each item and helps a business compete.",
     "card": [
       "Productivity is how much a business produces for each hour of work. If staff make more in the same time, productivity rises.",
       "Well-managed, motivated staff tend to be more productive. They waste less time and make fewer mistakes.",
@@ -7718,6 +7929,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-pay-conditions": {
     "title": "Pay and conditions",
+    "summary": "What the National Employment Standards, awards and enterprise agreements each cover, and how an agreement can add to minimum pay and conditions but not drop below them.",
     "card": [
       [
         "National Employment Standards",
@@ -7760,6 +7972,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-fair-work-system": {
     "title": "The Fair Work system",
+    "summary": "What the Fair Work Act 2009 covers, and the different jobs of the Fair Work Commission and the Fair Work Ombudsman.",
     "card": [
       "The Fair Work Act 2009 is the national law that sets the rules for most workplaces in Australia. It covers matters such as pay, conditions, termination of employment and bargaining.",
       [
@@ -7799,6 +8012,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-trade-unions": {
     "title": "Trade unions",
+    "summary": "What a trade union is, and how unions bargain with employers over pay, conditions and safety and support members in disputes.",
     "card": [
       "A trade union is a group of workers who join together. One worker has little bargaining power alone, but a group speaks with a stronger voice.",
       "Unions bargain with employers for better pay, conditions and safety at work. Workers choose to join, and members usually pay a fee.",
@@ -7832,6 +8046,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-employer-groups": {
     "title": "Employer groups",
+    "summary": "What an employer group is, the workplace law advice its members get, and how it can bargain with unions and put members' views to government.",
     "card": [
       "An employer group is an organisation that businesses join so they can act together. It represents the interests of its member businesses.",
       "Members get advice on workplace law, such as pay rates, awards and what the rules require of an employer.",
@@ -7865,6 +8080,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-ways-invest-vic": {
     "title": "Ways to invest",
+    "summary": "How savings accounts, term deposits, shares, property, bonds and managed funds work as ways to invest, and how some of them differ in risk, returns and ease of selling.",
     "card": [
       [
         "Savings and term deposits",
@@ -7905,6 +8121,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-diversification-vic": {
     "title": "Diversification",
+    "summary": "What diversification is, why investments that differ from each other protect better, and its limits, as it does not remove risk or guarantee a profit.",
     "card": [
       "Diversification means spreading money across different investments instead of putting it all in one. It is the idea behind not putting all your eggs in one basket.",
       "If one investment loses value, the others may not. So a single loss does less harm to the whole amount.",
@@ -7938,6 +8155,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-insurance": {
     "title": "Insurance",
+    "summary": "What insurance protects against, what a premium and an excess are, and how paying a small regular cost avoids the risk of a large one.",
     "card": [
       "Insurance protects a person from a large loss they could not easily pay for alone. Common cases are a car crash, a house fire or illness.",
       ["Premium", "the regular payment made to the insurer to keep the cover. It might be paid monthly or yearly."],
@@ -7974,6 +8192,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-investment-scams": {
     "title": "Investment scams",
+    "summary": "What an investment scam is, warning signs such as promised high returns with no risk, pressure to act fast and an unlicensed adviser, and how to check a business first.",
     "card": [
       "An investment scam is a trick that takes your money by offering a fake or dishonest investment. Scammers target people of any age, including young people.",
       "A warning sign is a promise of high returns with no risk. Real investments that can earn more usually carry more risk, so a promise of big profits with no chance of loss is not believable.",
@@ -8007,6 +8226,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-legal-ethical-investing": {
     "title": "Legal and ethical investing",
+    "summary": "What makes investing legal and what makes it ethical, including the ban on insider trading, funds that leave out certain industries, and how the two tests differ.",
     "card": [
       [
         "Legal",
@@ -8041,6 +8261,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-who-contributes-super": {
     "title": "Who contributes to super",
+    "summary": "What the superannuation guarantee requires employers to pay, how workers can add voluntary contributions, and what can happen if an employer does not pay.",
     "card": [
       "The superannuation guarantee (SG) is a law that requires employers to pay a set share of most workers' ordinary pay into a super fund. The rate is now 12 per cent.",
       "This money is paid into the worker's super fund, not into their everyday bank account. It is saved for retirement, not spent now.",
@@ -8074,6 +8295,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-super-grows": {
     "title": "How super grows",
+    "summary": "How investing and compound returns can build a super balance over decades, and how fees and the choice of fund can change the final amount.",
     "card": [
       "Super money is invested, for example in shares and property. The fund earns returns, such as dividends and rent, and adds them to the balance.",
       "Compound returns mean the returns earn returns of their own. Super is held for decades, so this effect builds up and the balance can grow a lot.",
@@ -8107,6 +8329,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-super-living-standards": {
     "title": "Superannuation and the Age Pension",
+    "summary": "What the Age Pension is, how an ageing population pushes up its cost, and how super can ease that cost and help people live better in retirement.",
     "card": [
       "The Age Pension is a regular payment from the Australian Government to older people who need support. It is paid for from taxes.",
       "People with more super have more of their own income in retirement. This lets them live better than the Age Pension alone would allow. Fewer of them need the full pension.",
@@ -8140,6 +8363,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-big-financial-decisions": {
     "title": "Big financial decisions",
+    "summary": "What makes a financial decision big, and how income, interest rates, total cost over time and personal goals matter when making one.",
     "card": [
       "A big financial decision is a choice that involves a lot of money and lasts a long time, such as buying a car, renting or buying a home, or taking out a loan.",
       "Income matters because it sets what a person can afford to repay. Interest rates matter because a higher rate makes a loan cost more.",
@@ -8173,6 +8397,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-cost-benefit-analysis": {
     "title": "Cost-benefit analysis",
+    "summary": "How to use cost-benefit analysis to judge an option, including how to treat items that are hard to value in dollars.",
     "card": [
       "Cost-benefit analysis is a way to judge an option. List all the costs and all the benefits of it, including ones that fall on other people.",
       "Where possible, put a dollar value on each item. Some items, such as a quieter street, are hard to value, so they may be described in words instead.",
@@ -8206,6 +8431,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-validity-sources": {
     "title": "Validity of sources",
+    "summary": "What makes a source valid, meaning authentic and accurate, and how its maker, purpose, date and supporting evidence help you judge this.",
     "card": [
       "A valid source is authentic and accurate. Authentic means it is genuine and from who it claims to be from. Accurate means its facts are correct.",
       "Check who made the source and their expertise. Ask whether they know the topic well, such as a statistician writing about data.",
@@ -8239,6 +8465,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-predicting-from-trends": {
     "title": "Predicting from trends",
+    "summary": "What a trend is, and how to use its likely cause and effects to make a prediction, using rising interest rates and house prices as an example.",
     "card": [
       "A trend is a pattern of change over time in economic data, such as prices or interest rates rising for several months.",
       "To make a prediction, find the likely cause of the trend. Then ask what effect it will have and who is affected.",
@@ -8272,6 +8499,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-role-consumers": {
     "title": "The role of consumers",
+    "summary": "What consumers, goods and services are, how a need differs from a want, and how consumer spending helps decide what businesses make.",
     "card": [
       "A consumer is a person who buys and uses goods and services. Goods are things you can touch, such as shoes. Services are things done for you, such as a haircut.",
       ["Need", "something a person must have to live and be well, such as food, water, shelter and clothing."],
@@ -8308,6 +8536,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-influences-consumer-decisions": {
     "title": "What influences consumer decisions",
+    "summary": "How a higher price or lower income can change what consumers buy, and how quality, advertising, friends and family, social media and ethical concerns can shape their choices.",
     "card": [
       [
         "Price and income",
@@ -8348,6 +8577,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-pros-cons-payment-methods": {
     "title": "Pros and cons of payment methods",
+    "summary": "How debit cards, credit cards, buy now pay later and cash each work, and the benefits and risks of using them.",
     "card": [
       [
         "Debit card",
@@ -8388,6 +8618,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-scams-identity-theft-nsw": {
     "title": "Scams and identity theft",
+    "summary": "What scams and identity theft are, the warning signs of a scam, and how consumers can guard against both.",
     "card": [
       [
         "Scam",
@@ -8427,6 +8658,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-consumer-guarantees-nsw": {
     "title": "Consumer guarantees",
+    "summary": "What consumer guarantees are under the Australian Consumer Law, and what acceptable quality, fit for purpose and match description each mean.",
     "card": [
       "The Australian Consumer Law (ACL) gives consumers automatic rights, called consumer guarantees, when they buy goods. No store policy or sign can take them away, and the buyer does not pay extra for them.",
       [
@@ -8469,6 +8701,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-refunds-repairs-replacements": {
     "title": "Refunds, repairs and replacements",
+    "summary": "What a buyer can get when goods fail a consumer guarantee, and how a major or minor fault decides who chooses the refund, repair or replacement.",
     "card": [
       "If goods fail a consumer guarantee, the Australian Consumer Law gives the buyer a remedy. The remedy depends on whether the fault is major or minor.",
       [
@@ -8503,6 +8736,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-organisations-that-help-consumers": {
     "title": "Organisations that help consumers",
+    "summary": "What the national consumer agency (ACCC), NSW Fair Trading and an ombudsman each do, from handling complaints and enforcing consumer law to warning about scams and unsafe products.",
     "card": [
       [
         "ACCC",
@@ -8540,6 +8774,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-borrowing-money": {
     "title": "Borrowing money",
+    "summary": "How personal loans, credit cards and home loans work, and how the interest rate, fees and length of a loan affect its real cost.",
     "card": [
       "Borrowing means using someone else's money now and paying it back later, with interest. Interest is the extra amount the borrower pays the lender for the loan.",
       [
@@ -8579,6 +8814,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-budgeting": {
     "title": "Making a personal budget",
+    "summary": "What a budget is, how fixed and variable expenses differ, and how to work out whether there is money left to save or a shortfall.",
     "card": [
       "A budget is a plan that lists the money you expect to receive (income) and the money you expect to spend (expenses) over a period, such as a month. It keeps spending within income so money can be set aside for a savings goal, such as saving a set amount each week for something you want to buy.",
       ["Fixed expenses", "expenses that stay the same each time, such as a phone plan or a gym fee."],
@@ -8612,6 +8848,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-superannuation-nsw": {
     "title": "Superannuation",
+    "summary": "What superannuation is, how employers pay it into a fund that invests it, and when an employee can usually take it out.",
     "card": [
       "Superannuation, or super, is money saved to live on in retirement. It is built up over a person's working life.",
       "Employers pay super into a super fund for each eligible employee. The payment is a share of the employee's wages.",
@@ -8640,6 +8877,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-help-with-financial-difficulty": {
     "title": "Help with financial difficulty",
+    "summary": "What a hardship arrangement, a financial counsellor and bankruptcy are, and why it is usually best to ask for help with debts early.",
     "card": [
       [
         "Hardship arrangement",
@@ -8682,6 +8920,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-economic-problem-scarcity": {
     "title": "The basic economic problem",
+    "summary": "What scarcity is, why every society faces it, and the three questions it raises about what to make, how to make it and who gets it.",
     "card": [
       "Wants are unlimited. People always want more goods and services than they have. Resources are limited, so they are scarce.",
       "Scarcity is the gap between unlimited wants and limited resources. Every society faces it, rich or poor, so choices must be made.",
@@ -8715,6 +8954,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-opportunity-cost-nsw": {
     "title": "Opportunity cost",
+    "summary": "What opportunity cost and a trade-off are, why the cost is not always money, and how cost-benefit analysis helps judge a choice.",
     "card": [
       "Resources are scarce, so choosing one option means giving up others. Opportunity cost is the value of the next best option given up.",
       "It is only the single next best option, not every option left behind. It is not always money: time, land or effort can be what is given up. A student who studies instead of working a shift gives up the wage they would have earned, if working was the next best option.",
@@ -8748,6 +8988,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-circular-flow-income-nsw": {
     "title": "The circular flow of income",
+    "summary": "How labour, income, spending on goods and services, and money for businesses move in a circle between households and businesses.",
     "card": [
       "Households own labour, which is the work people do. They sell their labour to businesses.",
       "Businesses pay households income, such as wages, for that work.",
@@ -8781,6 +9022,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-price-mechanism": {
     "title": "The price mechanism",
+    "summary": "What the equilibrium price is, and how a shortage or a surplus moves prices until the market settles there.",
     "card": [
       "The price mechanism is how a market sets prices. It settles on the equilibrium price, where the amount buyers want equals the amount sellers offer.",
       [
@@ -8850,6 +9092,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-effects-economic-growth-australia": {
     "title": "Effects of economic growth in Australia",
+    "summary": "How economic growth can affect jobs, incomes, tax for services, prices, the gap between richer and poorer households, and the environment in Australia.",
     "card": [
       [
         "Benefits",
@@ -8895,6 +9138,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-government-economic-objectives": {
     "title": "Government economic objectives",
+    "summary": "What an economic objective is, and what most Australian governments aim for in economic growth, unemployment, inflation and the way income is shared.",
     "card": [
       "An economic objective is a goal a government sets for how the economy should perform. Most Australian governments share a few main ones.",
       [
@@ -8929,6 +9173,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-governments-intervene": {
     "title": "Why governments intervene",
+    "summary": "What government intervention is, why private firms rarely supply public goods, and why governments also act on consumer protection, the environment, inequality, and booms and slumps.",
     "card": [
       "Governments step into the economy because markets left alone do not always give fair or good results. Stepping in is called intervention.",
       [
@@ -8971,6 +9216,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-governments-intervene-2": {
     "title": "How governments intervene",
+    "summary": "How governments use the budget, laws and payments such as the Age Pension, and how the independent Reserve Bank influences interest rates.",
     "card": [
       [
         "Budget",
@@ -9011,6 +9257,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-goals-business": {
     "title": "The goals of a business",
+    "summary": "What profit, growth and market share mean as business goals, and the customer service, social and environmental goals some businesses also have.",
     "card": [
       [
         "Profit",
@@ -9043,6 +9290,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-types-businesses": {
     "title": "Types of businesses",
+    "summary": "How sole traders, partnerships and companies differ in who owns them, and how a business is also judged to be small, medium or large.",
     "card": [
       [
         "Sole trader",
@@ -9080,6 +9328,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-inputs-processes-outputs": {
     "title": "Inputs, processes and outputs",
+    "summary": "What the inputs, processes and outputs of a business's operations are, from materials and labour to finished goods or services, and what it means to add value.",
     "card": [
       "Operations is the part of a business that makes its goods or delivers its services. It turns inputs into outputs.",
       ["Inputs", "the resources put into operations, such as materials, labour, equipment, energy and money."],
@@ -9119,6 +9368,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-recruiting-skilled-staff": {
     "title": "Recruiting skilled staff",
+    "summary": "The usual steps a business takes to recruit staff, from a job ad to interviews and reference checks, and how skilled staff can lift its performance.",
     "card": [
       "Recruitment is how a business finds and chooses new staff. A business wants people with the skills and attitude the job needs.",
       "The steps usually run in order. The business writes a job ad, people send in applications, and the business picks some applicants to interview.",
@@ -9147,6 +9397,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-business-cycle": {
     "title": "The business cycle",
+    "summary": "What booms and recessions are in the business cycle, and how businesses may adjust their staff, stock, costs or prices to each.",
     "card": [
       "The business cycle is the way the economy moves up and down over time. It does not grow at the same pace all the time.",
       [
@@ -9186,6 +9437,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-ethical-business-decisions": {
     "title": "Ethical business decisions",
+    "summary": "What makes a business ethical, and how corporate social responsibility goes beyond what the law requires, such as by cutting waste or supporting a local community.",
     "card": [
       "An ethical business treats its workers, customers and the environment fairly. For example, it deals with customers honestly, with true prices and claims.",
       "Corporate social responsibility (CSR) means a business acts for the good of workers, communities and the environment, not only for profit. It goes beyond what the law requires.",
@@ -9219,6 +9471,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-makes-entrepreneur": {
     "title": "What makes an entrepreneur",
+    "summary": "What an entrepreneur is, how they notice gaps others have missed, how they deal with risk and problems, and what they do when an idea fails.",
     "card": [
       "An entrepreneur is a person who starts a new business or builds something new, such as a product or a way of working.",
       [
@@ -9261,6 +9514,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-entrepreneurs-contribution-society": {
     "title": "Entrepreneurs' contribution to society",
+    "summary": "How entrepreneurs can help society through new jobs, products and ways of working, including businesses that some Aboriginal and Torres Strait Islander entrepreneurs build on their culture and community.",
     "card": [
       "An entrepreneur starts a new business or builds a new idea into a business. Their work can help society in several ways.",
       [
@@ -9303,6 +9557,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-rule-law": {
     "title": "The rule of law",
+    "summary": "What the rule of law means, including laws that are made public, are fair and apply equally to citizens, police and the government.",
     "card": [
       "The rule of law means everyone must obey the law. This includes the government, police and public officials, not only ordinary citizens.",
       "Laws must be known. They are made public, so people can find out what is allowed and what is not.",
@@ -9336,6 +9591,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-statute-law-common-law": {
     "title": "Sources of law",
+    "summary": "How parliament makes statute law and judges make common law, what a precedent is, and which source prevails when the two are inconsistent.",
     "card": [
       "Law in New South Wales comes from two main sources: parliament, and the decisions judges make when they decide court cases.",
       [
@@ -9375,6 +9631,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-aboriginal-customary-lore": {
     "title": "Aboriginal customary lore",
+    "summary": "How Aboriginal and Torres Strait Islander peoples' own systems of lore are passed down, and what lore guides: behaviour, relationships and the responsibilities people have to look after Country.",
     "card": [
       "Aboriginal and Torres Strait Islander peoples have their own systems of lore. Lore is passed down through generations, in stories, songs, ceremony and teaching from Elders, the respected senior members of a community.",
       "This lore has been in place for thousands of years, long before the British legal system came to Australia. Each community has its own lore, so it is not the same everywhere.",
@@ -9408,6 +9665,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-court-hierarchy": {
     "title": "The court hierarchy",
+    "summary": "Which cases the Local Court, District Court and Supreme Court hear in NSW, and where federal courts and the High Court of Australia fit.",
     "card": [
       "Courts are ranked in a hierarchy, from lower courts to higher courts. In NSW, the more serious a case is, the higher the court that tries or hears it.",
       "The Local Court hears the least serious matters, such as minor offences, and it handles most cases. The District Court hears more serious matters.",
@@ -9431,6 +9689,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-australian-constitution": {
     "title": "The Australian Constitution",
+    "summary": "What the Australian Constitution set up in 1901, how it divides power between the Commonwealth and the states, and how it can be changed.",
     "card": [
       "The Constitution is the set of rules that creates Australia's system of government. It came into effect on 1 January 1901, when the colonies joined to form the Commonwealth of Australia.",
       "It sets up three institutions at the federal level: the federal parliament, the federal government and the High Court.",
@@ -9464,6 +9723,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-three-levels-government": {
     "title": "Three levels of government",
+    "summary": "Which matters the federal, state and local governments each handle, such as defence, public schools and rubbish collection.",
     "card": [
       [
         "Federal",
@@ -9506,6 +9766,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-two-houses-federal-parliament": {
     "title": "The two houses of federal parliament",
+    "summary": "What the House of Representatives and the Senate each do, how a bill passes through them, and why a government can need other parties' support.",
     "card": [
       "The federal parliament has two houses: the House of Representatives and the Senate. A bill (a proposed law) usually has to pass both before it becomes law.",
       [
@@ -9545,6 +9806,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-separation-powers": {
     "title": "The separation of powers",
+    "summary": "What the legislature, the executive and the judiciary each do, and why government power is split between them.",
     "card": [
       "The separation of powers splits government power into three parts. This stops any one person or group from holding all of it.",
       ["Legislature", "parliament, which makes and changes laws."],
@@ -9584,6 +9846,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-enrolling-voting": {
     "title": "Enrolling and voting",
+    "summary": "When Australian citizens must enrol to vote and how early they can, which elections enrolled citizens must vote in, and when to update an enrolment.",
     "card": [
       "To vote in Australia, a person must be on the electoral roll. Putting your name on the roll is called enrolling.",
       "Australian citizens must enrol once they turn 18. They can enrol from age 16, so they are ready when they turn 18.",
@@ -9617,6 +9880,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-voting-methods": {
     "title": "Voting methods",
+    "summary": "How votes are counted and winners decided under first-past-the-post, preferential and proportional voting, and how the method used can change the result.",
     "card": [
       [
         "First-past-the-post",
@@ -9654,6 +9918,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-compulsory-voting": {
     "title": "Compulsory voting",
+    "summary": "What compulsory voting requires of enrolled voters in Australia, how it affects turnout, and an argument for it and an argument against it.",
     "card": [
       "In Australia, voting in federal and state elections is compulsory for enrolled voters. Voters must have their name marked off the roll, and a person who does not vote without a valid reason may be sent a notice and asked to explain.",
       "Compulsory voting brings high turnout. Turnout is the share of enrolled voters who vote. In Australia it is usually about 90% or more.",
@@ -9693,6 +9958,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-parties-independents-forming-government": {
     "title": "Parties, independents and forming government",
+    "summary": "How a party or coalition forms government in the House of Representatives, what independents and a hung parliament are, and when a party can form a minority government.",
     "card": [
       "Australians vote for a member for each seat in the House of Representatives. There are 150 seats, so a majority is 76 seats.",
       "The party, or the coalition of parties, that has a majority in the House of Representatives forms government. Its leader becomes Prime Minister.",
@@ -9726,6 +9992,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-referendums": {
     "title": "Referendums",
+    "summary": "How the Constitution can be changed by a referendum, from the bill in parliament to the double majority of voters needed to pass it.",
     "card": [
       "The Constitution is the set of rules that sets up Australia's government. It can be changed only by a referendum, which is a vote of all enrolled voters.",
       "Parliament first passes a bill that proposes the change. Then voters are asked to answer yes or no to it.",
@@ -9759,6 +10026,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-types-work-nsw": {
     "title": "Types of work",
+    "summary": "How paid work differs from unpaid work, full-time from part-time and casual, and working for an employer from being self-employed.",
     "card": [
       [
         "Paid and unpaid",
@@ -9796,6 +10064,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-unions-employer-groups": {
     "title": "Unions and employer groups",
+    "summary": "What trade unions and employer associations are, and how each represents its members on issues such as pay and safety, or costs and workplace laws.",
     "card": [
       [
         "Trade union",
@@ -9825,6 +10094,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-changing-nature-work": {
     "title": "The changing nature of work",
+    "summary": "How automation, artificial intelligence, working from home and gig work are changing jobs, and the new skills workers may need.",
     "card": [
       [
         "Automation",
@@ -9860,6 +10130,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-employers-rights-responsibilities": {
     "title": "Employers' rights and responsibilities",
+    "summary": "What employers must do about pay, a safe workplace and fair treatment, and what they can expect from their staff.",
     "card": [
       [
         "Responsibilities",
@@ -9899,6 +10170,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-employees-rights-responsibilities": {
     "title": "Employees' rights and responsibilities",
+    "summary": "What rights employees have to a safe workplace free of discrimination and harassment, how they must work safely, and which instructions from an employer they do not have to follow.",
     "card": [
       [
         "Rights",
@@ -9938,6 +10210,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-awards-agreements-contracts": {
     "title": "Awards, agreements and contracts",
+    "summary": "What awards, enterprise agreements and common law contracts are, who each one covers, and which of them set minimums that a contract cannot go below.",
     "card": [
       [
         "Award",
@@ -9975,6 +10248,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-people-are-paid": {
     "title": "How people are paid",
+    "summary": "How wages, salary, commission and piece rates are each worked out, and what makes the pay go up or stay the same.",
     "card": [
       [
         "Wages",
@@ -10012,6 +10286,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-reading-payslip": {
     "title": "Reading a payslip",
+    "summary": "How to read the hours, pay rate, gross pay, deductions, net pay and super on a payslip, and what an income statement shows.",
     "card": [
       "A payslip is a record of one pay period. It shows the hours worked and the pay rate, such as the dollars paid for each hour.",
       ["Gross pay", "the total earned before anything is taken out. For hourly work, it is hours worked × pay rate."],
@@ -10038,6 +10313,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-we-pay-tax": {
     "title": "Why we pay tax",
+    "summary": "What tax is and what public services it pays for, and how income tax rises with income, which means tax is shared out by ability to pay.",
     "card": [
       "A tax is money that people and businesses must pay to the government. Governments in Australia collect taxes at the federal, state and local levels.",
       "Tax pays for public services that many people use, such as schools, hospitals, roads and welfare payments. Welfare payments support people who cannot fully support themselves, for example some people who are unemployed or retired.",
@@ -10071,6 +10347,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-tax-file-numbers-tax": {
     "title": "Tax file numbers and tax returns",
+    "summary": "What a tax file number is for, how an employer takes tax from each pay, and how a tax return can lead to a refund.",
     "card": [
       "A young person who starts a job needs a tax file number (TFN). It is a personal number that the Australian Taxation Office (ATO) uses to keep track of their tax.",
       "When they start the job, the worker gives their TFN to their employer. The employer then takes tax out of each pay and sends it to the government.",
@@ -10104,6 +10381,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-children-s-rights": {
     "title": "Children's rights",
+    "summary": "What a right is, some of the rights the United Nations Convention on the Rights of the Child sets out, and what ratifying it commits Australia to do.",
     "card": [
       "A right is something a person is entitled to have or do. Children have human rights as people, and they also need extra protection because they are young and can be vulnerable.",
       "The United Nations Convention on the Rights of the Child is an international agreement. It sets out special protections for everyone under 18.",
@@ -10132,6 +10410,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-legal-capacity-age": {
     "title": "Legal capacity and age",
+    "summary": "What legal capacity is, why the law grants rights and duties by age, and the ages for a learner licence and voting in NSW.",
     "card": [
       "Legal capacity is a person's ability to hold legal rights and duties. It lets a person do things the law recognises, such as make a binding contract or be responsible for their actions.",
       "The law grants many rights and duties by age. A person gains them as they grow older, because the law assumes older people are better able to make decisions and take responsibility.",
@@ -10165,6 +10444,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-young-people-police": {
     "title": "Young people and the police",
+    "summary": "Young people's rights with police: to ask why, have a support person, ask for a lawyer and stay silent, and when they may have to give their name and address.",
     "card": [
       "Police have powers to stop, question and search people, but young people also have rights when police deal with them. Police must act within the law.",
       [
@@ -10207,6 +10487,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-elements-crime": {
     "title": "Elements of a crime",
+    "summary": "What a guilty act and a guilty mind are, and what the prosecution must prove to convict someone of most crimes.",
     "card": [
       "The prosecution is the side that brings the charge. To convict someone, it must prove the case. The accused does not have to prove they are innocent.",
       [
@@ -10246,6 +10527,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-punishments": {
     "title": "Punishments",
+    "summary": "The aims behind punishments such as fines and prison: specific and general deterrence, protecting the community, rehabilitating offenders and showing disapproval of the act.",
     "card": [
       [
         "Deterrence",
@@ -10281,6 +10563,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-alternative-dispute-resolution": {
     "title": "Alternative dispute resolution",
+    "summary": "How mediation, conciliation and arbitration settle disputes outside a courtroom, and who makes the final decision in each.",
     "card": [
       [
         "Mediation",
@@ -10318,6 +10601,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-circle-sentencing": {
     "title": "Circle sentencing",
+    "summary": "How circle sentencing decides the sentence for an adult Aboriginal person in some NSW Local Courts, who takes part, who makes the final decision, and what the process aims for.",
     "card": [
       "Circle sentencing is a way of deciding the sentence for an adult Aboriginal person who has pleaded guilty or been found guilty. It is used in some NSW Local Courts, and the offender must agree to take part.",
       "The people sit in a circle instead of at the usual court tables. The magistrate, Aboriginal Elders, the offender, the victim if they choose to come, and other community members all take part.",
@@ -10351,6 +10635,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-businesses-promote": {
     "title": "Why businesses promote",
+    "summary": "What promotion is, what informing, persuading and reminding customers each involve, and which purpose matters most for new products.",
     "card": [
       "Promotion is how a business communicates with customers about its goods and services. Businesses do it for three main purposes.",
       [
@@ -10387,6 +10672,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-target-markets-differentiation": {
     "title": "Target markets and differentiation",
+    "summary": "What a target market is, and how a business can use price, quality, design or brand to make its product stand out to that group.",
     "card": [
       [
         "Target market",
@@ -10426,6 +10712,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-promotion-techniques": {
     "title": "Promotion techniques",
+    "summary": "What advertising, sales promotion, personal selling and publicity each involve, and whether the business controls what is said in advertising and in publicity.",
     "card": [
       [
         "Advertising",
@@ -10458,6 +10745,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-misleading-advertising": {
     "title": "Misleading advertising",
+    "summary": "How an ad can mislead by what it says or leaves out, and what false claims, bait advertising and hidden conditions are under the Australian Consumer Law.",
     "card": [
       "The Australian Consumer Law (ACL) bans businesses from making false or misleading claims in ads. A claim can mislead by what it says, or by what it leaves out.",
       [
@@ -10500,6 +10788,7 @@ MADE_BANKS.ecb = {
   },
   "ecb-advertising-children": {
     "title": "Advertising to children",
+    "summary": "Why children are easier to influence than adults, and what the Ad Standards codes say about harmful ads, putting pressure on children and marking ads clearly.",
     "card": [
       "Children are easier to influence than adults. They may not tell an ad from other content, or see that its aim is to sell.",
       "Ad Standards is the body that handles complaints about ads in Australia. Its codes set the rules for ads aimed at children.",

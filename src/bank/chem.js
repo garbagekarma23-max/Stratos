@@ -3117,6 +3117,7 @@ MADE_BANKS.chem = {
   },
   "chem-isotopes-relative-atomic-mass": {
     "title": "Isotopes and relative atomic mass",
+    "summary": "What isotopes and relative isotopic mass are, what a mass spectrometer measures, and how to calculate relative atomic mass from isotopic masses and their abundances.",
     "card": [
       "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons. They have different masses.",
       "Relative isotopic mass compares the mass of an isotope with carbon-12. One unit is one twelfth of the mass of a carbon-12 atom.",
@@ -3145,6 +3146,7 @@ MADE_BANKS.chem = {
   },
   "chem-mole": {
     "title": "The mole",
+    "summary": "What a mole and the Avogadro constant are, what molar mass means, and how to link moles, mass and molar mass with n = m/M.",
     "card": [
       "The mole (mol) is the unit for amount of substance. One mole of any particle is 6.02 × 10²³ particles. The Avogadro constant, N_A, is 6.02 × 10²³ mol⁻¹.",
       "The particles can be atoms, molecules or ions. So 1 mol of carbon atoms and 1 mol of water molecules each hold 6.02 × 10²³ particles.",
@@ -3168,6 +3170,7 @@ MADE_BANKS.chem = {
   },
   "chem-molar-mass-percentage-composition": {
     "title": "Molar mass and percentage composition",
+    "summary": "How to work out the molar mass of a compound from its formula, and the percentage by mass of an element in it, such as oxygen in CaCO₃.",
     "card": [
       "The molar mass of a compound is the mass of one mole of it, in g/mol. Add up the molar masses of all the atoms in its formula.",
       "Count each atom using the subscripts. In CaCO₃ there is 1 Ca, 1 C and 3 O. With Ca = 40.1, C = 12.0 and O = 16.0, M = 40.1 + 12.0 + 48.0 = 100.1 g/mol.",
@@ -3191,6 +3194,7 @@ MADE_BANKS.chem = {
   },
   "chem-empirical-molecular-formulas": {
     "title": "Empirical and molecular formulas",
+    "summary": "What empirical and molecular formulas show, and how to find the first from the masses of the elements and the second from the compound's molar mass.",
     "card": [
       ["Empirical formula", "the simplest whole-number ratio of atoms of each element in a compound."],
       [
@@ -3217,6 +3221,7 @@ MADE_BANKS.chem = {
   },
   "chem-water-earth": {
     "title": "Water on Earth",
+    "summary": "The three states water takes at Earth's surface, and why only a small part of it is fresh water that people can reach and drink.",
     "card": [
       "Water exists in all three states at Earth's surface. It is solid as ice and snow, liquid in oceans, rivers and groundwater, and gas as water vapour in the air.",
       "Most of Earth's water is in the oceans. Ocean water is salty, so it is not fit to drink without treatment.",
@@ -3250,6 +3255,7 @@ MADE_BANKS.chem = {
   },
   "chem-water-s-unusual-properties": {
     "title": "Water's unusual properties",
+    "summary": "What a hydrogen bond between water molecules is, and how it explains water's high boiling point compared with similar compounds and why ice floats.",
     "card": [
       "A water molecule is polar. The hydrogen atoms of one molecule are attracted to the oxygen atom of a neighbour. This attraction is a hydrogen bond, and it is stronger than the weak forces between most small molecules.",
       "Compare the hydrides of Group 16: H2S, H2Se and H2Te. Their boiling points rise as the molecules get larger. Water breaks this pattern and boils at a much higher temperature than all of them, because extra energy is needed to overcome its hydrogen bonds.",
@@ -3293,6 +3299,7 @@ MADE_BANKS.chem = {
   },
   "chem-specific-heat-capacity": {
     "title": "Specific heat capacity",
+    "summary": "What specific heat capacity means, how to calculate the energy needed to change a temperature, and why water warms and cools more slowly than most metals.",
     "card": [
       "Specific heat capacity is the energy needed to raise the temperature of 1 g of a substance by 1 °C. Its unit is J g⁻¹ °C⁻¹.",
       "Energy needed = mass × specific heat capacity × temperature change, or q = mcΔT.",
@@ -3321,6 +3328,7 @@ MADE_BANKS.chem = {
   },
   "chem-latent-heat-vaporisation": {
     "title": "Latent heat of vaporisation",
+    "summary": "What latent heat of vaporisation is, why water's is high, and how evaporation cools the body and helps limit how warm oceans and lakes get.",
     "card": [
       "Latent heat of vaporisation is the energy needed to change a liquid into a gas at its boiling point or during evaporation, with no change in temperature. The energy is used to separate particles, not to speed them up.",
       "Water has a high latent heat of vaporisation. Many hydrogen bonds between water molecules must be broken before a molecule can escape as vapour.",
@@ -3354,6 +3362,7 @@ MADE_BANKS.chem = {
   },
   "chem-oxidation-reduction-2": {
     "title": "Oxidation and reduction",
+    "summary": "What oxidation and reduction mean in terms of electrons and oxidation numbers, and the steps for balancing a half-equation in acidic conditions.",
     "card": [
       [
         "Oxidation",
@@ -3388,6 +3397,7 @@ MADE_BANKS.chem = {
   },
   "chem-reactivity-series-corrosion": {
     "title": "The reactivity series of metals",
+    "summary": "How the reactivity series ranks metals by how easily they lose electrons, and how to use it to predict which metal displaces another from solution.",
     "card": [
       "The reactivity series ranks metals by how easily they lose electrons to form positive ions. The metal at the top loses electrons most easily, so it is the most reactive.",
       "A more reactive metal displaces a less reactive metal from a solution of its ions. The more reactive metal goes into solution as ions and the less reactive metal forms as a solid.",
@@ -3421,6 +3431,7 @@ MADE_BANKS.chem = {
   },
   "chem-corrosion-simple-cells": {
     "title": "Corrosion and simple cells",
+    "summary": "How iron rusts as a redox reaction with oxygen and water, and how a simple cell uses redox at an anode and a cathode to produce electrical energy.",
     "card": [
       [
         "Corrosion",
@@ -3463,6 +3474,7 @@ MADE_BANKS.chem = {
   },
   "chem-concentration-2": {
     "title": "Concentration",
+    "summary": "How to calculate molar and mass concentration, what the percentages %(m/v) and %(v/v) and parts per million mean, and how to convert between units using molar mass.",
     "card": [
       "Concentration is the amount of solute in a given amount of solution. Solute is the substance that dissolves. The volume used is that of the whole solution, not of the solvent alone.",
       "Molar concentration is in mol/L: c = n ÷ V, with V in litres. Mass concentration is in g/L: mass of solute in grams ÷ volume of solution in litres.",
@@ -3486,6 +3498,7 @@ MADE_BANKS.chem = {
   },
   "chem-water-as-solvent": {
     "title": "Solubility",
+    "summary": "What solubility and a saturated solution are, how to read a solubility curve, and how temperature affects the solubility of most solids and of gases.",
     "card": [
       "Solubility is the maximum mass of a solute that dissolves in a given amount of solvent at a set temperature, such as g per 100 g of water. A solution holding that maximum is saturated.",
       "A solubility curve plots solubility against temperature. A point on the curve is a saturated solution. A point below it is unsaturated, and more solute can still dissolve.",
@@ -3537,6 +3550,7 @@ MADE_BANKS.chem = {
   },
   "chem-precipitation-reactions-2": {
     "title": "Removing impurities from water",
+    "summary": "How to choose a chemical that turns an unwanted ion in water into an insoluble solid, using a solubility table, and how filtration then removes it.",
     "card": [
       "An unwanted ion in water can be removed by adding a chemical that forms a precipitate with it. A precipitate is an insoluble solid that forms when two solutions are mixed.",
       "Choose a reagent whose ions combine with the unwanted ion to make an insoluble compound, using a solubility table to check. The reagent's other ion should stay dissolved and be harmless: sodium, potassium and nitrate compounds are all soluble.",
@@ -3570,6 +3584,7 @@ MADE_BANKS.chem = {
   },
   "chem-volumetric-analysis": {
     "title": "Volumetric analysis",
+    "summary": "How a titration finds an unknown concentration, what the standard solution, titre, equivalence point and end point are, and the steps of the calculation.",
     "card": [
       "Volumetric analysis finds an unknown concentration by measuring volumes. In a titration, a solution is added from a burette to a measured volume of another solution in a conical flask, until the reaction is complete.",
       "One solution is a standard solution, which has an accurately known concentration. The standard is often in the burette, but it can be in the flask instead. The volume delivered from the burette at the end point is the titre.",
@@ -3598,6 +3613,7 @@ MADE_BANKS.chem = {
   },
   "chem-salts-water-soil": {
     "title": "Salts in water and soil",
+    "summary": "Where the salts and heavy metals in water and soil come from, and how electrical conductivity shows how salty a sample is.",
     "card": [
       "Water and soil contain dissolved salts. Many are minerals that come from rocks, such as calcium, magnesium and sodium salts.",
       "Heavy metals such as lead, mercury and cadmium can also get into water and soil. Mining, industry and old pipes are common sources.",
@@ -3631,6 +3647,7 @@ MADE_BANKS.chem = {
   },
   "chem-water-crystallisation": {
     "title": "Water of crystallisation",
+    "summary": "What hydrated and anhydrous salts are, and how heating a hydrated salt and weighing it gives the number of water molecules in its formula.",
     "card": [
       "Some salt crystals hold water molecules inside their structure. This is water of crystallisation, and the salt is called hydrated. It is written with a dot, such as CuSO4·5H2O.",
       "Heating a hydrated salt drives off the water as vapour. The solid left behind is the anhydrous salt, which has no water in it.",
@@ -3659,6 +3676,7 @@ MADE_BANKS.chem = {
   },
   "chem-stoichiometry": {
     "title": "Mass-mass stoichiometry",
+    "summary": "How to use a balanced equation to work out the mass of one substance from the mass of another, by changing between mass and moles.",
     "card": [
       "A balanced equation shows the mole ratio of the substances. In 2H2 + O2 → 2H2O, 2 mol of H2 react with 1 mol of O2 to make 2 mol of H2O.",
       "Equations give ratios of moles, not of masses. To use the ratio, first change the given mass to moles using n = m ÷ M.",
@@ -3687,6 +3705,7 @@ MADE_BANKS.chem = {
   },
   "chem-aims-hypotheses-models-theories": {
     "title": "Aims, hypotheses, models and theories",
+    "summary": "What an aim, a hypothesis, a model, a theory and a law each are in science, and how a theory differs from a law.",
     "card": [
       [
         "Aim",
@@ -3732,6 +3751,7 @@ MADE_BANKS.chem = {
   },
   "chem-accuracy-precision-validity": {
     "title": "Accuracy, precision and validity",
+    "summary": "What accuracy, precision and validity each mean in an investigation, and how results can be precise but not accurate.",
     "card": [
       [
         "Accuracy",
@@ -3774,6 +3794,7 @@ MADE_BANKS.chem = {
   },
   "chem-repeatability-reproducibility": {
     "title": "Repeatability and reproducibility",
+    "summary": "What repeatability and reproducibility mean, what repeating trials helps to show, and why results that other groups can reproduce are more trustworthy.",
     "card": [
       [
         "Repeatability",
@@ -3810,6 +3831,7 @@ MADE_BANKS.chem = {
   },
   "chem-errors-limitations": {
     "title": "Errors and limitations",
+    "summary": "How random and systematic errors affect measurements, which one averaging helps to reduce, and why the limitations of a method should be reported.",
     "card": [
       [
         "Random error",
@@ -3852,6 +3874,7 @@ MADE_BANKS.chem = {
   },
   "chem-atomic-structure-2": {
     "title": "Atomic structure",
+    "summary": "What atomic number and mass number count, what isotopes are, and how an ion's charge comes from its numbers of protons and electrons.",
     "card": [
       "An atom has a nucleus of protons and neutrons, with electrons around it. Protons have a positive charge, electrons a negative charge, and neutrons have no charge.",
       [
@@ -3884,6 +3907,7 @@ MADE_BANKS.chem = {
   },
   "chem-periodic-table-s-layout": {
     "title": "The periodic table's layout",
+    "summary": "How the periodic table is ordered by atomic number, what its groups and periods are, and where the alkali metals, noble gases and f-block elements sit.",
     "card": [
       "The periodic table lists the elements in order of increasing atomic number, starting with hydrogen.",
       [
@@ -3923,6 +3947,7 @@ MADE_BANKS.chem = {
   },
   "chem-critical-elements": {
     "title": "Critical elements",
+    "summary": "What makes an element critical, what helium, phosphorus and rare-earth metals are used for, what can limit their supply, and how recycling makes supplies last longer.",
     "card": [
       "A critical element is one that industry and society need but that is scarce or hard to get. Supply can be limited by small deposits, by mining in only a few places, or by how hard it is to extract.",
       "Helium is used to cool the magnets in MRI scanners. Phosphorus is used in fertiliser, and farming needs it to grow crops. Rare-earth metals are used in magnets, phone screens and wind turbines.",
@@ -3956,6 +3981,7 @@ MADE_BANKS.chem = {
   },
   "chem-lewis-structures": {
     "title": "Lewis structures",
+    "summary": "What the lines and dots in a Lewis structure stand for, and how to draw one by counting valence electrons, including molecules with double and triple bonds.",
     "card": [
       "A Lewis structure shows the valence electrons of a molecule. Each line is a bonding pair shared between two atoms. Each pair of dots is a lone pair on one atom.",
       "To draw one, count the total valence electrons from all atoms. Join the atoms with single bonds, then place lone pairs so that each atom has a full outer shell.",
@@ -3984,6 +4010,7 @@ MADE_BANKS.chem = {
   },
   "chem-molecular-shapes": {
     "title": "Molecular shapes",
+    "summary": "How repelling electron pairs set a molecule's shape, and how counting bonding pairs and lone pairs gives linear, tetrahedral, pyramidal and bent shapes.",
     "card": [
       "Electron pairs around a central atom repel each other. They move as far apart as possible, and this sets the shape of the molecule.",
       "Count the bonding pairs and lone pairs around the central atom. Each double or triple bond counts as one region, in the same way as a single bond.",
@@ -4015,6 +4042,7 @@ MADE_BANKS.chem = {
   },
   "chem-polarity-bonds-molecules": {
     "title": "Polarity of bonds and molecules",
+    "summary": "What electronegativity is and how it changes across the periodic table, what makes a bond polar or non-polar, and how a molecule's shape decides whether it is polar.",
     "card": [
       "Electronegativity is how strongly an atom pulls shared electrons towards itself. It rises across a period and up a group, so fluorine is the highest, and chlorine is higher than hydrogen.",
       [
@@ -4057,6 +4085,7 @@ MADE_BANKS.chem = {
   },
   "chem-properties-molecular-substances": {
     "title": "Properties of molecular substances",
+    "summary": "Why substances made of separate molecules have low melting and boiling points and do not conduct electricity, and what state many of them are in at room temperature.",
     "card": [
       "A molecular substance is made of separate molecules. The atoms within each molecule are held by strong covalent bonds. The molecules are held to each other by much weaker forces.",
       "To melt or boil a molecular substance, only these weak forces between molecules must be overcome. The covalent bonds stay intact. So melting and boiling points are low.",
@@ -4090,6 +4119,7 @@ MADE_BANKS.chem = {
   },
   "chem-covalent-network-lattices": {
     "title": "Diamond and graphite",
+    "summary": "How carbon atoms are bonded in diamond and graphite, and how this explains their hardness, whether they conduct electricity, and what each is used for.",
     "card": [
       "Diamond and graphite are both made only of carbon atoms. Each is a covalent network: atoms are joined by strong covalent bonds in a huge continuous lattice, not in small separate molecules.",
       [
@@ -4129,6 +4159,7 @@ MADE_BANKS.chem = {
   },
   "chem-metallic-bonding-2": {
     "title": "Metallic bonding",
+    "summary": "What metallic bonding is, and how it explains why metals conduct electricity and heat, shine and can be hammered into shape, and why most have high melting points.",
     "card": [
       "A metal is a lattice of positive metal ions. Their outer electrons leave the atoms and move freely between the ions as delocalised electrons, often called a sea of electrons.",
       "Metallic bonding is the electrostatic attraction between the positive ions and the delocalised electrons. It is generally strong, so most metals have high melting points.",
@@ -4162,6 +4193,7 @@ MADE_BANKS.chem = {
   },
   "chem-reactivity-metals": {
     "title": "Reactivity of metals",
+    "summary": "What the reactivity of a metal means, how experiments compare it, and where metals such as potassium, magnesium and copper sit in the reactivity series.",
     "card": [
       "Reactivity is how readily a metal reacts with other substances, such as water, acids and oxygen. A more reactive metal reacts faster and more vigorously.",
       "Reactivity is found by experiment. Students compare what they see, such as how fast bubbles form or how quickly a metal tarnishes, under the same conditions.",
@@ -4190,6 +4222,7 @@ MADE_BANKS.chem = {
   },
   "chem-metal-recycling": {
     "title": "Metal recycling",
+    "summary": "How used metal is recycled, how a circular economy differs from a linear one, and how recycling saves ore and usually saves energy too.",
     "card": [
       "Metal recycling collects used metal, melts it and makes it into new products. This avoids mining and processing new ore, which is rock that contains a metal.",
       "A circular economy keeps materials in use by reusing and recycling them. A linear economy takes resources, makes a product and throws it away.",
@@ -4223,6 +4256,7 @@ MADE_BANKS.chem = {
   },
   "chem-properties-ionic-compounds": {
     "title": "Properties of ionic compounds",
+    "summary": "How the lattice of ions in an ionic compound explains its high melting point, its brittleness, and why it conducts only when molten or dissolved in water.",
     "card": [
       "An ionic compound is a lattice of positive and negative ions held together by strong electrostatic attraction. A lot of energy is needed to pull the ions apart.",
       [
@@ -4265,6 +4299,7 @@ MADE_BANKS.chem = {
   },
   "chem-writing-ionic-formulas": {
     "title": "Writing ionic formulas",
+    "summary": "How to use ion charges to write the formula of an ionic compound, when a polyatomic ion needs brackets, and how to name the compound.",
     "card": [
       "An ionic compound has no overall charge. The total positive charge from the cations must equal the total negative charge from the anions.",
       "To write a formula, find the charge on each ion, then choose the numbers of each ion that cancel out. Write the cation first. Magnesium (Mg²⁺) and chloride (Cl⁻) need one Mg²⁺ and two Cl⁻, so the formula is MgCl₂.",
@@ -4288,6 +4323,7 @@ MADE_BANKS.chem = {
   },
   "chem-like-dissolves-like": {
     "title": "Like dissolves like",
+    "summary": "What polar and non-polar molecules are, and which solutes tend to dissolve in polar solvents such as water or in non-polar solvents such as hexane.",
     "card": [
       "A polar molecule has an uneven spread of charge, so one end is slightly positive and the other slightly negative. A non-polar molecule has an even spread of charge.",
       "Polar solutes tend to dissolve in polar solvents, such as water. Many ionic compounds, such as sodium chloride, also dissolve in water, as the water molecules attract the ions.",
@@ -4321,6 +4357,7 @@ MADE_BANKS.chem = {
   },
   "chem-chromatography": {
     "title": "Chromatography",
+    "summary": "How chromatography separates a mixture using a stationary phase and a mobile phase, what decides how far each component travels, and what one spot or several can show about purity.",
     "card": [
       "Chromatography separates the components of a mixture. The sample sits on a stationary phase, such as paper, and a mobile phase, the solvent, moves through it.",
       "Components can differ in how strongly they are attracted to the stationary phase and how well they dissolve in the mobile phase. So they can travel different distances.",
@@ -4354,6 +4391,7 @@ MADE_BANKS.chem = {
   },
   "chem-rf-values": {
     "title": "Rf values",
+    "summary": "How to calculate the Rf value of a chromatography spot, what Rf depends on, and what a match with a known value can suggest about a substance.",
     "card": [
       "The Rf value of a spot is the distance the spot travelled divided by the distance the solvent travelled. Both are measured from the starting line.",
       "Rf = distance moved by the spot ÷ distance moved by the solvent front. Rf has no units, and it is between 0 and 1.",
@@ -4382,6 +4420,7 @@ MADE_BANKS.chem = {
   },
   "chem-hydrocarbons": {
     "title": "Families of organic compounds",
+    "summary": "The bonds or groups of atoms that define five families of organic compounds: alkanes, alkenes, haloalkanes, alcohols and carboxylic acids.",
     "card": [
       "Organic compounds are built on chains of carbon atoms. A family is a group of compounds that share a general formula and a similar set of properties.",
       [
@@ -4414,6 +4453,7 @@ MADE_BANKS.chem = {
   },
   "chem-functional-groups": {
     "title": "Structural and semi-structural formulas",
+    "summary": "How structural and semi-structural formulas show the way atoms are joined, and how to tell an alcohol's -OH group from the -COOH group of a carboxylic acid.",
     "card": [
       "A molecular formula, such as C2H6O, counts each atom but hides how they are joined. Structural and semi-structural formulas show the joins, including the functional group: the atoms that set a family apart.",
       [
@@ -4448,6 +4488,7 @@ MADE_BANKS.chem = {
   },
   "chem-naming-simple-organic-compounds": {
     "title": "Naming simple organic compounds",
+    "summary": "How the stem, ending, numbers and prefixes in an IUPAC name show a compound's chain length, bonds or family, positions on the chain, and any halogens attached.",
     "card": [
       "An IUPAC name has a stem for the number of carbons in the longest chain: meth (1), eth (2), prop (3), but (4), pent (5), hex (6).",
       "The ending shows the bonds or family. -ane means only single bonds between carbons, and -ene means a C=C double bond. -ol means an alcohol, and -oic acid means a carboxylic acid.",
@@ -4476,6 +4517,7 @@ MADE_BANKS.chem = {
   },
   "chem-organic-chemicals-from-plants": {
     "title": "Organic chemicals from plants",
+    "summary": "How plant biomass compares with crude oil as a source of organic chemicals, what chemists can make from it, and what growing and processing it still needs.",
     "card": [
       "Biomass is material from living or recently living things, such as wood, crop waste and algae. Plants build their biomass from carbon dioxide and water, using energy from sunlight.",
       "Crude oil is the source of most organic chemicals today. It formed over millions of years and cannot be replaced in a human lifetime, so it is non-renewable.",
@@ -4509,6 +4551,7 @@ MADE_BANKS.chem = {
   },
   "chem-organic-materials-everyday-life": {
     "title": "Organic materials in everyday life",
+    "summary": "What organic compounds are, and where they turn up in fabrics, foods, medicines, cosmetics, pesticides and car parts.",
     "card": [
       "Organic compounds are built around carbon atoms, usually joined to hydrogen and often to oxygen, nitrogen or other elements. Many everyday materials are made of them.",
       "Fabrics such as cotton, wool and nylon are organic. So are foods such as sugars, fats and proteins.",
@@ -4532,6 +4575,7 @@ MADE_BANKS.chem = {
   },
   "chem-addition-condensation-polymers": {
     "title": "Addition and condensation polymers",
+    "summary": "How addition and condensation polymers form from different kinds of monomers, and how to classify a polymer by whether a small molecule is given off.",
     "card": [
       [
         "Addition",
@@ -4571,6 +4615,7 @@ MADE_BANKS.chem = {
   },
   "chem-thermoplastics-thermosets": {
     "title": "Thermoplastics and thermosets",
+    "summary": "How the forces or cross-links between polymer chains differ in thermoplastics and thermosets, and what heating does to each.",
     "card": [
       [
         "Thermoplastic",
@@ -4610,6 +4655,7 @@ MADE_BANKS.chem = {
   },
   "chem-designing-polymers": {
     "title": "Designing polymers",
+    "summary": "How the choice of monomer, chain length and branching affects a plastic's strength, flexibility, melting point and density, so that chemists can match it to a use.",
     "card": [
       [
         "Monomer",
@@ -4652,6 +4698,7 @@ MADE_BANKS.chem = {
   },
   "chem-fossil-plastics-bioplastics": {
     "title": "Fossil plastics and bioplastics",
+    "summary": "How fossil plastics such as PVC and bioplastics such as polylactic acid (PLA) differ in where their monomers come from, and which kinds can be composted or recycled.",
     "card": [
       [
         "Fossil plastic",
@@ -4691,6 +4738,7 @@ MADE_BANKS.chem = {
   },
   "chem-linear-circular-economies-plastics": {
     "title": "Linear and circular economies",
+    "summary": "What happens to plastic in a linear and a circular economy, and how better design, and splitting some polymers with water (hydrolysis), can help plastic be used again.",
     "card": [
       [
         "Linear economy",
@@ -4730,6 +4778,7 @@ MADE_BANKS.chem = {
   },
   "chem-primary-secondary-data": {
     "title": "Primary and secondary data",
+    "summary": "What primary and secondary data are, how the same measurement can be either, and why secondary data must be judged before it is used.",
     "card": [
       [
         "Primary data",
@@ -4769,6 +4818,7 @@ MADE_BANKS.chem = {
   },
   "chem-evidence-opinion-anecdote": {
     "title": "Evidence, opinion and anecdote",
+    "summary": "What separates scientific evidence from opinion and anecdote, and why only evidence can settle a scientific question, even though the other two can suggest ideas to test.",
     "card": [
       [
         "Evidence",
@@ -4811,6 +4861,7 @@ MADE_BANKS.chem = {
   },
   "chem-quality-evidence": {
     "title": "Quality of evidence",
+    "summary": "What makes evidence valid and a source authoritative, how random and systematic errors differ, and what bias is and how checking a study can help spot it.",
     "card": [
       [
         "Valid",
@@ -4856,6 +4907,7 @@ MADE_BANKS.chem = {
   },
   "chem-br-nsted-lowry-acids": {
     "title": "Brønsted-Lowry acids and bases",
+    "summary": "What Brønsted-Lowry acids and bases do with protons, how to spot each one in a reaction, and what makes an acid polyprotic.",
     "card": [
       ["Acid", "a substance that donates a proton (H⁺) to another substance. A proton here is a hydrogen ion."],
       [
@@ -4895,6 +4947,7 @@ MADE_BANKS.chem = {
   },
   "chem-strong-weak-acids-2": {
     "title": "Strong and weak acids",
+    "summary": "How strong and weak acids and bases differ in how far they ionise or react in water, and how strength differs from concentration.",
     "card": [
       [
         "Strong acid",
@@ -4937,6 +4990,7 @@ MADE_BANKS.chem = {
   },
   "chem-amphiprotic-substances": {
     "title": "Amphiprotic substances",
+    "summary": "What an amphiprotic substance is, what it needs to act as an acid or a base, and how water takes each role with HCl and NH₃.",
     "card": [
       "An amphiprotic substance can donate a proton (H⁺) and can also accept one. So it can act as an acid or as a base.",
       "To donate, it needs a hydrogen it can lose. To accept, it needs a lone pair of electrons to bond to H⁺. Water and HCO₃⁻ have both.",
@@ -4970,6 +5024,7 @@ MADE_BANKS.chem = {
   },
   "chem-neutralisation": {
     "title": "Neutralisation",
+    "summary": "What neutralisation is, which products an acid makes with a hydroxide and with a carbonate, and how antacid tablets neutralise some of the excess acid in the stomach.",
     "card": [
       "Neutralisation is a reaction in which an acid reacts with a base and the acidic properties are used up. The products include a salt, which is an ionic compound made from the acid's negative ion and the base's positive ion.",
       ["Acid and hydroxide", "makes a salt and water. For example, HCl + NaOH → NaCl + H₂O."],
@@ -5006,6 +5061,7 @@ MADE_BANKS.chem = {
   },
   "chem-ph-scale": {
     "title": "The pH scale",
+    "summary": "How pH is calculated from hydronium ion concentration, why pure water has pH 7 at 25 °C, and how to find the pH of strong acids and bases.",
     "card": [
       "pH = -log₁₀[H₃O⁺], where [H₃O⁺] is the hydronium ion concentration in mol L⁻¹. The scale is logarithmic, so a change of 1 pH unit means the concentration changes by a factor of 10.",
       "At 25 °C, the ionic product of water is Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴. In pure water, [H₃O⁺] = [OH⁻] = 1.0 × 10⁻⁷ M, so the pH is 7. This is neutral.",
@@ -5034,6 +5090,7 @@ MADE_BANKS.chem = {
   },
   "chem-indicators-ph-meters": {
     "title": "Indicators and pH meters",
+    "summary": "How natural indicators, commercial indicators and pH meters each measure pH, how exact their readings are, why meters need calibrating, and how accuracy differs from precision.",
     "card": [
       [
         "Natural indicator",
@@ -5076,6 +5133,7 @@ MADE_BANKS.chem = {
   },
   "chem-acidification-oceans": {
     "title": "Acid rain and ocean acidity",
+    "summary": "Why unpolluted rain is slightly acidic, how sulfur dioxide and nitrogen oxides cause acid rain, and how carbon dioxide from the air is lowering the ocean's pH.",
     "card": [
       "Carbon dioxide in the air dissolves in rain and forms carbonic acid, a weak acid. This makes unpolluted rain naturally slightly acidic, with a pH a little below 7.",
       "Burning fuels and smelting metals release sulfur dioxide and nitrogen oxides. These dissolve in water to form stronger acids, so acid rain has a lower pH than natural rain.",
@@ -5109,6 +5167,7 @@ MADE_BANKS.chem = {
   },
   "chem-greenhouse-gases": {
     "title": "Greenhouse gases",
+    "summary": "How carbon dioxide, methane and water vapour absorb infrared radiation and warm the lower atmosphere, and why nitrogen and oxygen add almost nothing to this warming.",
     "card": [
       "Sunlight warms Earth's surface. The warm surface gives off energy as infrared radiation: invisible radiation that carries energy and warms what absorbs it.",
       "Greenhouse gases absorb some of this infrared radiation and send some of it back towards the surface. This warms the lower atmosphere.",
@@ -5142,6 +5201,7 @@ MADE_BANKS.chem = {
   },
   "chem-gas-pressure-standard-conditions": {
     "title": "Gas pressure and standard conditions",
+    "summary": "What causes gas pressure and what raises it, its units of pascals and kilopascals, and what standard laboratory conditions are and why chemists use them.",
     "card": [
       "Pressure is force divided by the area it acts on. Gas pressure comes from particles hitting the walls of their container.",
       "The unit of pressure is the pascal (Pa). One kilopascal (kPa) is 1000 Pa.",
@@ -5170,6 +5230,7 @@ MADE_BANKS.chem = {
   },
   "chem-stoichiometry-with-gases": {
     "title": "Stoichiometry with gases",
+    "summary": "How to use the mole ratio in a balanced equation to find an unknown mass, or an unknown gas volume at standard laboratory conditions.",
     "card": [
       "The coefficients in a balanced equation give the mole ratio of the substances. In 2H2 + O2 → 2H2O, 2 mol of H2 reacts with 1 mol of O2.",
       "To find an unknown, first change the given quantity to moles. Use n = m ÷ M for a mass, where M is molar mass.",
@@ -5193,6 +5254,7 @@ MADE_BANKS.chem = {
   },
   "chem-fossil-fuels-biofuels": {
     "title": "Fossil fuels and biofuels",
+    "summary": "What fossil fuels such as coal and biofuels such as bioethanol are made from, and why one kind is non-renewable while the other can be replaced quickly.",
     "card": [
       [
         "Fossil fuel",
@@ -5232,6 +5294,7 @@ MADE_BANKS.chem = {
   },
   "chem-energy-from-food": {
     "title": "Energy from food",
+    "summary": "Roughly how much energy one gram of carbohydrate, protein or fat releases, and how to use these values to calculate the energy in a food.",
     "card": [
       "Carbohydrates, proteins and fats are the main fuels in food. The body breaks them down and uses the energy they release.",
       "Energy values are measured in kilojoules per gram (kJ/g). This is the energy released from one gram of the nutrient.",
@@ -5260,6 +5323,7 @@ MADE_BANKS.chem = {
   },
   "chem-photosynthesis-respiration": {
     "title": "Photosynthesis and respiration",
+    "summary": "What goes into and comes out of photosynthesis and cellular respiration, how the two run in opposite directions, and whether each takes in or releases energy.",
     "card": [
       [
         "Photosynthesis",
@@ -5294,6 +5358,7 @@ MADE_BANKS.chem = {
   },
   "chem-making-bioethanol": {
     "title": "Making bioethanol",
+    "summary": "How yeast ferments glucose to make ethanol, why the mixture has only a low percentage of ethanol, and how distillation concentrates it for use as fuel.",
     "card": [
       [
         "Fermentation",
@@ -5333,6 +5398,7 @@ MADE_BANKS.chem = {
   },
   "chem-combustion": {
     "title": "Combustion",
+    "summary": "How complete and incomplete combustion differ in the oxygen available, the products formed and the energy released.",
     "card": [
       "Combustion is a fuel reacting with oxygen and releasing energy as heat and light.",
       ["Complete combustion", "happens with plenty of oxygen. A hydrocarbon gives carbon dioxide and water only."],
@@ -5364,6 +5430,7 @@ MADE_BANKS.chem = {
   },
   "chem-limiting-reactants": {
     "title": "Limiting reactants",
+    "summary": "What limiting and excess reactants are, how to work out which reactant is limiting, and how to use it to calculate how much product forms.",
     "card": [
       [
         "Limiting reactant",
@@ -5400,6 +5467,7 @@ MADE_BANKS.chem = {
   },
   "chem-stoichiometry-fuels": {
     "title": "Stoichiometry of fuels",
+    "summary": "How to calculate the mass, gas volume or energy produced when a fuel burns, using moles and the ratio in the balanced equation.",
     "card": [
       "The coefficients in a balanced equation give mole ratios. For C3H8 + 5O2 → 3CO2 + 4H2O, 1 mol of propane makes 3 mol of carbon dioxide.",
       "Moles of a substance = mass ÷ molar mass (n = m/M). Energy released = moles of fuel × energy per mole.",
@@ -5423,6 +5491,7 @@ MADE_BANKS.chem = {
   },
   "chem-thermochemical-equations": {
     "title": "Thermochemical equations",
+    "summary": "What a thermochemical equation shows, including the enthalpy change ΔH, and what happens to ΔH when the equation is multiplied or reversed.",
     "card": [
       "A thermochemical equation is a balanced equation that also gives ΔH, the enthalpy change, in kJ mol⁻¹. It includes state symbols, such as (g) or (l), because the state affects the energy.",
       "Here kJ mol⁻¹ means per mole of reaction as written, with the amounts shown by the coefficients. For C(s) + O2(g) → CO2(g), ΔH = -394 kJ mol⁻¹, so 394 kJ is released when 1 mol of carbon reacts.",
@@ -5446,6 +5515,7 @@ MADE_BANKS.chem = {
   },
   "chem-calorimetry-2": {
     "title": "Calorimetry",
+    "summary": "How a solution calorimeter measures the energy change of a reaction, what a calibration factor is, and how a temperature-time graph corrects for heat gained or lost.",
     "card": [
       "A solution calorimeter is an insulated container used to measure the energy change of a reaction in solution. The energy change shows up as a temperature change of the solution.",
       "A calibration factor is the energy needed to change the temperature of the calorimeter and its contents by 1 °C, in J °C⁻¹. It is found by supplying a known amount of electrical energy and measuring the temperature rise.",
@@ -5456,13 +5526,13 @@ MADE_BANKS.chem = {
       "4": {
         "kind": "graph",
         "alt": "A temperature-time graph for a reaction in a calorimeter. The temperature is steady at 20 °C until the solutions are mixed at 2 minutes. It rises quickly, peaks, then falls slowly in a straight line as the warm mixture loses heat. Extending that line back to the time of mixing gives 27 °C, so the temperature change with no heat exchange is 7 °C, more than the highest reading shows.",
-        "x": {"min": 0, "max": 12, "label": "Time (min)", "step": 4},
+        "x": {"min": 0, "max": 12.0, "label": "Time (min)", "step": 4},
         "y": {"min": 17, "max": 30, "label": "Temperature (°C)"},
         "items": [
           {
             "type": "curve",
             "id": "t",
-            "points": [[0, 20], [2, 20], [2.5, 24.6], [3, 26], [3.5, 26.4], [6, 25.4], [8, 24.6]],
+            "points": [[0, 20], [2, 20], [2.5, 24.6], [3, 26.0], [3.5, 26.4], [6, 25.4], [8, 24.6]],
             "smooth": true,
             "label": "readings",
             "labelAt": 5,
@@ -5506,6 +5576,7 @@ MADE_BANKS.chem = {
   },
   "chem-energy-content-fuels": {
     "title": "Energy content and efficiency",
+    "summary": "How to estimate a fuel's energy content by heating water with it, why the result is usually too low, and how to calculate efficiency.",
     "card": [
       "To estimate a fuel's energy content, burn a known mass of it under a container of water. Measure the water's temperature rise. The energy gained by the water is q = m × c × ΔT, where m is the mass of water and c is 4.18 J g⁻¹ °C⁻¹.",
       "Energy content is the energy released per unit of fuel, such as kJ g⁻¹. Divide the energy gained by the water by the mass of fuel burnt.",
@@ -5534,6 +5605,7 @@ MADE_BANKS.chem = {
   },
   "chem-redox-oxidation-numbers": {
     "title": "Redox and oxidation numbers",
+    "summary": "What oxidation and reduction are, how to assign oxidation numbers and use them to spot each, and what oxidising agents, reducing agents and conjugate redox pairs are.",
     "card": [
       "Redox reactions transfer electrons. Oxidation is loss of electrons. Reduction is gain of electrons.",
       "An oxidation number tracks electrons in a species. Free elements are 0, simple ions equal their charge, oxygen is usually -2 and hydrogen is usually +1 in compounds.",
@@ -5562,6 +5634,7 @@ MADE_BANKS.chem = {
   },
   "chem-half-equations-unit-3": {
     "title": "Half-equations in Unit 3",
+    "summary": "What a half-equation shows, and the steps for balancing one in an acidic solution and in a basic solution.",
     "card": [
       "A half-equation shows only one half of a redox reaction: either the loss of electrons (oxidation) or the gain of electrons (reduction). Electrons appear as e⁻ and states such as (aq), (s), (l) and (g) are included.",
       "To balance one in acidic solution, balance the atoms other than O and H first. Then add H₂O(l) to balance O, add H⁺(aq) to balance H, and add e⁻ to balance charge.",
@@ -5595,6 +5668,7 @@ MADE_BANKS.chem = {
   },
   "chem-anode-cathode": {
     "title": "Anode and cathode",
+    "summary": "What happens at the anode and the cathode, and which way electrons flow between them in a galvanic cell made with zinc and copper.",
     "card": [
       ["Anode", "the electrode where oxidation happens. The species there loses electrons."],
       ["Cathode", "the electrode where reduction happens. The species there gains electrons."],
@@ -5628,6 +5702,7 @@ MADE_BANKS.chem = {
   },
   "chem-electrochemical-series": {
     "title": "The electrochemical series",
+    "summary": "How the electrochemical series ranks oxidising and reducing agents by standard electrode potential, and how to use it to predict reactions and calculate cell voltage.",
     "card": [
       "The electrochemical series lists reduction half-equations in order of their standard electrode potentials, E°, measured in volts. The most positive E° is at the top, where the strongest oxidising agents are found.",
       "A species on the left of a half-equation is an oxidising agent. The higher its E°, the stronger it is. The species on the right is a reducing agent, and it is stronger the lower the E° of its half-equation.",
@@ -5661,6 +5736,7 @@ MADE_BANKS.chem = {
   },
   "chem-fuel-cells": {
     "title": "Fuel cells",
+    "summary": "How a fuel cell differs from a battery, and the reactions at each electrode of an acidic hydrogen fuel cell that produce electric current and water.",
     "card": [
       "A fuel cell is a galvanic cell that is fed reactants from outside, so it keeps running as long as the supply lasts. A fuel such as hydrogen goes to one electrode and oxygen goes to the other.",
       "In an acidic hydrogen fuel cell, hydrogen is oxidised at the anode: H2(g) → 2H+(aq) + 2e-. Oxygen is reduced at the cathode: O2(g) + 4H+(aq) + 4e- → 2H2O(l).",
@@ -5694,6 +5770,7 @@ MADE_BANKS.chem = {
   },
   "chem-designing-better-fuel-cells": {
     "title": "Designing better fuel cells",
+    "summary": "How green chemistry guides fuel cell design through better energy efficiency and safer materials, and what a design must do to meet society's energy needs.",
     "card": [
       "Green chemistry is a set of principles for designing products and processes that cut waste and hazards. Chemists use it to guide changes to fuel cell design.",
       [
@@ -5733,6 +5810,7 @@ MADE_BANKS.chem = {
   },
   "chem-collision-theory": {
     "title": "Collision theory",
+    "summary": "What reactant particles must do to react, what activation energy and right orientation mean, and what makes a collision successful.",
     "card": [
       "For a reaction to happen, reactant particles must collide. Most collisions do not lead to a reaction.",
       [
@@ -5772,6 +5850,7 @@ MADE_BANKS.chem = {
   },
   "chem-factors-affecting-rate": {
     "title": "Factors affecting rate",
+    "summary": "What the rate of a reaction is, and how higher temperature, higher concentration or gas pressure, more surface area and a catalyst each speed a reaction up.",
     "card": [
       "The rate of a reaction is how fast reactants are used up or products form. A faster rate means more successful collisions each second.",
       [
@@ -5814,6 +5893,7 @@ MADE_BANKS.chem = {
   },
   "chem-maxwell-boltzmann-distributions": {
     "title": "Maxwell-Boltzmann distributions",
+    "summary": "What a Maxwell-Boltzmann distribution graph shows, including the area under its curve and the activation energy line, and how the curve changes at a higher temperature.",
     "card": [
       "Particles in a gas or liquid do not all have the same energy. A Maxwell-Boltzmann distribution is a graph of this spread of energies.",
       "The vertical axis shows the number of particles. The horizontal axis shows their energy. The area under the curve is the total number of particles.",
@@ -5848,7 +5928,7 @@ MADE_BANKS.chem = {
             "pos": "above-right"
           },
           {"type": "guide", "at": [3, 4.2], "xLabel": "activation energy"},
-          {"type": "arrow", "from": [0.6, 5.1], "to": [1, 3.6]}
+          {"type": "arrow", "from": [0.6, 5.1], "to": [1.0, 3.6]}
         ]
       }
     },
@@ -5879,6 +5959,7 @@ MADE_BANKS.chem = {
   },
   "chem-catalysts": {
     "title": "Catalysts",
+    "summary": "How a catalyst speeds up a reaction by lowering activation energy, why it can be used again and again, and why the overall energy released or absorbed stays the same.",
     "card": [
       "Activation energy is the minimum energy colliding particles need to react. A catalyst is a substance that speeds up a reaction without being used up.",
       "A catalyst gives the reaction a different path with a lower activation energy. More collisions then have enough energy to react, so the rate rises.",
@@ -5944,6 +6025,7 @@ MADE_BANKS.chem = {
   },
   "chem-reversible-reactions-extent": {
     "title": "Reversible reactions and extent",
+    "summary": "What a reversible reaction is, how the rate of a reaction differs from its extent, and whether a catalyst or a temperature change can affect each.",
     "card": [
       "In a reversible reaction, the products can react to form the reactants again. It is shown with a double arrow, such as N2O4(g) ⇌ 2NO2(g), with the forward reaction going left to right and the reverse going right to left.",
       [
@@ -5983,6 +6065,7 @@ MADE_BANKS.chem = {
   },
   "chem-dynamic-equilibrium": {
     "title": "Dynamic equilibrium",
+    "summary": "What a closed system is, and what happens to reaction rates, amounts and concentrations when a reversible reaction reaches dynamic equilibrium.",
     "card": [
       "A closed system lets energy move in or out, but no matter enters or leaves. In a closed system, a reversible reaction can reach equilibrium.",
       "At equilibrium, the forward and reverse reactions both continue, and they go at equal rates.",
@@ -5998,7 +6081,7 @@ MADE_BANKS.chem = {
         "items": [
           {"type": "fn", "id": "a", "expr": "0.4 + 0.6e^{-x}", "domain": [0, 7], "label": "reactant"},
           {"type": "fn", "id": "b", "expr": "0.6 - 0.6e^{-x}", "domain": [0, 7], "label": "product"},
-          {"type": "text", "at": [4, 0.44], "label": "equilibrium", "pos": "above"}
+          {"type": "text", "at": [4.0, 0.44], "label": "equilibrium", "pos": "above"}
         ]
       }
     },
@@ -6029,6 +6112,7 @@ MADE_BANKS.chem = {
   },
   "chem-electrolysis": {
     "title": "Electrolysis",
+    "summary": "How electrolysis uses electrical energy to force a redox reaction, and how to work out what forms at each electrode in molten salts and aqueous solutions.",
     "card": [
       "Electrolysis uses an external power supply to force a non-spontaneous redox reaction to happen. The cell converts electrical energy into chemical energy.",
       "In an electrolytic cell the anode is positive and the cathode is negative. Oxidation happens at the anode and reduction happens at the cathode. Electrons are pushed from the anode to the cathode through the external circuit.",
@@ -6062,6 +6146,7 @@ MADE_BANKS.chem = {
   },
   "chem-commercial-electrolytic-cells": {
     "title": "Commercial electrolytic cells",
+    "summary": "How the electrodes and electrolyte of an industrial electrolytic cell are chosen, and why products are removed as they form.",
     "card": [
       "Industrial electrolytic cells are designed to make a product cheaply and safely on a large scale. The electrodes and electrolyte are chosen to suit the product wanted.",
       "Electrodes must conduct electricity and not react in unwanted ways. Inert electrodes such as graphite or titanium are often used. Some electrodes are made from the metal being refined.",
@@ -6095,6 +6180,7 @@ MADE_BANKS.chem = {
   },
   "chem-rechargeable-cells": {
     "title": "Rechargeable cells",
+    "summary": "How a rechargeable cell switches between galvanic and electrolytic modes, what makes recharging possible, and how the anode and cathode swap roles.",
     "card": [
       "A rechargeable cell works in two modes. When it powers a device, it is a galvanic cell: a spontaneous redox reaction releases electrical energy.",
       "When it is charged, an external power supply is connected. The cell becomes an electrolytic cell, and the reaction is forced to run in reverse.",
@@ -6128,6 +6214,7 @@ MADE_BANKS.chem = {
   },
   "chem-green-hydrogen": {
     "title": "Green hydrogen",
+    "summary": "How electrolysis splits water to make hydrogen, when that hydrogen counts as green, and how artificial photosynthesis offers another route using sunlight.",
     "card": [
       "Electrolysis of water uses electricity to split water: 2H₂O(l) → 2H₂(g) + O₂(g). The only products at the electrodes are hydrogen and oxygen.",
       "Hydrogen is called green when the electricity for electrolysis comes from renewable sources such as solar or wind. No fossil fuels are burned to make it.",
@@ -6161,6 +6248,7 @@ MADE_BANKS.chem = {
   },
   "chem-faraday-s-laws": {
     "title": "Faraday's laws",
+    "summary": "How to calculate the amount of substance made in electrolysis from the current, the time, Faraday's constant and the half-equation.",
     "card": [
       "The amount of substance made in electrolysis depends on the charge passed through the cell. More charge means more product.",
       "Charge in coulombs is current in amperes multiplied by time in seconds. Q = It. Convert minutes and hours to seconds first.",
@@ -6184,6 +6272,7 @@ MADE_BANKS.chem = {
   },
   "chem-carbon-special": {
     "title": "Why carbon is special",
+    "summary": "How carbon's four valence electrons and its strong bonds with carbon and other non-metals let it form chains, rings and millions of different compounds.",
     "card": [
       "A carbon atom has four valence electrons, the electrons in its outer shell. It shares each one in a covalent bond, so it forms four bonds.",
       "Carbon forms strong covalent bonds with other carbon atoms. This lets it join into long chains, branched chains and rings.",
@@ -6217,6 +6306,7 @@ MADE_BANKS.chem = {
   },
   "chem-homologous-series": {
     "title": "Homologous series",
+    "summary": "What a homologous series is, the bonds or groups that mark seven organic families, and what molecular, structural, semi-structural and skeletal formulas each show.",
     "card": [
       "A homologous series is a family of organic compounds with the same functional group and similar chemical properties. Each member differs from the next by one CH2 unit.",
       "Examples: alkanes have only C-C single bonds. Alkenes have a C=C double bond. Alcohols have an -OH group. Amines have an -NH2 group. Carboxylic acids have -COOH. Esters have -COO- between two carbon chains. Amides have -CONH2 or a similar C(=O)N link.",
@@ -6256,6 +6346,7 @@ MADE_BANKS.chem = {
   },
   "chem-iupac-naming": {
     "title": "IUPAC naming",
+    "summary": "How to build an IUPAC name from the longest carbon chain, the functional group and any branches, and how to number the chain.",
     "card": [
       "An IUPAC name is built in parts. The stem shows the number of carbons in the longest chain: meth (1), eth (2), prop (3), but (4), pent (5), hex (6).",
       "The ending shows the functional group. Alkanes end in -ane, alkenes in -ene, alcohols in -ol and carboxylic acids in -oic acid.",
@@ -6284,6 +6375,7 @@ MADE_BANKS.chem = {
   },
   "chem-boiling-points-organic-compounds": {
     "title": "Boiling points of organic compounds",
+    "summary": "How chain length and the forces between molecules affect the boiling point, melting point and viscosity of organic compounds, and why alcohols and carboxylic acids boil higher than similar-sized alkanes.",
     "card": [
       "To boil a liquid, energy must pull its molecules apart from each other. The stronger the forces between molecules, the more energy is needed, so the boiling point is higher.",
       "Longer chains have more electrons and more surface contact, so their dispersion forces are stronger. Within a family, boiling point, melting point and viscosity rise as chain length increases.",
@@ -6317,6 +6409,7 @@ MADE_BANKS.chem = {
   },
   "chem-substitution-addition-reactions": {
     "title": "Substitution and addition reactions",
+    "summary": "How alkanes react with halogens by substitution and what conditions this needs, and how alkenes add hydrogen, halogens, hydrogen halides or water across their double bond.",
     "card": [
       [
         "Substitution",
@@ -6362,6 +6455,7 @@ MADE_BANKS.chem = {
   },
   "chem-esters-amides": {
     "title": "Esters and amides",
+    "summary": "How esters and amides form by condensation from a carboxylic acid with an alcohol or an amine, and how hydrolysis splits an ester again.",
     "card": [
       [
         "Ester",
@@ -6399,6 +6493,7 @@ MADE_BANKS.chem = {
   },
   "chem-reaction-pathways": {
     "title": "Reaction pathways",
+    "summary": "What a reaction pathway is, how to plan one backwards from the target compound, and reactions that make haloalkanes, alcohols, amines and carboxylic acids.",
     "card": [
       "A reaction pathway is a series of reactions that turns a starting compound into a target compound. The product of one step becomes the reactant of the next.",
       "Each step uses a known reaction that changes one functional group. Examples: an alkene and HBr give a haloalkane, and a haloalkane and water give an alcohol.",
@@ -6432,6 +6527,7 @@ MADE_BANKS.chem = {
   },
   "chem-making-biodiesel": {
     "title": "Making biodiesel",
+    "summary": "How transesterification turns plant oils into biodiesel and glycerol, and how biodiesel differs from petrodiesel in structure and source.",
     "card": [
       "Plant oils are triglycerides: esters made from glycerol (propane-1,2,3-triol) and three long fatty acid chains. Biodiesel is a mixture of methyl or ethyl esters of those fatty acids.",
       "In transesterification, a triglyceride reacts with a short-chain alcohol, usually methanol or ethanol. The alcohol swaps places with the glycerol part of the ester.",
@@ -6460,6 +6556,7 @@ MADE_BANKS.chem = {
   },
   "chem-hydrolysis-digestion": {
     "title": "Hydrolysis and condensation of biomolecules",
+    "summary": "How condensation builds proteins, starch, glycogen and fats from small units, and how hydrolysis breaks them down again in digestion.",
     "card": [
       [
         "Condensation",
@@ -6505,6 +6602,7 @@ MADE_BANKS.chem = {
   },
   "chem-atom-economy-yield": {
     "title": "Atom economy and yield",
+    "summary": "What percentage yield and atom economy each compare, how to calculate them, what lowers yield, and why green chemistry favours a high atom economy.",
     "card": [
       [
         "Percentage yield",
@@ -6550,6 +6648,7 @@ MADE_BANKS.chem = {
   },
   "chem-tests-functional-groups": {
     "title": "Tests for functional groups",
+    "summary": "How bromine water, acidified dichromate and sodium carbonate test for C=C bonds, hydroxyl groups and carboxyl groups, and why a result does not prove the group.",
     "card": [
       [
         "C=C double bond",
@@ -6587,6 +6686,7 @@ MADE_BANKS.chem = {
   },
   "chem-melting-point-distillation": {
     "title": "Melting point and distillation",
+    "summary": "How a melting point shows whether a solid is pure, and how simple and fractional distillation separate liquids with different boiling points.",
     "card": [
       [
         "Melting point",
@@ -6629,6 +6729,7 @@ MADE_BANKS.chem = {
   },
   "chem-degree-unsaturation": {
     "title": "Degree of unsaturation",
+    "summary": "What makes a fat or oil unsaturated, and how the iodine number measures its C=C double bonds.",
     "card": [
       "Fats and oils are triglycerides: esters of glycerol and three fatty acids. Each fatty acid has a long hydrocarbon chain.",
       "Some of these chains contain C=C double bonds. The more double bonds, the more unsaturated the fat or oil.",
@@ -6662,6 +6763,7 @@ MADE_BANKS.chem = {
   },
   "chem-determining-concentration": {
     "title": "Redox titrations",
+    "summary": "How a redox titration with purple potassium permanganate shows its own end point, and how to calculate an unknown concentration or find the reactant in excess.",
     "card": [
       "A redox titration adds a solution of known concentration from a burette to a measured volume of another solution. The reaction is a redox reaction, with electrons transferred.",
       "Acidified potassium permanganate, KMnO4, is a strong oxidising agent. It is purple and turns almost colourless when it reacts. The first lasting pale pink shows the end point, so no indicator is needed.",
@@ -6695,6 +6797,7 @@ MADE_BANKS.chem = {
   },
   "chem-medicines-from-plants": {
     "title": "Medicines from plants",
+    "summary": "How solvent extraction takes an active ingredient out of a plant, how distillation separates it from other liquids, and what further purifying and testing are for.",
     "card": [
       "An active ingredient is the chemical in a plant that has a medical effect. Chemists first take it out of the plant material, then purify it.",
       [
@@ -6734,6 +6837,7 @@ MADE_BANKS.chem = {
   },
   "chem-functional-groups-medicines": {
     "title": "Functional groups in medicines",
+    "summary": "What the hydroxyl, carboxyl and amino groups in a medicine are, and how each can affect the way the molecule dissolves or reacts.",
     "card": [
       "A functional group is a small group of atoms in a molecule that mostly decides how the molecule reacts. Molecules with the same functional group react in similar ways.",
       [
@@ -6773,6 +6877,7 @@ MADE_BANKS.chem = {
   },
   "chem-chirality-medicines": {
     "title": "Chirality in medicines",
+    "summary": "What a chiral carbon and enantiomers are, and why two mirror-image forms of a medicine can act differently in the body.",
     "card": [
       "A carbon atom bonded to four different atoms or groups is called a chiral carbon. If two of the four groups are the same, the carbon is not chiral: its mirror image can be placed on top of it, so it is the same molecule.",
       "A molecule with a chiral carbon exists as two forms that are mirror images. They cannot be placed on top of each other, like a left hand and a right hand. These forms are called enantiomers.",
@@ -6806,6 +6911,7 @@ MADE_BANKS.chem = {
   },
   "chem-enzymes": {
     "title": "Enzymes",
+    "summary": "How an enzyme speeds up a reaction at its active site, the four levels of protein structure, and how heat or a pH change can denature it.",
     "card": [
       "Enzymes are proteins that act as catalysts in living things. They speed up a reaction by giving it a lower activation energy, and they are not used up.",
       "Each enzyme has an active site, a small region with a specific shape. Only a substrate that fits the site can bind, and the reaction happens there.",
@@ -6839,6 +6945,7 @@ MADE_BANKS.chem = {
   },
   "chem-enzyme-inhibitors": {
     "title": "Enzyme inhibitors",
+    "summary": "How a competitive inhibitor blocks an enzyme's active site, and how medicines that work this way can help stop an infection.",
     "card": [
       "An enzyme's substrate is the molecule it acts on. The substrate binds at a region of the enzyme called the active site.",
       "An enzyme inhibitor is a molecule that slows or stops an enzyme's reaction. Some medicines work this way.",
@@ -6872,6 +6979,7 @@ MADE_BANKS.chem = {
   },
   "chem-proton-nmr-spectroscopy": {
     "title": "Proton NMR spectroscopy",
+    "summary": "What the number of peaks, their areas, chemical shifts and splitting in a proton NMR spectrum each tell you about the hydrogen atoms in a molecule.",
     "card": [
       "Proton NMR looks at the hydrogen atoms in a molecule. Hydrogen atoms in the same surroundings are one environment and give one peak, so the number of peaks is the number of hydrogen environments.",
       "The area under a peak (shown by the integration trace) is proportional to the number of hydrogen atoms in that environment. A peak with twice the area comes from twice as many hydrogens.",
@@ -6900,6 +7008,7 @@ MADE_BANKS.chem = {
   },
   "chem-chromatography-2": {
     "title": "Chromatography",
+    "summary": "How high performance liquid chromatography (HPLC) separates a mixture, what retention time can suggest, and how a calibration curve gives a component's concentration.",
     "card": [
       "High performance liquid chromatography (HPLC) separates a mixture. A liquid carries the sample through a column packed with a solid. Each component sticks to the solid to a different extent, so the components move at different speeds.",
       "Retention time is the time a component takes to pass through the column and reach the detector. Under the same conditions, a component has the same retention time each run.",
@@ -6914,11 +7023,11 @@ MADE_BANKS.chem = {
         "y": {"min": 0, "max": 140, "label": "Peak area", "step": 20, "nums": false},
         "items": [
           {"type": "fn", "id": "c", "expr": "2.4x", "domain": [0, 55.00000000000001]},
-          {"type": "point", "at": [10, 24], "on": ["c"]},
-          {"type": "point", "at": [20, 48], "on": ["c"]},
-          {"type": "point", "at": [30, 72], "on": ["c"]},
-          {"type": "point", "at": [40, 96], "on": ["c"]},
-          {"type": "point", "at": [50, 120], "on": ["c"]},
+          {"type": "point", "at": [10, 24.0], "on": ["c"]},
+          {"type": "point", "at": [20, 48.0], "on": ["c"]},
+          {"type": "point", "at": [30, 72.0], "on": ["c"]},
+          {"type": "point", "at": [40, 96.0], "on": ["c"]},
+          {"type": "point", "at": [50, 120.0], "on": ["c"]},
           {"type": "guide", "at": [26, 62.4], "xLabel": "26", "yLabel": ""},
           {"type": "point", "at": [26, 62.4], "on": ["c"], "open": true, "label": "unknown", "pos": "above-left"}
         ]
@@ -6951,6 +7060,7 @@ MADE_BANKS.chem = {
   },
   "chem-combining-techniques": {
     "title": "Combining techniques",
+    "summary": "What mass spectrometry, infrared spectroscopy, carbon-13 NMR and proton NMR each reveal about an organic compound, and how to combine them to find its structure.",
     "card": [
       "No single technique gives a whole structure. Each one answers a different question about an unknown organic compound, so chemists use them together.",
       "Mass spectrometry gives the mass of the molecular ion, which is the molar mass. Infrared spectroscopy shows which functional groups are present, such as O-H or C=O.",
@@ -6984,6 +7094,7 @@ MADE_BANKS.chem = {
   },
   "chem-variables-controlled-experiments": {
     "title": "Variables and controlled experiments",
+    "summary": "What the independent, dependent and controlled variables in an experiment are, and how changing only one of them can show cause and effect.",
     "card": [
       [
         "Independent variable",
@@ -7026,6 +7137,7 @@ MADE_BANKS.chem = {
   },
   "chem-measurement-quality-unit-4": {
     "title": "Measurement quality",
+    "summary": "What accuracy, precision, repeatability, reproducibility, resolution and validity each mean when judging measurements and investigations.",
     "card": [
       [
         "Accuracy and precision",
@@ -7071,6 +7183,7 @@ MADE_BANKS.chem = {
   },
   "chem-reporting-findings": {
     "title": "Reporting findings",
+    "summary": "How to use scientific terms, symbols and units in a report or poster, how to set out a graph, and how to link a conclusion to the data.",
     "card": [
       "A scientific report or poster presents what was done, what was found and what the findings mean. Readers should be able to follow it without the author there.",
       "Use correct scientific terms and symbols. Write the unit with every measured quantity that has one, such as 25.0 mL or 0.100 mol L⁻¹. Some quantities, such as pH, have no unit.",

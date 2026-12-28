@@ -15,7 +15,7 @@ const TOPIC = {
   chapters: [
 
     {id: 'c1', title: 'International economic integration', points: [
-      {id: 'c1p1', title: 'The global economy',
+      {id: 'c1p1', title: 'The global economy', summary: 'What the global economy is, how trade, investment, finance, technology and the movement of workers link it together, and how a change in one economy can spread to others.',
         card: [
           'The global economy is every national economy in the world, linked together.',
           'The links are trade, investment, finance, technology and the movement of workers.',
@@ -31,7 +31,7 @@ const TOPIC = {
           why: 'Economies are linked through trade. When a large economy buys less, the countries that sell to it earn less.',
           clue: 'One country\'s imports are another country\'s exports.'}},
 
-      {id: 'c1p2', title: 'Gross World Product',
+      {id: 'c1p2', title: 'Gross World Product', summary: 'What Gross World Product measures, how it relates to the output of each economy, and what growth in real Gross World Product shows about world output.',
         card: [
           'Gross World Product (GWP) is the total value of goods and services produced in the world in one year.',
           'It is the sum of the output of every economy.',
@@ -47,7 +47,7 @@ const TOPIC = {
           why: 'When trade grows faster than output, more of what the world makes crosses a border. That is a sign of integration.',
           clue: 'If trade grows faster than output, what happens to trade as a share of output?'}},
 
-      {id: 'c1p3', title: 'Globalisation',
+      {id: 'c1p3', title: 'Globalisation', summary: 'What globalisation is, the cross-border movements it shows up in, and the lower trade barriers, cheaper transport and faster communication that drive it.',
         card: [
           'Globalisation is the growing integration of national economies into one global economy.',
           'It shows up as more trade, investment, finance, technology and workers crossing borders.',
@@ -63,7 +63,7 @@ const TOPIC = {
           why: 'Lower barriers make it cheaper to trade across borders, so economies become more linked. The other three changes make cross-border activity harder.',
           clue: 'Look for the change that makes crossing a border easier.'}},
 
-      {id: 'c1p4', title: 'Trade and financial flows',
+      {id: 'c1p4', title: 'Trade and financial flows', summary: 'How trade and financial flows link economies, what financial flows include, and why money can leave a country quickly.',
         card: [
           'Trade in goods and services is the most visible link between economies.',
           'Financial flows are movements of money between countries: loans, shares, bonds and currencies.',
@@ -79,7 +79,7 @@ const TOPIC = {
           why: 'Speculative money chases short-term returns. When confidence falls it can leave within days, which pushes down the exchange rate and asset prices.',
           clue: 'Think about what happens when investors lose confidence.'}},
 
-      {id: 'c1p5', title: 'Investment and transnational corporations',
+      {id: 'c1p5', title: 'Investment and transnational corporations', summary: 'What foreign direct investment and transnational corporations are, and how these corporations can bring money, jobs and technology, or move production and profits to where costs and taxes are lowest.',
         card: [
           'Foreign direct investment (FDI) is when a firm sets up a business in another country, or buys 10 per cent or more of one. It is long-term and gives the investor a say in running the business.',
           'A transnational corporation (TNC) is a firm that produces in more than one country.',
@@ -95,7 +95,7 @@ const TOPIC = {
           why: 'Building or buying a business overseas is foreign direct investment, because the firm owns and controls it. Portfolio investment is buying shares or bonds without control.',
           clue: 'The firm owns and runs the factory.'}},
 
-      {id: 'c1p6', title: 'Technology, labour and migration',
+      {id: 'c1p6', title: 'Technology, labour and migration', summary: 'How cheaper transport and faster communication let firms spread production across the world, what the international division of labour is, and how freely labour moves between countries.',
         card: [
           'Cheaper transport and faster communication let firms trade and run production across the world.',
           'The international division of labour means each stage of production is done in the country that does it best or cheapest.',
@@ -111,7 +111,7 @@ const TOPIC = {
           why: 'People face visa rules, language barriers, family ties and the cost of moving. Money and information can cross a border in seconds.',
           clue: 'Think about which one faces the most rules and personal costs when it moves.'}},
 
-      {id: 'c1p7', title: 'The international business cycle',
+      {id: 'c1p7', title: 'The international business cycle', summary: 'What the international business cycle is, why economies tend to move together, and why Asia\'s regional cycle has a strong influence on Australia.',
         card: [
           'The international business cycle is the rise and fall of world economic activity over time.',
           'Economies tend to move together, because they are linked by trade, investment, finance and confidence.',
@@ -129,7 +129,7 @@ const TOPIC = {
     ]},
 
     {id: 'c2', title: 'Trade, financial flows and foreign investment', points: [
-      {id: 'c2p1', title: 'The basis of free trade',
+      {id: 'c2p1', title: 'The basis of free trade', summary: 'What free trade and comparative advantage mean, and how specialising and trading raises total output.',
         card: [
           'Free trade means governments place no barriers on imports or exports.',
           'A country has a comparative advantage in a good when it gives up less to make it than other countries do.',
@@ -145,7 +145,7 @@ const TOPIC = {
           why: 'Being better at everything is an absolute advantage. Gains from trade depend on comparative advantage. Each country gives up less by specialising in one good, so total output rises.',
           clue: 'Absolute advantage and comparative advantage are different things.'}},
 
-      {id: 'c2p2', title: 'For and against free trade',
+      {id: 'c2p2', title: 'For and against free trade', summary: 'The case for free trade, from lower prices to more efficient firms, and the case against it: lost jobs, struggling new industries and dumping.',
         card: [
           ['For', 'lower prices, more choice and bigger markets for exporters.'],
           ['For', 'competition pushes local firms to become more efficient.'],
@@ -161,7 +161,7 @@ const TOPIC = {
           why: 'Cheaper imports win sales from local makers, so some local jobs go. This is structural unemployment. Over time, workers and capital can move to industries where Australia is more competitive.',
           clue: 'Who was the tariff protecting?'}},
 
-      {id: 'c2p3', title: 'The WTO, IMF and World Bank',
+      {id: 'c2p3', title: 'The WTO, IMF and World Bank', summary: 'What the World Trade Organization, International Monetary Fund and World Bank each do, from overseeing trade rules to lending to countries in crisis or for long-term development.',
         card: [
           ['World Trade Organization (WTO)', 'oversees the trade rules its members agree on, and runs a process for settling disputes between them.'],
           ['International Monetary Fund (IMF)', 'works to keep the global financial system stable and lends to countries in crisis.'],
@@ -177,7 +177,7 @@ const TOPIC = {
           why: 'The IMF supports countries in balance of payments and currency crises, usually with conditions attached. The World Bank funds long-term development projects.',
           clue: 'This one deals with financial stability, not long-term projects.'}},
 
-      {id: 'c2p4', title: 'The UN and OECD',
+      {id: 'c2p4', title: 'The UN and OECD', summary: 'Who belongs to the United Nations and the Organisation for Economic Co-operation and Development, and their work, from peace and shared development goals to economic policy research.',
         card: [
           ['United Nations (UN)', 'nearly every country is a member. It works on peace, security, development and the environment.'],
           'The UN sets shared development goals, such as ending extreme poverty.',
@@ -193,7 +193,7 @@ const TOPIC = {
           why: 'The members of the UN agreed on the Sustainable Development Goals in 2015. The UN has almost universal membership, which is why its goals are shared so widely.',
           clue: 'Which organisation has nearly every country as a member?'}},
 
-      {id: 'c2p5', title: 'Government economic forums',
+      {id: 'c2p5', title: 'Government economic forums', summary: 'What the G20 and the G7 are, which economies each brings together, and how leaders use these forums to coordinate policy without binding agreements.',
         card: [
           'The G20 brings together most of the world\'s largest advanced and emerging economies. Australia is a member.',
           'The G7 is a smaller group of seven large advanced economies.',
@@ -209,7 +209,7 @@ const TOPIC = {
           why: 'The G20 is a forum, not a rule-making body. Its influence comes from coordination and peer pressure. Members coordinated their stimulus this way in 2008 and 2009.',
           clue: 'A forum is a meeting, not a court.'}},
 
-      {id: 'c2p6', title: 'Trade agreements',
+      {id: 'c2p6', title: 'Trade agreements', summary: 'The difference between bilateral and multilateral trade agreements, with Australian and North American examples, the trade-off between them, and the role of the Asia-Pacific forum APEC.',
         card: [
           'A bilateral agreement is between two countries, such as the Closer Economic Relations agreement between Australia and New Zealand.',
           'A multilateral agreement covers three or more. NAFTA joined the United States, Canada and Mexico, and a new agreement between the same three replaced it in 2020.',
@@ -226,7 +226,7 @@ const TOPIC = {
           why: 'With only two sides there are fewer interests to balance, so talks finish sooner. A multilateral agreement opens more markets but can take many years to negotiate.',
           clue: 'Count how many governments have to agree.'}},
 
-      {id: 'c2p7', title: 'Trading blocs and monetary unions',
+      {id: 'c2p7', title: 'Trading blocs and monetary unions', summary: 'What trading blocs and monetary unions are, what members of a monetary union give up, and how blocs can both create and divert trade.',
         card: [
           'A trading bloc is a group of countries that lowers or removes barriers between members while keeping them against non-members. The European Union and ASEAN are examples.',
           'A monetary union goes further: members share one currency, as the eurozone does, and give up their own interest rate and exchange rate.',
@@ -244,7 +244,7 @@ const TOPIC = {
     ]},
 
     {id: 'c3', title: 'Protection', points: [
-      {id: 'c3p1', title: 'Why countries protect',
+      {id: 'c3p1', title: 'Why countries protect', summary: 'What protection is, what an infant industry and dumping are, and two other reasons countries protect: saving local jobs and keeping industries needed in a war.',
         card: [
           'Protection is any government action that gives local producers an advantage over foreign ones.',
           ['Infant industry', 'a new industry needs time to grow before it can compete.'],
@@ -261,7 +261,7 @@ const TOPIC = {
           why: 'Dumping is selling in another country below the cost of production or below the home price. WTO rules let countries respond with anti-dumping duties.',
           clue: 'Think of unloading a product at a loss.'}},
 
-      {id: 'c3p2', title: 'Tariffs',
+      {id: 'c3p2', title: 'Tariffs', summary: 'What a tariff is, and how it affects the price of imports, local producers, consumers and the government.',
         card: [
           'A tariff is a tax on an imported good.',
           'It raises the price of the import, so local producers can sell more and charge more.',
@@ -277,7 +277,7 @@ const TOPIC = {
           why: 'Local makers sell more at a higher price, and the government collects the tax. Shoppers pay more.',
           clue: 'Who sells more, and who collects the tax?'}},
 
-      {id: 'c3p3', title: 'Subsidies',
+      {id: 'c3p3', title: 'Subsidies', summary: 'What a subsidy to local producers is, how it helps them compete with imports, and who pays for it.',
         card: [
           'A subsidy is a payment from the government to local producers.',
           'It lowers their costs, so they can sell at a lower price and compete with imports.',
@@ -293,7 +293,7 @@ const TOPIC = {
           why: 'A subsidy lowers producers\' costs instead of raising the import price, so shoppers do not pay more. Its cost also appears in the budget, where it can be questioned each year.',
           clue: 'Compare what happens to the price in the shop.'}},
 
-      {id: 'c3p4', title: 'Quotas',
+      {id: 'c3p4', title: 'Quotas', summary: 'What an import quota is, how it affects prices and local producers, and how a tariff quota works.',
         card: [
           'A quota is a limit on the quantity of a good that can be imported.',
           'With fewer imports allowed in, the price rises and local producers sell more.',
@@ -309,7 +309,7 @@ const TOPIC = {
           why: 'Fewer imports means less supply, so the price rises. Buyers who cannot get an import turn to local cars.',
           clue: 'Supply has been cut. Work out the price first, then who picks up the sales.'}},
 
-      {id: 'c3p5', title: 'Other methods and the cost of protection',
+      {id: 'c3p5', title: 'Other methods and the cost of protection', summary: 'What local content rules and export incentives are, and the costs of protection: higher prices, less efficient industries and the risk that other countries retaliate.',
         card: [
           ['Local content rules', 'a product must contain a set share of locally made parts.'],
           ['Export incentives', 'grants, cheap loans or tax breaks that help local firms sell overseas.'],
@@ -327,7 +327,7 @@ const TOPIC = {
     ]},
 
     {id: 'c4', title: 'Globalisation and economic development', points: [
-      {id: 'c4p1', title: 'Growth and development',
+      {id: 'c4p1', title: 'Growth and development', summary: 'The difference between economic growth and economic development, and how a country can grow without developing if the gains reach only a few people.',
         card: [
           'Economic growth is a rise in a country\'s real output, measured by real GDP.',
           'Economic development is wider. It is an improvement in living standards: income, health, education and freedom to choose.',
@@ -343,7 +343,7 @@ const TOPIC = {
           why: 'Output is rising, so there is growth. Incomes, health and education are not improving for most people, so living standards have not caught up.',
           clue: 'Output rose. Did lives improve?'}},
 
-      {id: 'c4p2', title: 'Distribution of income and wealth',
+      {id: 'c4p2', title: 'Distribution of income and wealth', summary: 'How unevenly world income and wealth are shared, how the Gini coefficient measures inequality inside a country, and the costs of wide gaps.',
         card: [
           'World income is shared unevenly. High-income economies have a small share of the world\'s people and a large share of its income.',
           'Wealth is shared even less evenly than income.',
@@ -360,7 +360,7 @@ const TOPIC = {
           why: 'The Gini coefficient runs from 0, where everyone has the same income, to 1, where one person has all of it. A higher number means more inequality.',
           clue: 'Zero means perfect equality.'}},
 
-      {id: 'c4p3', title: 'Measuring development',
+      {id: 'c4p3', title: 'Measuring development', summary: 'How development is measured using Gross National Income per person, purchasing power parity and the Human Development Index.',
         card: [
           'Income is measured by Gross National Income (GNI) per person.',
           'Purchasing power parity (PPP) adjusts for what money buys in each country, so incomes can be compared fairly.',
@@ -376,7 +376,7 @@ const TOPIC = {
           why: 'The HDI adds life expectancy and education to income. With income equal, the difference must come from health and schooling.',
           clue: 'Income is the same, so look at the other two parts.'}},
 
-      {id: 'c4p4', title: 'Groups of economies',
+      {id: 'c4p4', title: 'Groups of economies', summary: 'What sets advanced, emerging and developing economies apart, from income and main industries to living standards, health and education.',
         card: [
           ['Advanced economies', 'high incomes, large service sectors and high living standards. Australia, Japan and Germany are examples.'],
           ['Emerging economies', 'industrialising and growing fast, with rising incomes. China, India and Indonesia are examples.'],
@@ -392,7 +392,7 @@ const TOPIC = {
           why: 'Emerging economies are in the middle of rapid growth and industrialisation. They have moved past the low incomes of developing economies but have not reached advanced living standards.',
           clue: 'It is on the way up, but not yet rich.'}},
 
-      {id: 'c4p5', title: 'Why nations differ',
+      {id: 'c4p5', title: 'Why nations differ', summary: 'How global factors such as trade rules and aid, domestic resources, and domestic institutions such as stable government help explain why nations differ in development.',
         card: [
           ['Global factors', 'the rules of world trade, global finance, foreign investment, aid and access to technology.'],
           ['Domestic resources', 'natural resources, the skills of workers, and how much is invested in capital and technology.'],
@@ -408,7 +408,7 @@ const TOPIC = {
           why: 'Many developing economies have a comparative advantage in agriculture. Protection in rich countries shuts them out of markets and pushes world prices down.',
           clue: 'Farm goods are what many developing economies sell.'}},
 
-      {id: 'c4p6', title: 'The effects of globalisation',
+      {id: 'c4p6', title: 'The effects of globalisation', summary: 'How globalisation has affected world output and poverty, inequality inside countries, and the speed at which downturns and financial crises spread.',
         card: [
           ['Growth', 'globalisation has raised world output and helped lift hundreds of millions of people out of poverty, most of them in Asia.'],
           ['Inequality', 'the gains are uneven. The gap between rich and poor has widened inside many countries.'],
@@ -424,7 +424,7 @@ const TOPIC = {
           why: 'Fast-growing emerging economies narrowed the gap with rich ones. The poorest economies fell further behind, and inequality rose inside many countries.',
           clue: 'Think of the fast growth in China and India, and of the gap between rich and poor inside countries.'}},
 
-      {id: 'c4p7', title: 'Globalisation and the environment',
+      {id: 'c4p7', title: 'Globalisation and the environment', summary: 'How globalisation affects resource use, emissions and where polluting production takes place, and why problems such as climate change need agreements between countries.',
         card: [
           'More production, trade and transport use more resources and create more emissions.',
           'Firms can move polluting production to countries with weaker environmental rules.',
