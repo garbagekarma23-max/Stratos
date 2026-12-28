@@ -4,6 +4,7 @@
 MADE_BANKS.geo = {
   "geo-place-space": {
     "title": "Place and space",
+    "summary": "How the geographical concepts of place and space differ, the questions each one asks, and how a beach can be studied both ways.",
     "card": [
       [
         "Place",
@@ -43,6 +44,7 @@ MADE_BANKS.geo = {
   },
   "geo-environment-interconnection": {
     "title": "Environment and interconnection",
+    "summary": "What the concepts of environment and interconnection mean, how people and environments affect each other, and how water, wind, trade and movement can link distant places.",
     "card": [
       [
         "Environment",
@@ -82,6 +84,7 @@ MADE_BANKS.geo = {
   },
   "geo-scale": {
     "title": "Scale",
+    "summary": "What local, regional, national and global scales cover, with examples such as a suburb and the Hunter Valley, and why geographers often check more than one.",
     "card": [
       "Scale is the size of the area a geographer looks at. Four common scales are local, regional, national and global.",
       [
@@ -121,6 +124,7 @@ MADE_BANKS.geo = {
   },
   "geo-change-over-time": {
     "title": "Change over time",
+    "summary": "Why geographers study change over time, the natural and human causes of change, and how a short or long time span can affect what they see.",
     "card": [
       "Places and environments are always changing. Geographers study change over time to see what a place was like, how it is now and how it may be later.",
       "Change happens over different time spans. A flood can reshape a river bank in a day. A coastline can erode over years. Climate can shift over centuries.",
@@ -154,6 +158,7 @@ MADE_BANKS.geo = {
   },
   "geo-atmosphere": {
     "title": "The atmosphere",
+    "summary": "The gases that make up the atmosphere, how weather differs from climate, and how the natural greenhouse effect and extra greenhouse gases affect Earth's temperature.",
     "card": [
       "The atmosphere is the layer of gases held around the Earth by gravity. It is mostly nitrogen, about 78%, and oxygen, about 21%, with small amounts of other gases such as carbon dioxide and water vapour.",
       "Weather happens in the lowest layer, the troposphere, where most of the air and water vapour is found. Weather is the state of the air at a place and time. Climate is the pattern of weather over many years.",
@@ -187,6 +192,7 @@ MADE_BANKS.geo = {
   },
   "geo-hydrosphere": {
     "title": "The hydrosphere",
+    "summary": "What the hydrosphere includes, where Earth's salt water and fresh water are stored, and how the water cycle moves water between oceans, air, land and ice.",
     "card": [
       "The hydrosphere is all the water on Earth. It includes oceans, rivers, lakes, ice, groundwater and water vapour in the air.",
       "Most of Earth's water is salt water in the oceans. Only a small share is fresh water, and much of that is frozen in ice sheets and glaciers or stored underground as groundwater.",
@@ -215,6 +221,7 @@ MADE_BANKS.geo = {
   },
   "geo-lithosphere": {
     "title": "The lithosphere",
+    "summary": "What the lithosphere is made of, the rocks, minerals and landforms it includes, and what the slow movement of its tectonic plates can cause.",
     "card": [
       "The lithosphere is the solid outer shell of the Earth. It is made of the crust and the uppermost part of the mantle, the thick layer of hot rock beneath the crust.",
       "The crust is the thin top layer. It forms the continents and the ocean floor, so the lithosphere lies under the oceans as well as on land.",
@@ -248,6 +255,7 @@ MADE_BANKS.geo = {
   },
   "geo-biosphere": {
     "title": "The biosphere",
+    "summary": "What the biosphere includes, how it depends on the atmosphere, hydrosphere and lithosphere, what an ecosystem is, and where most life is found.",
     "card": [
       "The biosphere is all living things on Earth and the places where they live. It includes plants, animals, fungi and microbes, on land, in water and in the air close to the surface.",
       "Living things depend on the other three spheres. They need gases from the atmosphere, water from the hydrosphere, and soil and minerals from the lithosphere.",
@@ -281,6 +289,7 @@ MADE_BANKS.geo = {
   },
   "geo-spheres-interact": {
     "title": "How the spheres interact",
+    "summary": "How energy and matter move between the atmosphere, hydrosphere, lithosphere and biosphere, shown through the path of rain and the effects of a volcanic eruption.",
     "card": [
       "The atmosphere, hydrosphere, lithosphere and biosphere are not separate. Energy and matter move between them all the time.",
       "Water evaporates from the oceans into the air and falls as rain on land. Running water can then carry soil, which is part of the lithosphere, into rivers.",
@@ -314,6 +323,7 @@ MADE_BANKS.geo = {
   },
   "geo-plate-tectonics": {
     "title": "Plate tectonics",
+    "summary": "What tectonic plates are, how slowly they move, and what can happen where they move together at convergent boundaries or apart at divergent boundaries.",
     "card": [
       "The lithosphere is Earth's rigid outer layer, made of the crust and the top of the mantle. It is broken into large pieces called plates.",
       "The plates move slowly, by a few centimetres a year. They float on the softer, hotter rock below.",
@@ -353,6 +363,7 @@ MADE_BANKS.geo = {
   },
   "geo-weathering-erosion": {
     "title": "Weathering and erosion",
+    "summary": "How weathering differs from erosion, how the first usually prepares rock for the second, and how waves, rivers, wind and glaciers shape landforms.",
     "card": [
       [
         "Weathering",
@@ -384,6 +395,7 @@ MADE_BANKS.geo = {
   },
   "geo-water-cycle": {
     "title": "The water cycle",
+    "summary": "How evaporation, transpiration, condensation, precipitation, infiltration and runoff move water between stores, and why hard, paved or soaked ground sends more water to runoff.",
     "card": [
       "The water cycle moves water between stores, such as oceans, ice, the air, soil and groundwater. The total amount stays about the same, but water changes place and state as it flows between stores.",
       "Evaporation is when the sun's heat turns liquid water from oceans, lakes, dams and wet soil into water vapour. Transpiration is when plants give off water vapour through their leaves.",
@@ -412,6 +424,7 @@ MADE_BANKS.geo = {
   },
   "geo-atmospheric-circulation-climate": {
     "title": "Atmospheric circulation and climate",
+    "summary": "How uneven heating by the sun creates pressure belts and winds, and how rising and sinking air tend to bring wet or dry climates.",
     "card": [
       "The sun heats Earth unevenly. The tropics get more direct sunlight than the poles, so they receive more heat.",
       "Warm air near the equator rises and leaves low pressure at the surface. Air sinks in other belts and makes high pressure there.",
@@ -440,6 +453,7 @@ MADE_BANKS.geo = {
   },
   "geo-natural-hazards": {
     "title": "Natural hazards",
+    "summary": "When bushfires, floods, cyclones and droughts count as natural hazards, and how hazards differ in where they do harm and how quickly they act.",
     "card": [
       "Bushfires, floods, cyclones and droughts are natural processes. They happen whether or not people are nearby.",
       "A natural process becomes a natural hazard when it threatens people, property or the things people depend on.",
@@ -473,6 +487,7 @@ MADE_BANKS.geo = {
   },
   "geo-population-distribution-density": {
     "title": "Population distribution and density",
+    "summary": "How population distribution differs from density, why people cluster in some places and not others, and what an average density can hide.",
     "card": [
       [
         "Distribution",
@@ -509,6 +524,7 @@ MADE_BANKS.geo = {
   },
   "geo-population-change": {
     "title": "Population change",
+    "summary": "How to work out natural increase, net migration and total population change, and how a place can grow even when deaths are higher than births.",
     "card": [
       "A place's population changes because of three things: births, deaths and migration. Migration is people moving into or out of the place.",
       [
@@ -538,6 +554,7 @@ MADE_BANKS.geo = {
   },
   "geo-demographic-transition-model": {
     "title": "The demographic transition model",
+    "summary": "How birth and death rates change across the stages of the demographic transition model (DTM), what this does to population growth, and why birth rates fall later.",
     "card": [
       "The demographic transition model (DTM) shows how birth rates and death rates change as a country develops. Population change depends on the gap between the two rates.",
       "Stage 1: birth and death rates are both high, so population stays low and steady. Stage 2: death rates fall, because of better food, health care and clean water, but birth rates stay high. Population grows fast.",
@@ -608,6 +625,7 @@ MADE_BANKS.geo = {
   },
   "geo-migration": {
     "title": "Migration",
+    "summary": "What migration is, how push factors such as war and pull factors such as jobs affect it, and why some people stay despite a push factor.",
     "card": [
       "Migration is the movement of people from one place to another to live. It can happen within a country, such as from a farming town to a city, or between countries.",
       [
@@ -647,6 +665,7 @@ MADE_BANKS.geo = {
   },
   "geo-urbanisation": {
     "title": "Urbanisation",
+    "summary": "What urbanisation measures, how much of the world now lives in urban areas, how cities can grow without it, and why urban areas often grow.",
     "card": [
       "Urbanisation is the growing share of a country's or the world's people who live in cities and towns. It is measured as a percentage, not as a head count.",
       "More than half the world's people now live in urban areas. The share is still rising in most regions.",
@@ -680,6 +699,7 @@ MADE_BANKS.geo = {
   },
   "geo-patterns-development": {
     "title": "Patterns of development",
+    "summary": "How development is measured, using the value of goods and services produced per person and the Human Development Index (HDI), and what a national average can hide.",
     "card": [
       "Development is how well people's lives are doing in terms of income, health and education. These differ greatly between countries, and also within a single country.",
       [
@@ -719,6 +739,7 @@ MADE_BANKS.geo = {
   },
   "geo-economic-activity-location": {
     "title": "Economic activity and location",
+    "summary": "How resources, markets, transport and workers draw industries to certain locations, and how technology such as refrigerated shipping or fast internet can shift the pattern.",
     "card": [
       "Industries choose sites that keep costs low and sales high. Four common pulls are resources, markets, transport and workers.",
       [
@@ -761,6 +782,7 @@ MADE_BANKS.geo = {
   },
   "geo-globalisation-flows": {
     "title": "Globalisation and flows",
+    "summary": "What globalisation is, and how goods, money, people and ideas move between countries, made faster and cheaper by better transport and technology.",
     "card": [
       "Globalisation is the growing connection between places around the world. It happens as more goods, money, people and ideas move between them.",
       ["Goods", "products traded across borders, such as phones made in one country and sold in another."],
@@ -797,6 +819,7 @@ MADE_BANKS.geo = {
   },
   "geo-cultural-diffusion": {
     "title": "Cultural diffusion",
+    "summary": "What cultural diffusion is, and how trade, migration and media spread languages, foods, beliefs and ideas, which often change in a new place.",
     "card": [
       "Cultural diffusion is the spread of ideas, languages, foods, beliefs and other practices from one place or group to another. A practice that spreads often changes as it is taken up in a new place.",
       [
@@ -839,6 +862,7 @@ MADE_BANKS.geo = {
   },
   "geo-human-impacts-natural-systems": {
     "title": "Human impacts on natural systems",
+    "summary": "How clearing land, using fertiliser and building roads and roofs can affect habitat, carbon dioxide in the air, oxygen for fish, and how fast rivers rise.",
     "card": [
       "A natural system is a set of linked parts, such as soil, water, air, plants and animals. When clearing, farming, mining or building changes one part, the change can spread to others.",
       [
@@ -881,6 +905,7 @@ MADE_BANKS.geo = {
   },
   "geo-land-degradation": {
     "title": "Land degradation",
+    "summary": "What land degradation is, and how soil erosion, salinity and loss of vegetation happen, often sped up by human activity such as clearing and overgrazing.",
     "card": [
       "Land degradation is a decline in the land's ability to support plants, animals and people. It can come from natural causes, but human activity such as clearing and overgrazing often speeds it up.",
       [
@@ -923,6 +948,7 @@ MADE_BANKS.geo = {
   },
   "geo-managing-water": {
     "title": "Managing water",
+    "summary": "How dams, irrigation and water trading supply water, how taking it can harm rivers and wetlands, and who needs water from the Murray-Darling Basin.",
     "card": [
       "People store and move water to meet needs. Dams hold water in reservoirs for cities, farms and power. Irrigation moves water from rivers or groundwater onto crops.",
       "Water trading lets licence holders buy and sell water entitlements. Water can move to the users who value it most, such as a farm growing high-value crops.",
@@ -956,6 +982,7 @@ MADE_BANKS.geo = {
   },
   "geo-renewable-non-renewable-resources": {
     "title": "Renewable and non-renewable resources",
+    "summary": "What a resource is, how renewable resources such as forests differ from non-renewable ones such as coal, and how a renewable resource can still be used up.",
     "card": [
       [
         "Resource",
@@ -998,6 +1025,7 @@ MADE_BANKS.geo = {
   },
   "geo-aboriginal-torres-strait-islander": {
     "title": "Care for Country",
+    "summary": "What Country means for Aboriginal and Torres Strait Islander peoples, how its care is passed on, what cultural burning involves, and how this knowledge informs land and fire management.",
     "card": [
       "For Aboriginal and Torres Strait Islander peoples, Country means the land, waters, sky, living things and stories of a place, and the people's bond with them. People belong to Country and have a duty to look after it.",
       "This care has been practised for tens of thousands of years. It is passed on through law, story, song and ceremony, and it draws on close knowledge of seasons, plants and animals.",
@@ -1031,6 +1059,7 @@ MADE_BANKS.geo = {
   },
   "geo-sustainable-management": {
     "title": "Sustainable management",
+    "summary": "What sustainable management means, and what its social, economic and environmental sides cover, from fair access and jobs to the health of land, water and air.",
     "card": [
       "Sustainable management means using resources to meet the needs of people today without harming the ability of future generations to meet their own needs.",
       [
@@ -1070,6 +1099,7 @@ MADE_BANKS.geo = {
   },
   "geo-inquiry-process": {
     "title": "The inquiry process",
+    "summary": "The steps of a geographical inquiry, from asking a question that information can answer to processing data, finding patterns and drawing a supported conclusion.",
     "card": [
       "A geographical inquiry starts with a question about a place, a pattern or a change. A good question can be answered by collecting and studying information.",
       "Next, a geographer gathers information that fits the question. Then they process it, which means organising it into a form that can be used, such as tables, graphs or maps.",
@@ -1098,6 +1128,7 @@ MADE_BANKS.geo = {
   },
   "geo-fieldwork-primary-data": {
     "title": "Fieldwork and primary data",
+    "summary": "How geographers collect primary data through observations, measurements, surveys and interviews, when it suits a question, and why sites, tools and timing are planned first.",
     "card": [
       "Fieldwork is the study of a place by going there. Data that a geographer collects first-hand is called primary data.",
       [
@@ -1137,6 +1168,7 @@ MADE_BANKS.geo = {
   },
   "geo-secondary-data": {
     "title": "Secondary data",
+    "summary": "Common sources of secondary data, such as census figures and climate records, its strengths and limits, and the questions to ask when checking its reliability.",
     "card": [
       "Secondary data is information that someone else collected for their own purpose. Geographers use it when they did not gather it themselves.",
       "Common sources include census figures, climate records from the Bureau of Meteorology, government reports and published maps.",
@@ -1170,6 +1202,7 @@ MADE_BANKS.geo = {
   },
   "geo-maps-spatial-technologies": {
     "title": "Maps and spatial technologies",
+    "summary": "What topographic maps, satellite images and geographic information systems (GIS) each show, and how a GIS combines and analyses layers to answer a question.",
     "card": [
       [
         "Topographic map",
@@ -1207,6 +1240,7 @@ MADE_BANKS.geo = {
   },
   "geo-presenting-findings": {
     "title": "Presenting findings",
+    "summary": "How maps, graphs, photographs and a written report each help present the results of an investigation, and what a clear report includes.",
     "card": [
       "Presenting findings means communicating the results of an investigation so that others can follow and check them. Each method suits a different kind of information.",
       [
@@ -2295,6 +2329,7 @@ MADE_BANKS.geo = {
   },
   "geo-scatter-graphs-correlation": {
     "title": "Scatter graphs and correlation",
+    "summary": "How to read a scatter graph, tell positive, negative and no correlation apart, and explain why a correlation does not prove a cause.",
     "card": [
       "A scatter graph plots two measures for many places. Each place is one dot, placed by its value on each measure.",
       ["Positive correlation", "the dots slope upward. As one measure rises, the other tends to rise too."],
@@ -2372,6 +2407,7 @@ MADE_BANKS.geo = {
   },
   "geo-generalisations-predictions": {
     "title": "Generalisations and predictions",
+    "summary": "How a generalisation differs from a prediction, how to word each one well, and why predictions become less certain further into the future.",
     "card": [
       [
         "Generalisation",
@@ -2411,6 +2447,7 @@ MADE_BANKS.geo = {
   },
   "geo-justifying-conclusion": {
     "title": "Justifying a conclusion",
+    "summary": "How to justify a geographical conclusion: what makes data reliable, why more than one source helps, and why to say where evidence is weak or missing.",
     "card": [
       "A conclusion is a judgement that answers a geographical question. To justify it, you point to the evidence that supports it.",
       "Reliable data comes from a trusted source, is recent enough for the question, and covers enough places or years to be fair.",
@@ -2444,6 +2481,7 @@ MADE_BANKS.geo = {
   },
   "geo-weighing-strategies-with-criteria": {
     "title": "Weighing strategies with criteria",
+    "summary": "How to compare strategies for a problem using environmental, economic and social criteria, then recommend one and explain its likely effects, including its downsides.",
     "card": [
       "A strategy is a plan to deal with a problem, such as flooding or a shortage of clean water. Each option has strengths and weaknesses, so compare them all against three criteria.",
       ["Environmental", "the effect on land, water, air and living things."],
@@ -2480,6 +2518,7 @@ MADE_BANKS.geo = {
   },
   "geo-environmental-functions": {
     "title": "Environmental functions",
+    "summary": "How the environment supplies materials, takes in wastes and breaks some down, supports life through natural processes such as pollination, and holds cultural or spiritual meaning for many people.",
     "card": [
       [
         "Resources",
@@ -2520,6 +2559,7 @@ MADE_BANKS.geo = {
   },
   "geo-human-induced-environmental-change": {
     "title": "Human-induced environmental change",
+    "summary": "How human activity can change environments through pollution, biodiversity loss and degradation, from sewage washed into rivers to cleared land and eroded soil.",
     "card": [
       "Human-induced environmental change is change to an environment that is caused by human activity, not by natural processes alone.",
       [
@@ -2557,6 +2597,7 @@ MADE_BANKS.geo = {
   },
   "geo-conflicting-views-sustainability": {
     "title": "Conflicting views on sustainability",
+    "summary": "What sustainable use means, and why communities, businesses and governments often disagree about it, including the short-term costs of limits on fishing or logging.",
     "card": [
       "Sustainable use means using an environment in a way that meets today's needs without harming its ability to meet future needs.",
       "Communities, businesses and governments often disagree about what sustainable use looks like. Each group has different interests and priorities.",
@@ -2590,6 +2631,7 @@ MADE_BANKS.geo = {
   },
   "geo-human-centred-earth-centred": {
     "title": "Human-centred and earth-centred views",
+    "summary": "What a world view is, how human-centred and earth-centred views see nature and people's place in it, and how most people hold a mix of the two.",
     "card": [
       "A world view is the set of beliefs a person or group holds about how the world works and what matters in it. It shapes how they see nature.",
       [
@@ -2629,6 +2671,7 @@ MADE_BANKS.geo = {
   },
   "geo-world-views-shape-management": {
     "title": "How world views shape management",
+    "summary": "How people with human-centred and earth-centred views may judge the same environmental change differently, and support different ways of managing it.",
     "card": [
       "A world view affects how people judge a change to the environment. Two people can agree on the facts of a change and still disagree about whether it is a problem.",
       "A person with a human-centred view may see a change as a problem when it reduces what nature gives people, such as farmland, water or income.",
@@ -2662,6 +2705,7 @@ MADE_BANKS.geo = {
   },
   "geo-cultural-fire-management": {
     "title": "Cultural fire management",
+    "summary": "How First Nations Australians have used fire to care for Country, when the planned burns are done, and how they lower bushfire risk, leave animals shelter and help some plants.",
     "card": [
       "First Nations Australians have used fire to care for Country for many thousands of years. The burns are planned using cultural knowledge passed down over generations.",
       "The burns are cool and small, and they burn in patches. They clear grass, leaf litter and twigs on the ground, which are fuel, but they leave a mosaic of burnt and unburnt ground.",
@@ -2695,6 +2739,7 @@ MADE_BANKS.geo = {
   },
   "geo-protected-areas-2": {
     "title": "Protected areas",
+    "summary": "What a protected area is, what national parks and marine reserves can restrict, and how World Heritage listing recognises places of global value for nature or culture.",
     "card": [
       "A protected area is land or sea set aside to look after its environment. Governments, or other groups such as Traditional Owners, protect it by limiting what people can do there.",
       [
@@ -2737,6 +2782,7 @@ MADE_BANKS.geo = {
   },
   "geo-spatial-strategies": {
     "title": "Spatial strategies",
+    "summary": "What a spatial strategy is, and how two examples work: wildlife corridors that link habitat, and city planning that shortens trips.",
     "card": [
       "A spatial strategy is a plan for where things should go in a place. It uses the layout of land, buildings and transport to reduce harm to the environment.",
       [
@@ -2776,6 +2822,7 @@ MADE_BANKS.geo = {
   },
   "geo-trade-offs-environmental-decisions": {
     "title": "Trade-offs in environmental decisions",
+    "summary": "What a trade-off is, the environmental, economic and social costs and benefits to weigh, and how a good decision looks at who gains and who loses.",
     "card": [
       "A trade-off means giving up one thing to get another. Every environmental decision has one, because no choice can deliver every benefit at no cost.",
       "Costs and benefits can be environmental (such as habitat or clean water), economic (such as jobs or income) or social (such as health, culture or community life).",
@@ -2809,6 +2856,7 @@ MADE_BANKS.geo = {
   },
   "geo-comparing-management-between-countries": {
     "title": "Comparing management between countries",
+    "summary": "How to compare two countries facing the same problem, such as waste or floods, by asking what each can afford, its tools and rules, and what its people value.",
     "card": [
       "Countries often face the same problem, such as waste or floods, but they may manage it in different ways.",
       "Money affects what a country can build or buy. Technology affects the tools it can use, such as recycling plants or flood warning systems.",
@@ -2842,6 +2890,7 @@ MADE_BANKS.geo = {
   },
   "geo-water-use-murray-darling": {
     "title": "Water use in the Murray-Darling Basin",
+    "summary": "Where the Murray-Darling Basin is, and how irrigation, towns, industry and the rivers' own plants and animals all depend on its water.",
     "card": [
       "The Murray-Darling Basin is Australia's largest river system. It covers a large part of inland south-eastern Australia and crosses several states and the ACT.",
       "The basin grows much of Australia's food. Irrigation, which means watering crops with water taken from rivers, is the biggest use of its water.",
@@ -2882,6 +2931,7 @@ MADE_BANKS.geo = {
   },
   "geo-river-health-basin": {
     "title": "River health in the basin",
+    "summary": "How taking water, building dams and weirs, clearing land and washing fertiliser off farms can each affect river health in the Murray-Darling Basin.",
     "card": [
       "River health describes how well a river and its wetlands support plants, animals and people. In the Murray-Darling Basin, several human actions have lowered it.",
       "Taking large amounts of water for use on farms and in towns leaves less water in the rivers. Wetlands can dry out, and low flows can leave fish and other water life short of habitat.",
@@ -2915,6 +2965,7 @@ MADE_BANKS.geo = {
   },
   "geo-murray-darling-basin-plan": {
     "title": "The Murray-Darling Basin Plan",
+    "summary": "What the Murray-Darling Basin Plan aims to do through limits on water use and environmental flows, and why some irrigators, towns and conservationists disagree about it.",
     "card": [
       "The Murray-Darling Basin Plan is a national plan made law in 2012. It aims to share the basin's water in a way that keeps rivers healthy and supports people who use the water.",
       [
@@ -2954,6 +3005,7 @@ MADE_BANKS.geo = {
   },
   "geo-first-nations-voices-water": {
     "title": "First Nations voices on water",
+    "summary": "What cultural flows are, how they differ from environmental flows, and why First Nations peoples ask to have a real say in how basin water is shared and managed.",
     "card": [
       "Many First Nations peoples have lived in the Murray-Darling Basin for tens of thousands of years. Rivers, wetlands and floodplains are part of their Country, and carry culture, stories and responsibilities.",
       [
@@ -2990,6 +3042,7 @@ MADE_BANKS.geo = {
   },
   "geo-human-wellbeing-development": {
     "title": "Wellbeing and development",
+    "summary": "What wellbeing covers, how development differs from it, and why income alone cannot fully describe how well people live.",
     "card": [
       ["Wellbeing", "the quality of people's lives. It covers health, education, income, safety and freedom."],
       ["Development", "the process of improving human wellbeing over time. It is a change, not a fixed state."],
@@ -3023,6 +3076,7 @@ MADE_BANKS.geo = {
   },
   "geo-gdp-per-person": {
     "title": "GDP per person",
+    "summary": "What gross domestic product (GDP) is, how GDP per person is worked out, and what it leaves out: how income is shared, health and education.",
     "card": [
       "Gross domestic product (GDP) is the total value of goods and services a country produces in a year.",
       "GDP per person is GDP divided by the number of people. It shows the average income in a country.",
@@ -3056,6 +3110,7 @@ MADE_BANKS.geo = {
   },
   "geo-other-wellbeing-measures": {
     "title": "Other wellbeing measures",
+    "summary": "Why income can miss poverty, how the Multidimensional Poverty Index (MPI) counts people as poor, and why using several wellbeing measures gives a fuller picture.",
     "card": [
       "Income alone can miss poverty. A household may earn a little more than a set income line and still lack basic things such as clean water, schooling or electricity.",
       "The Multidimensional Poverty Index (MPI) counts what people lack across health, education and living standards. A person is counted as poor if they lack several of these things at the same time.",
@@ -3089,6 +3144,7 @@ MADE_BANKS.geo = {
   },
   "geo-sustainable-development-goals-2": {
     "title": "The Sustainable Development Goals",
+    "summary": "What the United Nations Sustainable Development Goals (SDGs) are, the issues they cover, how countries track progress, and how progress on one can help others.",
     "card": [
       "The Sustainable Development Goals (SDGs) are 17 goals set by the United Nations. All UN member countries agreed to them in 2015 and aim to reach them by 2030.",
       "The goals cover many issues, including poverty, hunger, health, education, inequality, climate change and the environment.",
@@ -3122,6 +3178,7 @@ MADE_BANKS.geo = {
   },
   "geo-causes-wellbeing-differences": {
     "title": "Causes of wellbeing differences",
+    "summary": "How resources, health and education services, jobs, technology and government choices work together to shape wellbeing between and within countries.",
     "card": [
       "Wellbeing is how well people live: their health, education, income and safety. It differs between countries and within them, and several causes work together to shape it.",
       "Resources matter. A place with fertile land, clean water or minerals has more to build on, if it can use them well.",
@@ -3155,6 +3212,7 @@ MADE_BANKS.geo = {
   },
   "geo-wellbeing-within-india": {
     "title": "Wellbeing within India",
+    "summary": "How incomes, jobs and services tend to differ between cities such as Mumbai and poorer rural areas such as parts of Rajasthan, and the gaps inside cities too.",
     "card": [
       "Wellbeing can differ a lot inside one country. India is a clear case, because average figures hide big gaps between places.",
       "Cities such as Mumbai tend to have higher incomes, more jobs and more hospitals and schools than many rural areas.",
@@ -3188,6 +3246,7 @@ MADE_BANKS.geo = {
   },
   "geo-urban-remote-australia": {
     "title": "Urban and remote Australia",
+    "summary": "How wellbeing is often lower in remote Australia than in major cities, how far some travel for care or study, and how incomes and services help explain shorter average lives.",
     "card": [
       "Wellbeing in Australia is generally high, but it is not the same everywhere. People in remote areas often have lower wellbeing than people in the major cities.",
       "Remote areas often have lower average incomes and fewer jobs. There are also fewer services, such as hospitals, specialist doctors and schools.",
@@ -3221,6 +3280,7 @@ MADE_BANKS.geo = {
   },
   "geo-first-nations-wellbeing-closing": {
     "title": "First Nations wellbeing and Closing the Gap",
+    "summary": "Gaps in health, education and jobs between First Nations people and other Australians, their links to past and present unequal treatment, and the shared targets set by Closing the Gap.",
     "card": [
       "Gaps remain between First Nations people and other Australians in health, education and jobs. Examples include life expectancy, school completion and employment.",
       "These gaps are linked to past and present unequal treatment, including the effects of dispossession. They are not caused by First Nations cultures.",
@@ -3254,6 +3314,7 @@ MADE_BANKS.geo = {
   },
   "geo-reducing-regional-inequality": {
     "title": "Reducing regional inequality",
+    "summary": "What regional inequality is, and how governments, including those of Papua New Guinea and Indonesia, build roads, clinics and schools with the aim of lifting wellbeing in poorer regions.",
     "card": [
       "Regional inequality is a gap in wellbeing between regions of one country. People in poorer regions, often rural or remote, may have lower incomes, poorer health and fewer years of schooling.",
       "Governments can run programs to narrow this gap. They often build roads, clinics and schools in the regions that have the least.",
@@ -3287,6 +3348,7 @@ MADE_BANKS.geo = {
   },
   "geo-australian-overseas-aid": {
     "title": "Australian overseas aid",
+    "summary": "What overseas aid is, how Australia's is paid for, where most of it goes, what it is spent on, and how it differs from money raised by charities.",
     "card": [
       "Overseas aid is money, goods, skills and services that one country gives to another to improve wellbeing. The Australian Government pays for Australia's aid from the federal budget, which comes mostly from taxes.",
       "Most of Australia's aid goes to countries in the Indo-Pacific region, which includes Southeast Asia and the Pacific islands. These are close neighbours, and many have lower incomes.",
@@ -3320,6 +3382,7 @@ MADE_BANKS.geo = {
   },
   "geo-non-government-organisations": {
     "title": "Non-government organisations",
+    "summary": "What a non-government organisation (NGO) is, where its money comes from, and the programs it can run, such as clean water projects, schools and health clinics.",
     "card": [
       "A non-government organisation (NGO) is a group that is not part of any government. It works to improve people's lives rather than to make a profit.",
       "NGOs raise money from donations, such as gifts from the public, and from sponsors, such as businesses. Some also receive grants from governments.",
@@ -3353,6 +3416,7 @@ MADE_BANKS.geo = {
   },
   "geo-community-led-change-remote": {
     "title": "Community-led change in remote communities",
+    "summary": "What community-led change means, and why programs often work better when remote First Nations communities lead them, shown by locally run health services and ranger programs.",
     "card": [
       "Community-led change means a community decides what it needs, plans the program and helps run it. Governments and other groups can support it with funding and skills.",
       "Programs often work better in remote First Nations communities when the community leads them. Local people know their country, culture, needs and priorities.",
@@ -3386,6 +3450,7 @@ MADE_BANKS.geo = {
   },
   "geo-place": {
     "title": "Place",
+    "summary": "What geographers mean by a place, the natural and human features they describe, and how people can value the same beach in different ways.",
     "card": [
       "A place is a part of the Earth's surface that people give meaning to. It can be small, like a park, or large, like a town.",
       "Geographers describe what a place is like. They look at its natural features, such as hills and rivers, and its human features, such as buildings and roads.",
@@ -3419,6 +3484,7 @@ MADE_BANKS.geo = {
   },
   "geo-space": {
     "title": "Space",
+    "summary": "What space means in geography, and how location, distance and pattern describe where things are and how they are spread out.",
     "card": [
       "Space is about where things are and how they are spread out. Geographers ask where something is and why it is there.",
       [
@@ -3461,6 +3527,7 @@ MADE_BANKS.geo = {
   },
   "geo-environment": {
     "title": "Environment",
+    "summary": "The living and non-living parts of the environment, what it gives people, how people alter it, and how climate and landforms can affect the way people live.",
     "card": [
       "The environment is the living and non-living world around us. Living parts include plants, animals and people. Non-living parts include soil, water, air and rock.",
       "People depend on the environment. It gives us things like water, food, air and materials to build with.",
@@ -3489,6 +3556,7 @@ MADE_BANKS.geo = {
   },
   "geo-interconnection": {
     "title": "Interconnection",
+    "summary": "What interconnection means in geography, the links made by people, such as trade and travel, and the links made by nature, such as rivers.",
     "card": [
       "Interconnection means that people, places and environments are linked to one another. What happens in one can affect the others.",
       "The links can join places that are far apart. A change in one place can have effects in another place a long way away.",
@@ -3522,6 +3590,7 @@ MADE_BANKS.geo = {
   },
   "geo-sustainability": {
     "title": "Sustainability",
+    "summary": "What sustainability means, how using something faster than nature can replace it may make it run short, and how sustainable use can mean taking less or being more careful.",
     "card": [
       "Sustainability means using an environment in a way that lets it keep supporting people and other living things in the future.",
       "If people use something faster than nature can replace it, it may run short. Over-fishing a bay is one example.",
@@ -3555,6 +3624,7 @@ MADE_BANKS.geo = {
   },
   "geo-scale-2": {
     "title": "Scale",
+    "summary": "What local, regional, national and global scales cover, from a suburb or creek to the whole Earth, and how the same issue can look different at each.",
     "card": [
       "Scale is the size of the area a geographer looks at. Four common scales are local, regional, national and global.",
       [
@@ -3594,6 +3664,7 @@ MADE_BANKS.geo = {
   },
   "geo-change": {
     "title": "Change",
+    "summary": "Quick and slow changes to places, caused by natural processes or by people, and how geographers compare past and present using sources such as old photos and maps.",
     "card": [
       "Places and environments change over time. Some changes happen quickly, such as a bushfire or a flood. Others are very slow, such as a river carving a valley over thousands of years or more.",
       "Change can come from natural processes, such as weather and erosion. It can also come from people, such as building a town or clearing forest.",
@@ -3627,6 +3698,7 @@ MADE_BANKS.geo = {
   },
   "geo-map-conventions": {
     "title": "Map conventions",
+    "summary": "The six parts of a good map, remembered as BOLTSS (border, orientation, legend, title, scale and source), and what each one tells the reader.",
     "card": [
       "A good map has six parts, often remembered as BOLTSS: border, orientation, legend, title, scale and source.",
       [
@@ -3656,6 +3728,7 @@ MADE_BANKS.geo = {
   },
   "geo-describing-distribution": {
     "title": "Describing a distribution",
+    "summary": "How to describe the way something is spread across space, using the terms clustered, scattered, linear and even.",
     "card": [
       "A distribution is how something is spread across space. Geographers use it to describe where things are found.",
       [
@@ -3690,6 +3763,7 @@ MADE_BANKS.geo = {
   },
   "geo-primary-secondary-data": {
     "title": "Primary and secondary data",
+    "summary": "How primary and secondary data differ, examples of each, and their strengths and limits, such as how long they take to get and how up to date they are.",
     "card": [
       [
         "Primary data",
@@ -3729,6 +3803,7 @@ MADE_BANKS.geo = {
   },
   "geo-renewable-non-renewable-continuous": {
     "title": "Renewable, non-renewable and continuous resources",
+    "summary": "How to sort resources such as forests, coal and sunlight into renewable, non-renewable and continuous, by asking whether use takes any away and whether it can be replaced.",
     "card": [
       [
         "Renewable",
@@ -3768,6 +3843,7 @@ MADE_BANKS.geo = {
   },
   "geo-water-cycle-2": {
     "title": "The water cycle",
+    "summary": "The stages of the water cycle: evaporation, condensation, precipitation, runoff and infiltration, and how water returns to rivers and the sea.",
     "card": [
       [
         "Evaporation",
@@ -3800,6 +3876,7 @@ MADE_BANKS.geo = {
   },
   "geo-forms-water": {
     "title": "Forms of water",
+    "summary": "Where Earth's salt water and fresh water are found, the three states water exists in, and how groundwater and salt water can become resources.",
     "card": [
       "Most of Earth's water is salt water, found in the oceans. Only a small share is fresh water.",
       "Much of the fresh water is not easy to reach. It is frozen as ice in glaciers and ice sheets, or stored underground as groundwater. Rivers, lakes and water vapour in the air hold only a tiny share.",
@@ -3833,6 +3910,7 @@ MADE_BANKS.geo = {
   },
   "geo-green-water-blue-water": {
     "title": "Green water and blue water",
+    "summary": "The difference between green water in soil and blue water that can be collected or pumped, and which of them rain-fed and irrigated crops use.",
     "card": [
       [
         "Green water",
@@ -3872,6 +3950,7 @@ MADE_BANKS.geo = {
   },
   "geo-moving-water-changes-places": {
     "title": "How moving water changes places",
+    "summary": "How flowing water links hills with distant towns and farms, carries and drops soil and rock, and can cut valleys and change river banks.",
     "card": [
       "Moving water links places. Water that falls in the hills flows downstream and reaches towns and farms far away.",
       "It also carries soil and small pieces of rock downstream. These are dropped where the water slows down.",
@@ -3905,6 +3984,7 @@ MADE_BANKS.geo = {
   },
   "geo-where-australia-s-water": {
     "title": "Where Australia's water is",
+    "summary": "Where rain falls most and least in Australia, what groundwater is, and where the Great Artesian Basin lies.",
     "card": [
       "Australia is the driest inhabited continent. Only Antarctica is drier, and no one lives there permanently.",
       "Rain falls most on the north and east coasts. Much of the inland gets little rain, so water on the surface there is scarce.",
@@ -3938,6 +4018,7 @@ MADE_BANKS.geo = {
   },
   "geo-water-supply-varies": {
     "title": "Why water supply varies",
+    "summary": "How climate, seasons, mountains near the coast and evaporation make Australia's water supply change from place to place and year to year.",
     "card": [
       "Water supply in Australia changes a lot from place to place and from year to year. Rainfall and river flow both vary.",
       "Climate and seasons matter. The north has a wet season and a dry season, while much of the south gets most of its rain in the cooler months. Some years are much wetter or drier than others.",
@@ -3971,6 +4052,7 @@ MADE_BANKS.geo = {
   },
   "geo-physical-economic-water-scarcity": {
     "title": "Physical and economic water scarcity",
+    "summary": "The difference between physical and economic water scarcity, why they can look the same, and which solutions can suit each cause.",
     "card": [
       [
         "Physical scarcity",
@@ -4005,6 +4087,7 @@ MADE_BANKS.geo = {
   },
   "geo-competing-uses-water": {
     "title": "Competing uses of water",
+    "summary": "How farms, towns, industry, and rivers and wetlands each use water, and why sharing it between them is hardest in dry years.",
     "card": [
       "Farms, towns and industry all use water. Farms grow crops and water animals, towns supply homes, schools and parks, and industry runs factories and mines.",
       "Rivers and wetlands need water too, to keep fish, plants and birds alive. This is called the environmental use of water.",
@@ -4038,6 +4121,7 @@ MADE_BANKS.geo = {
   },
   "geo-managing-water-sustainably": {
     "title": "Managing water sustainably",
+    "summary": "What grey water and stormwater are, how each can be used again, what desalination and water trading do, and using less water at home or on farms.",
     "card": [
       "Managing water sustainably means using it in ways that keep supplies going for the future. It can include reusing water, finding new sources and using less.",
       [
@@ -4072,6 +4156,7 @@ MADE_BANKS.geo = {
   },
   "geo-economic-value-water": {
     "title": "The economic value of water",
+    "summary": "How farms, factories and towns depend on water, with rice grown by irrigation in the Murrumbidgee Irrigation Area and the Mekong Delta as examples.",
     "card": [
       "Water has economic value because people use it to earn a living and to run towns. Farms, factories and homes all depend on it.",
       "Irrigation means supplying water to crops by channels, pipes or sprinklers. It lets farmers grow crops where rain alone is not enough.",
@@ -4105,6 +4190,7 @@ MADE_BANKS.geo = {
   },
   "geo-water-first-nations-australians": {
     "title": "Water and First Nations Australians",
+    "summary": "What rivers, waterholes, soaks and springs give people, with many linked to stories and law for First Nations Australians, and why a waterhole is more than a water supply.",
     "card": [
       "Rivers, waterholes, soaks and springs give people water to drink and food such as fish. They have done so for a very long time.",
       "These places also carry cultural and spiritual meaning for First Nations Australians. Many are linked to stories and law handed down over generations.",
@@ -4138,6 +4224,7 @@ MADE_BANKS.geo = {
   },
   "geo-water-s-beauty-spiritual": {
     "title": "Water's beauty and spiritual meaning",
+    "summary": "How people value water for its beauty and its spiritual meaning, with protected water places and the Ganges River, sacred to Hindus, as examples.",
     "card": [
       "People value water for more than drinking or farming. Many value it for its beauty, such as waterfalls, bays and lakes they enjoy seeing and visiting.",
       "Some beautiful water places are protected as national parks or World Heritage sites. Protection helps keep them in good condition for the future.",
@@ -4171,6 +4258,7 @@ MADE_BANKS.geo = {
   },
   "geo-makes-natural-hazard": {
     "title": "What makes a natural hazard",
+    "summary": "When a natural event becomes a hazard, why heavy rain can be a hazard in a town but not in an empty desert, and how atmospheric and hydrological hazards differ.",
     "card": [
       "A natural event is something that happens in nature, such as heavy rain, strong wind or an earthquake. It becomes a hazard when it can harm people or property.",
       "The same event can be a hazard in one place and not in another. Heavy rain over an empty desert harms no one. Heavy rain over a busy town can damage homes and roads.",
@@ -4207,6 +4295,7 @@ MADE_BANKS.geo = {
   },
   "geo-drought": {
     "title": "Drought",
+    "summary": "What counts as a drought, how it differs from a flood or storm, and its effects on soil, water supplies, crops, farm animals and towns.",
     "card": [
       "A drought is a long period of below-average rainfall. One dry week or one dry month is not a drought.",
       "A drought builds slowly, over months or years. It often has no clear start or end, unlike a flood or a storm.",
@@ -4240,6 +4329,7 @@ MADE_BANKS.geo = {
   },
   "geo-floods-tropical-cyclones": {
     "title": "Floods and tropical cyclones",
+    "summary": "What floods, tropical cyclones and storm surges are, and how one cyclone can bring destructive winds, seawater flooding on low coasts and river floods inland.",
     "card": [
       [
         "Flood",
@@ -4282,6 +4372,7 @@ MADE_BANKS.geo = {
   },
   "geo-prevention-mitigation-preparedness": {
     "title": "Prevention, mitigation and preparedness",
+    "summary": "How prevention, mitigation and preparedness each aim to stop or lower harm from hazards, with examples such as limits on building where it floods, levees and evacuation plans.",
     "card": [
       [
         "Prevention",
@@ -4324,6 +4415,7 @@ MADE_BANKS.geo = {
   },
   "geo-liveability-means": {
     "title": "What liveability means",
+    "summary": "What liveability is, and the needs used to judge it: safety, services, jobs, a clean environment and things to do.",
     "card": [
       "Liveability is how well a place meets people's needs for a good life. A highly liveable place lets people live safely and comfortably.",
       "These needs include safety, services, jobs, a clean environment and things to do. Services are things like schools, health care, shops and public transport.",
@@ -4357,6 +4449,7 @@ MADE_BANKS.geo = {
   },
   "geo-measuring-liveability": {
     "title": "Measuring liveability",
+    "summary": "How geographers measure liveability with objective facts, such as the number of hospitals, and subjective opinions, such as survey answers on how safe people feel.",
     "card": [
       "Geographers can measure how liveable a place is in two ways. Both give useful information.",
       [
@@ -4396,6 +4489,7 @@ MADE_BANKS.geo = {
   },
   "geo-environmental-quality-where-people": {
     "title": "Environmental quality and where people live",
+    "summary": "What environmental quality is, and how clean air, green space or pollution can affect where people choose to live, alongside jobs, cost and family.",
     "card": [
       "Environmental quality is how clean, healthy and pleasant the natural surroundings of a place are. It is one part of how liveable a place is.",
       "Clean air and water, green space, views and a pleasant climate can draw people to a place. People often like to live near parks, bushland or a beach.",
@@ -4429,6 +4523,7 @@ MADE_BANKS.geo = {
   },
   "geo-reasons-people-move-place": {
     "title": "Reasons people move to a place",
+    "summary": "Three common reasons people move: work or study, family and culture, and a change of lifestyle, including what a tree change and a sea change are.",
     "card": [
       "People choose where to live for many reasons. Three common ones are work, family and culture, and a change of lifestyle.",
       [
@@ -4461,6 +4556,7 @@ MADE_BANKS.geo = {
   },
   "geo-types-settlement": {
     "title": "Types of settlement",
+    "summary": "How urban, rural, and remote and very remote settlements differ in how many people live there and how far they are from services.",
     "card": [
       "A settlement is a place where people live, from a large city to a small community. Settlements differ in how many people live there and how far they are from services such as hospitals and shops.",
       ["Urban", "a city or large town with many people living close together. Services are close by."],
@@ -4500,6 +4596,7 @@ MADE_BANKS.geo = {
   },
   "geo-access-services": {
     "title": "Access to services",
+    "summary": "Why smaller and remote places have fewer hospitals, schools and shops than cities, and how long trips to reach them can affect safety, cost and liveability.",
     "card": [
       "Services are things a community needs, such as hospitals, schools and shops. Most are found in cities, where many people live close together.",
       "Smaller and remote places have fewer services, because there are fewer people to use them. People there often travel a long way to reach a hospital, a high school or a large shop.",
@@ -4533,6 +4630,7 @@ MADE_BANKS.geo = {
   },
   "geo-transport-technology-access": {
     "title": "Transport, technology and access",
+    "summary": "How roads, public transport and the internet affect how easily people reach services and activities, and what happens where they are missing or unreliable.",
     "card": [
       "Access means how easily people can reach services and activities, such as a doctor, a school, a job or a sports club.",
       [
@@ -4572,6 +4670,7 @@ MADE_BANKS.geo = {
   },
   "geo-feeling-safe-connected": {
     "title": "Feeling safe and connected",
+    "summary": "How feelings of safety, welcome and belonging tend to affect liveability ratings, and why two people in the same suburb can rate it differently.",
     "card": [
       "Liveability is how well a place meets the needs of the people who live there. Some of those needs are about feelings, not just buildings and services.",
       [
@@ -4611,6 +4710,7 @@ MADE_BANKS.geo = {
   },
   "geo-connection-country": {
     "title": "Connection to Country",
+    "summary": "What Country means to many First Nations Australians, how a person's connection to it is passed down and shapes identity, and what being dispossessed and relocated mean.",
     "card": [
       "Country is the word many First Nations Australians use for the land, waters and sky that their family group belongs to. It includes the people, plants, animals and stories of that place.",
       "A person's connection to Country comes through family, culture and history. It is passed down through kin, language, ceremony and stories.",
@@ -4644,6 +4744,7 @@ MADE_BANKS.geo = {
   },
   "geo-strategies-improve-liveability": {
     "title": "Strategies to improve liveability",
+    "summary": "What local councils can do to make a place more liveable, from parks and libraries to footpaths, bus shelters, and rubbish and recycling collection.",
     "card": [
       "Liveability is how well a place meets the needs of the people who live there. Local councils can make a place more liveable in several ways.",
       [
@@ -4686,6 +4787,7 @@ MADE_BANKS.geo = {
   },
   "geo-liveability-everyone": {
     "title": "Liveability for everyone",
+    "summary": "What teenagers, many older people and people with disability can need from a place, such as youth spaces, seats, easy paths, ramps and lifts.",
     "card": [
       "A place is liveable when it works well for the different people who live there. People of different ages and abilities can have different needs.",
       [
@@ -4728,6 +4830,7 @@ MADE_BANKS.geo = {
   },
   "geo-learning-from-europe": {
     "title": "Learning from Europe",
+    "summary": "How separated bike lanes and car-free streets changed Copenhagen, and what can differ between cities when judging whether an idea fits: climate, distance, population and money.",
     "card": [
       "Some cities overseas have found ways to improve liveability. Planners in other places can study them and borrow ideas.",
       [
@@ -4764,6 +4867,7 @@ MADE_BANKS.geo = {
   },
   "geo-judging-liveability-strategy": {
     "title": "Judging a liveability strategy",
+    "summary": "How to judge a plan to improve a place, using criteria such as cost, who benefits and the effect on the environment.",
     "card": [
       "A strategy is a plan to improve a place. To judge it, first set criteria, which are the tests you will use.",
       "Common criteria are cost, who benefits and the effect on the environment.",
@@ -4797,6 +4901,7 @@ MADE_BANKS.geo = {
   },
   "geo-contour-lines": {
     "title": "Contour lines",
+    "summary": "What contour lines on a topographic map join, what the numbers on them mean, and how their spacing shows whether land is steep or gentle.",
     "card": [
       "A topographic map shows the shape of the land. A contour line is a line that joins places of the same height above sea level.",
       "Every point on one contour line is at the same height. Numbers written on the lines give that height in metres.",
@@ -4830,6 +4935,7 @@ MADE_BANKS.geo = {
   },
   "geo-drawing-cross-section": {
     "title": "Drawing a cross-section",
+    "summary": "How to turn the contour lines on a map into a side view of the land, by plotting height against distance along a line.",
     "card": [
       "A cross-section shows the shape of the land along a line drawn on a map. It is like a side view of the land, as if it were sliced open.",
       "First, draw a line on the map between two points. Then mark each place where a contour line crosses it, and write that contour's height.",
@@ -4886,6 +4992,7 @@ MADE_BANKS.geo = {
   },
   "geo-aerial-satellite-images": {
     "title": "Aerial and satellite images",
+    "summary": "What aerial photos and satellite images show about land use and landforms, how they reveal change over time, and what they can show that a map may not.",
     "card": [
       "An aerial photo is taken from an aircraft or drone. A satellite image is taken from space. Both show the land as seen from above.",
       "They show land use, such as farms, houses, roads and bush. They also show landforms, such as rivers, dunes and coastlines.",
@@ -4919,6 +5026,7 @@ MADE_BANKS.geo = {
   },
   "geo-population-density": {
     "title": "Population density",
+    "summary": "How to calculate population density, how shading shows it on a map, and what an average for a whole area leaves out.",
     "card": [
       "Population density is the number of people living in each square kilometre of an area. Density = population ÷ area in square kilometres.",
       "A place with many people in a small area has a high density. A place with few people in a large area has a low density.",
@@ -4952,6 +5060,7 @@ MADE_BANKS.geo = {
   },
   "geo-landscapes-landforms": {
     "title": "Landscapes and landforms",
+    "summary": "The difference between a landscape, such as a desert or coastline, and a landform, such as a mountain or dune, and how the two fit together.",
     "card": [
       [
         "Landscape",
@@ -4978,6 +5087,7 @@ MADE_BANKS.geo = {
   },
   "geo-types-landscape": {
     "title": "Types of landscape",
+    "summary": "The main types of landscape: mountains, deserts, grasslands, forests, wetlands and coasts, and how rainfall, temperature and hard or soft rock help shape them.",
     "card": [
       "The world has several main types of landscape: mountains, deserts, grasslands, forests, wetlands and coasts.",
       "Climate helps shape each type. Rainfall and temperature affect plants, rivers, and how fast rock wears away.",
@@ -5006,6 +5116,7 @@ MADE_BANKS.geo = {
   },
   "geo-australia-s-distinctive-landscapes": {
     "title": "Australia's distinctive landscapes",
+    "summary": "Australia's main landscapes, including its desert centre, long coasts, the Great Dividing Range, northern woodland and tropical rainforest, and the landform Uluru.",
     "card": [
       "Australia is mostly flat and dry, with very long coasts. Much of the centre is desert, with little rain.",
       "The Great Dividing Range runs down the east. It is a long line of highlands, and it is the main mountain system in the east.",
@@ -5034,6 +5145,7 @@ MADE_BANKS.geo = {
   },
   "geo-plate-tectonics-mountain-building": {
     "title": "Plate tectonics and mountain building",
+    "summary": "How the Earth's plates move and meet at plate boundaries, and how plates pushing together built mountain ranges such as the Himalayas.",
     "card": [
       "The Earth's outer shell, called the crust, is broken into large pieces called plates. The plates move very slowly, by only a few centimetres a year.",
       "Plates can push together, pull apart or slide past each other. The place where two plates meet is called a plate boundary.",
@@ -5067,6 +5179,7 @@ MADE_BANKS.geo = {
   },
   "geo-folding-faulting": {
     "title": "Folding and faulting",
+    "summary": "How forces in the Earth's crust bend rock layers or crack them, and how movement along a fault can build ridges and steep slopes.",
     "card": [
       "Much of the rock in the Earth's crust is in layers. Huge forces push, pull and slide the crust, and the rock changes shape.",
       ["Folding", "layers of rock bend into waves when they are squeezed. The layers stay joined and do not break."],
@@ -5100,6 +5213,7 @@ MADE_BANKS.geo = {
   },
   "geo-volcanism": {
     "title": "Volcanism",
+    "summary": "How magma rises and erupts as lava, and how repeated eruptions can build a steep cone such as Mount Fuji or a flat, raised plateau.",
     "card": [
       "Volcanism is the rising of melted rock from inside the Earth. Below the surface this melted rock is called magma. Once it erupts onto the surface it is called lava.",
       "Magma rises through cracks and weak spots in the crust. A volcano forms where it breaks through and erupts lava, ash and gas.",
@@ -5128,6 +5242,7 @@ MADE_BANKS.geo = {
   },
   "geo-physical-chemical-weathering": {
     "title": "Physical and chemical weathering",
+    "summary": "How weathering breaks rock down where it sits, through physical causes such as freezing water, chemical ones such as rusting, and the two working together.",
     "card": [
       "Weathering is the breaking down of rock where it sits. The rock is not carried away while it is being weathered.",
       [
@@ -5167,6 +5282,7 @@ MADE_BANKS.geo = {
   },
   "geo-erosion-transportation-deposition": {
     "title": "Erosion, transportation and deposition",
+    "summary": "How water, wind, waves and ice wear away, move and drop material, and how this shapes beaches, sand dunes, cliffs and stacks such as the Twelve Apostles.",
     "card": [
       [
         "Erosion",
@@ -5204,6 +5320,7 @@ MADE_BANKS.geo = {
   },
   "geo-rock-types-landforms": {
     "title": "Rock types and landforms",
+    "summary": "How igneous, sedimentary and metamorphic rocks form, with examples of each, and how the hardness of rock affects whether it becomes hills or lower ground.",
     "card": [
       [
         "Igneous",
@@ -5241,6 +5358,7 @@ MADE_BANKS.geo = {
   },
   "geo-land-clearing-erosion": {
     "title": "Land clearing and erosion",
+    "summary": "How plants and roots protect soil, how clearing forests or heavy use of walking tracks can expose it, and what erosion does to rivers and land.",
     "card": [
       "Ground cover is the layer of plants, leaves and roots that covers soil. It slows rain, and roots hold soil in place.",
       "Clearing forests for farms or palm oil plantations removes this cover. Heavy use of a walking track can wear it away too, as boots trample the plants.",
@@ -5274,6 +5392,7 @@ MADE_BANKS.geo = {
   },
   "geo-mining-urban-development": {
     "title": "Mining and urban development",
+    "summary": "How mines and quarries can leave large pits, how new suburbs cover cleared land with roads and roofs, and how dust, chemicals and runoff can pollute water and air.",
     "card": [
       [
         "Mining and quarrying",
@@ -5313,6 +5432,7 @@ MADE_BANKS.geo = {
   },
   "geo-river-regulation": {
     "title": "River regulation",
+    "summary": "How dams, weirs and straightened channels control a river's flow, how this helps towns and farms, and how it can affect wetlands and fish.",
     "card": [
       "River regulation means people control how much water flows down a river and when. Dams, weirs and straightened channels are the main tools.",
       "A dam holds back water in a large storage. A weir is a low wall across a river that raises the water level and slows the flow. Straightening a channel lets water move through faster.",
@@ -5346,6 +5466,7 @@ MADE_BANKS.geo = {
   },
   "geo-first-nations-knowledge-managing": {
     "title": "First Nations knowledge in managing landscapes",
+    "summary": "How Kakadu and Uluru-Kata Tjuta national parks are jointly managed, and how Traditional Owners' knowledge of fire, plants and animals guides burning and other care of the land.",
     "card": [
       "Traditional Owners are the First Nations people whose Country a place is. Their knowledge of fire, plants and animals has been passed down over many generations.",
       "Kakadu and Uluru-Kata Tjuta national parks are jointly managed: Traditional Owners and Parks Australia make decisions together, through a board with a Traditional Owner majority.",
@@ -5379,6 +5500,7 @@ MADE_BANKS.geo = {
   },
   "geo-earthquakes": {
     "title": "Earthquakes",
+    "summary": "What a fault is, how stress builds up and is released as shaking waves, and where the shaking from an earthquake is usually strongest.",
     "card": [
       "Earth's crust is broken into huge slabs of rock that move very slowly. A fault is a crack in the crust where blocks of rock can move past each other.",
       "The blocks can catch on each other instead of sliding. Stress builds up in the rock, much like a bent stick storing energy.",
@@ -5412,6 +5534,7 @@ MADE_BANKS.geo = {
   },
   "geo-volcanic-eruptions-as-hazards": {
     "title": "Volcanic eruptions as hazards",
+    "summary": "The dangers of a volcanic eruption, including lava flows, ash fall, poisonous gases and pyroclastic flows, and what each can do to people, buildings and farmland.",
     "card": [
       "A volcano is an opening in the Earth's crust where molten rock, ash and gas can escape. An eruption is when these burst out.",
       [
@@ -5449,6 +5572,7 @@ MADE_BANKS.geo = {
   },
   "geo-tsunamis": {
     "title": "Tsunamis",
+    "summary": "How an undersea earthquake can set off a tsunami, and how the waves cross oceans and change as they near the coast.",
     "card": [
       "A tsunami is a series of huge waves that floods coasts. It is not a single wave.",
       "Most tsunamis are set off by an undersea earthquake. The sea floor suddenly lifts or drops and moves the water above it.",
@@ -5482,6 +5606,7 @@ MADE_BANKS.geo = {
   },
   "geo-landslides-avalanches": {
     "title": "Landslides and avalanches",
+    "summary": "What landslides and avalanches are, and how gravity, heavy rain, land clearing and steep slopes can play a part in them.",
     "card": [
       [
         "Landslide",
@@ -5518,6 +5643,7 @@ MADE_BANKS.geo = {
   },
   "geo-reducing-geomorphological-hazard-s": {
     "title": "Reducing a geomorphological hazard's impact",
+    "summary": "How stronger buildings and planning rules can reduce harm from earthquakes, eruptions and landslides, how warnings help people leave in time, and why poorer places often suffer more.",
     "card": [
       "We cannot stop an earthquake, eruption or landslide. We can cut the harm it does to people and property.",
       [
@@ -5557,6 +5683,7 @@ MADE_BANKS.geo = {
   },
   "geo-urban-growth-urbanisation": {
     "title": "Urban growth and urbanisation",
+    "summary": "The difference between urban growth and urbanisation, how to calculate the urban share as a percentage, and how cities can grow without urbanisation.",
     "card": [
       [
         "Urban growth",
@@ -5596,6 +5723,7 @@ MADE_BANKS.geo = {
   },
   "geo-push-pull-factors": {
     "title": "Push and pull factors",
+    "summary": "What push and pull factors are, with examples such as drought, conflict, work and schools, and how one move can involve both.",
     "card": [
       "People move from one place to another for reasons. Some of these reasons belong to the place they leave, and some to the place they go to.",
       [
@@ -5635,6 +5763,7 @@ MADE_BANKS.geo = {
   },
   "geo-megacities-urban-corridors": {
     "title": "Megacities and urban corridors",
+    "summary": "What megacities and urban corridors are and how they differ, using Los Angeles and the strip of cities from Boston to Washington as examples.",
     "card": [
       [
         "Megacity",
@@ -5669,6 +5798,7 @@ MADE_BANKS.geo = {
   },
   "geo-economic-change-cities": {
     "title": "Economic change and cities",
+    "summary": "How closing or growing industries can affect a city's jobs, people and buildings, and how urban renewal gives old industrial land new uses.",
     "card": [
       "The industries in a city can grow or close. When they do, jobs, people and land use in the city change.",
       "If a main industry closes, such as a steelworks or a car factory, jobs can be lost. People may move away, shops may close and the area can decline.",
@@ -5697,6 +5827,7 @@ MADE_BANKS.geo = {
   },
   "geo-environmental-effects-cities": {
     "title": "Environmental effects of cities",
+    "summary": "How growing cities affect water, energy, waste, emissions, bushland and rainwater runoff, and how living at higher density can use land and services more efficiently.",
     "card": [
       "As a city grows, it uses more water and energy. It also makes more waste and more emissions, such as gases from cars and power stations.",
       "Building on more land can remove bushland and farmland. Hard surfaces such as roads and roofs change how rainwater runs off, so less soaks into the ground.",
@@ -5730,6 +5861,7 @@ MADE_BANKS.geo = {
   },
   "geo-urban-concentration-australia": {
     "title": "Urban concentration in Australia",
+    "summary": "What urbanisation and urban concentration mean, what share of Australians live in urban areas, and where most of them are found.",
     "card": [
       "An urban area is a city or large town. Urbanisation is the growth in the share of a country's people who live in urban areas.",
       "Most Australians live in cities. More than eight in ten people live in urban areas, which makes Australia one of the most urbanised countries in the world.",
@@ -5763,6 +5895,7 @@ MADE_BANKS.geo = {
   },
   "geo-causes-australia-s-urban": {
     "title": "Causes of Australia's urban concentration",
+    "summary": "Why most of Australia's big cities are on the coast, from British settlement at Sydney Cove and colonial port cities to exports by ship and the dry inland.",
     "card": [
       "Australia's big cities are mostly on the coast for historical reasons. Aboriginal peoples already lived across the continent when British settlement began in 1788 at Sydney Cove, a harbour on Gadigal land where ships could land people and supplies.",
       "Each colony later grew around one main port city, such as Melbourne, Brisbane, Adelaide, Perth and Hobart. The colonial government, banks and businesses were based there.",
@@ -5796,6 +5929,7 @@ MADE_BANKS.geo = {
   },
   "geo-comparing-australia-united-states": {
     "title": "Comparing Australia and the United States",
+    "summary": "How the pattern of large cities differs between Australia and the United States, though both have a large share of their people living in cities.",
     "card": [
       "Australia has a small number of very large cities. Most of them are capital cities on or near the coast, such as Sydney, Melbourne and Brisbane.",
       "The United States has many large cities spread across the whole country. Some are on the coasts, such as New York and Los Angeles. Others are inland, such as Chicago and Denver.",
@@ -5829,6 +5963,7 @@ MADE_BANKS.geo = {
   },
   "geo-density-distance-from-city": {
     "title": "Density and distance from the city centre",
+    "summary": "How population density usually changes from the central business district (CBD) to the rural-urban fringe, and how land cost and space help explain it.",
     "card": [
       "Population density is the number of people living in a given area, such as per square kilometre. A city does not have the same density everywhere.",
       "The central business district (CBD) is the centre of a city, with offices, shops and services. Land there is costly and in short supply, so many people live in apartment buildings.",
@@ -5862,6 +5997,7 @@ MADE_BANKS.geo = {
   },
   "geo-planning-population-growth": {
     "title": "Planning for population growth",
+    "summary": "Four things governments usually plan for as a city grows, from homes and transport to schools and parks, and how a sustainable city differs from a liveable one.",
     "card": [
       "When a city's population grows, it needs more of everything. Governments plan ahead so that the city can cope with extra people.",
       "Plans usually cover four things: new housing, transport such as roads, trains and buses, services such as schools and hospitals, and green space such as parks.",
@@ -5890,6 +6026,7 @@ MADE_BANKS.geo = {
   },
   "geo-decentralisation": {
     "title": "Decentralisation",
+    "summary": "What decentralisation means, how governments may encourage it, what it can aim to achieve, and how Canberra was planned partly with this aim.",
     "card": [
       "Decentralisation means spreading people and jobs away from the biggest cities to regional centres. A regional centre is a town or smaller city outside the big capitals.",
       "Governments may try it by moving government offices, building roads and rail, or offering support to businesses that set up in the regions.",
@@ -5923,6 +6060,7 @@ MADE_BANKS.geo = {
   },
   "geo-internal-international-migration": {
     "title": "Internal and international migration",
+    "summary": "How to tell internal from international migration by whether a move crosses a country's border, and why distance does not decide it.",
     "card": [
       "Migration is the movement of people from one place to live in another. It is sorted by whether the move crosses a country's border.",
       [
@@ -5962,6 +6100,7 @@ MADE_BANKS.geo = {
   },
   "geo-types-migration": {
     "title": "Types of migration",
+    "summary": "Four types of migration: permanent, temporary, circular and forced, with examples such as seasonal workers and refugees.",
     "card": [
       ["Permanent", "a person moves to a new place and plans to stay there for good."],
       ["Temporary", "a person moves for a set time, such as to work or study, and then leaves or returns."],
@@ -5991,6 +6130,7 @@ MADE_BANKS.geo = {
   },
   "geo-mining-internal-migration": {
     "title": "Mining and internal migration",
+    "summary": "Why mining booms bring workers to remote regions such as the Pilbara and Bowen Basin, and how moving there differs from fly-in fly-out (FIFO) work.",
     "card": [
       "Mining is the digging up of minerals and fuels, such as iron ore and coal. A mining boom is a time when demand and prices are high, so mines expand and need many workers.",
       "Mines are often in remote regions, such as the Pilbara in Western Australia (iron ore) and the Bowen Basin in Queensland (coal). These regions have few people living in them, so most workers come from elsewhere.",
@@ -6024,6 +6164,7 @@ MADE_BANKS.geo = {
   },
   "geo-internal-migration-china": {
     "title": "Internal migration in China",
+    "summary": "Why hundreds of millions of people in China moved from the countryside to cities, and the effects on those cities and on home villages.",
     "card": [
       "China has seen one of the largest internal migrations in the world. Hundreds of millions of people have moved from farms in the countryside to cities.",
       "Many went to cities on or near the coast. Factories there made goods to sell around the world and offered more paid work than farming.",
@@ -6057,6 +6198,7 @@ MADE_BANKS.geo = {
   },
   "geo-migration-cultural-diversity": {
     "title": "Migration and cultural diversity",
+    "summary": "What cultural diversity means, what migrants bring to Australia, and why the large capital cities tend to be more diverse than many smaller towns.",
     "card": [
       "Cultural diversity means a place has people from many cultural backgrounds. They may differ in language, religion, food, customs and ancestry.",
       "International migration has made Australia culturally diverse. People who move here bring their languages, foods, celebrations and beliefs with them.",
@@ -6090,6 +6232,7 @@ MADE_BANKS.geo = {
   },
   "geo-reading-climate-graph": {
     "title": "Reading a climate graph",
+    "summary": "How to read a climate graph's rainfall columns and temperature line, and use them to find a place's wet and dry seasons and its hot and cool months.",
     "card": [
       "A climate graph shows the average climate of one place over a year. The months run along the bottom.",
       [
@@ -6197,6 +6340,7 @@ MADE_BANKS.geo = {
   },
   "geo-choropleth-maps": {
     "title": "Choropleth maps",
+    "summary": "How to read a choropleth map using its title, legend and light to dark shading, and what the shading does not show inside an area.",
     "card": [
       "A choropleth map shades whole areas, such as states, regions or countries. Each area gets one shade.",
       "The shades run from light to dark. Darker usually means more of the thing being mapped, and lighter means less.",
@@ -6230,6 +6374,7 @@ MADE_BANKS.geo = {
   },
   "geo-flow-maps": {
     "title": "Flow maps",
+    "summary": "How flow maps use arrows to show movement of goods, money, people and information, and what an arrow's direction, thickness and route do and do not tell you.",
     "card": [
       "A flow map uses arrows to show movement between places. Goods, money, people and information can all be mapped.",
       "The arrowhead points to where the movement goes. The tail starts where it comes from.",
@@ -6263,6 +6408,7 @@ MADE_BANKS.geo = {
   },
   "geo-layers-gis": {
     "title": "Layers in a GIS",
+    "summary": "How a geographical information system (GIS) stores data as map layers, how to compare them, and why a pattern does not prove a cause.",
     "card": [
       "A geographical information system (GIS) is software that stores geographical data. It keeps each type of data as its own map layer.",
       "Layers can show different things for the same area, such as soils, rainfall, rivers or roads. Each layer can be switched on or off.",
@@ -6296,6 +6442,7 @@ MADE_BANKS.geo = {
   },
   "geo-biome": {
     "title": "What a biome is",
+    "summary": "What a biome is, how climate, soils, plants and animals are linked within one, and why places far apart can be the same biome.",
     "card": [
       "A biome is a large region of the world where the climate, soils, plants and animals are similar. Tropical rainforest and desert are two examples.",
       "Climate sets the pattern. Temperature and rainfall decide which plants can grow, and those plants decide which animals can live there.",
@@ -6329,6 +6476,7 @@ MADE_BANKS.geo = {
   },
   "geo-land-biomes": {
     "title": "Land biomes",
+    "summary": "What tropical rainforest, savanna and tundra are like, and how climate mostly sets where they and the other main land biomes, temperate forest, grassland and desert, are found.",
     "card": [
       "The main land biomes are tropical rainforest, temperate forest, savanna, grassland, desert and tundra. Each is found in a band that is set mostly by climate.",
       ["Tropical rainforest", "hot and very wet all year, found near the equator. It has tall, dense forest."],
@@ -6360,6 +6508,7 @@ MADE_BANKS.geo = {
   },
   "geo-water-biomes": {
     "title": "Water biomes",
+    "summary": "How aquatic biomes are sorted into marine and freshwater by salt rather than size or depth, with examples such as coral reefs, rivers and lakes.",
     "card": [
       "Aquatic biomes are the biomes found in water. They are sorted into two groups: marine and freshwater.",
       ["Marine", "the salty water of the seas and oceans. The open ocean and coral reefs are marine biomes."],
@@ -6391,6 +6540,7 @@ MADE_BANKS.geo = {
   },
   "geo-biome-productivity": {
     "title": "Biome productivity",
+    "summary": "What biome productivity measures, and how light, warmth and water explain the difference between tropical rainforests, tundra and deserts.",
     "card": [
       "Biome productivity is how much plant matter a biome grows each year. Plants are the base of the food supply for animals in that biome.",
       "Plants need light, warmth and water to grow. Where all three are plentiful, plants grow fast and in large amounts.",
@@ -6419,6 +6569,7 @@ MADE_BANKS.geo = {
   },
   "geo-spheres-biomes": {
     "title": "The spheres and biomes",
+    "summary": "The four spheres a biome depends on: atmosphere, hydrosphere, lithosphere and biosphere, and how clearing forest or mining can affect more than one of them.",
     "card": [
       "A biome depends on four linked parts of Earth. Each is called a sphere.",
       [
@@ -6453,6 +6604,7 @@ MADE_BANKS.geo = {
   },
   "geo-food-fibre-from-biomes": {
     "title": "Food and fibre from biomes",
+    "summary": "The food and fibre people get from grasslands, tropical rainforests and oceans, from wheat and wool to palm oil, rubber and fish.",
     "card": [
       "A biome is a large region with a similar climate, plants and animals. People use biomes to get food and fibre, such as wool and cotton, which are used to make goods like clothing.",
       [
@@ -6487,6 +6639,7 @@ MADE_BANKS.geo = {
   },
   "geo-natural-farmed-ecosystems": {
     "title": "Natural and farmed ecosystems",
+    "summary": "What an ecosystem is, and how natural biomes and farms differ in their number of species and in how nutrients and water move through them.",
     "card": [
       "An ecosystem is the living things in an area and the non-living things they depend on, such as soil, water and sunlight.",
       [
@@ -6526,6 +6679,7 @@ MADE_BANKS.geo = {
   },
   "geo-changing-biomes-grow-more": {
     "title": "Changing biomes to grow more",
+    "summary": "How irrigation, fertilisers, terracing, pesticides and new seed varieties help farmers grow more food, and the problem each one deals with.",
     "card": [
       [
         "Water",
@@ -6563,6 +6717,7 @@ MADE_BANKS.geo = {
   },
   "geo-environmental-factors-farming": {
     "title": "Environmental factors in farming",
+    "summary": "How climate, water, soil and landform affect what a farm can grow, and why wheat suits Australia's dry plains and rice suits Asia's wet river deltas.",
     "card": [
       "Environmental factors are natural conditions that affect what a farm can grow. The four main ones are climate, soil, landform and water.",
       [
@@ -6602,6 +6757,7 @@ MADE_BANKS.geo = {
   },
   "geo-economic-factors-farming": {
     "title": "Economic factors in farming",
+    "summary": "How limited land or labour holds back a farm's output, how investment can often raise it, and how food can spoil or go unsold without storage, transport and markets.",
     "card": [
       "Economic factors are about money, resources and access, not weather, soil or the shape of the land. They affect how much a farm can produce and sell.",
       [
@@ -6644,6 +6800,7 @@ MADE_BANKS.geo = {
   },
   "geo-technology-farming": {
     "title": "Technology in farming",
+    "summary": "How satellite images, geographic information systems (GIS) and sensors show farmers where water and fertiliser are needed, and how new crop varieties can lift yields.",
     "card": [
       "Farmers use technology to learn what each part of a farm needs. They can then use water and fertiliser where they are needed, not spread them evenly over everything.",
       [
@@ -6686,6 +6843,7 @@ MADE_BANKS.geo = {
   },
   "geo-farming-innovations": {
     "title": "Farming innovations",
+    "summary": "How drip irrigation and drought-resistant crops help with limited water, how crop rotation and stubble mulching help care for soil, and how intercropping makes better use of space.",
     "card": [
       "Farming innovations are new or improved methods that help farmers work around environmental limits, such as low rainfall or poor soil. They do not remove the limits, but they reduce their effect on yields.",
       [
@@ -6728,6 +6886,7 @@ MADE_BANKS.geo = {
   },
   "geo-food-security-means": {
     "title": "What food security means",
+    "summary": "What food security means, how availability differs from access, and how high prices, flooded roads or long distances can stop people getting food.",
     "card": [
       "Food security means everyone can always get enough safe, healthy food. It is about people, not only about how much food a country grows.",
       ["Availability", "enough food has to be grown or brought in. A poor harvest can shrink the supply."],
@@ -6764,6 +6923,7 @@ MADE_BANKS.geo = {
   },
   "geo-land-degradation-2": {
     "title": "Land degradation",
+    "summary": "How clearing, overgrazing and poor irrigation can lead to soil erosion, salinity and desertification, and how each one damages land.",
     "card": [
       "Land degradation is damage that leaves land less able to grow crops or feed livestock. It is often caused by clearing (removing native plants), overgrazing (too many animals) and poor irrigation.",
       [
@@ -6806,6 +6966,7 @@ MADE_BANKS.geo = {
   },
   "geo-pressures-future-food-supply": {
     "title": "Pressures on future food supply",
+    "summary": "Pressures that may reduce future food supply: climate change that can harm crops and livestock, rivers, dams or groundwater running low, and cities growing outwards over farmland.",
     "card": [
       "Food supply is how much food can be grown and delivered. Several pressures may reduce it in future.",
       [
@@ -6843,6 +7004,7 @@ MADE_BANKS.geo = {
   },
   "geo-bush-foods-changed-biomes": {
     "title": "Bush foods and changed biomes",
+    "summary": "How clearing and grazing made some bush foods of First Nations Australians much less common, including the yam daisy (myrrnong), and how some are now farmed.",
     "card": [
       "Bush foods are native plants and animals that First Nations Australians have eaten for thousands of years. They grew in biomes that people understood and cared for.",
       "Clearing land and grazing livestock changed those biomes. Some bush foods became much less common as a result.",
@@ -6876,6 +7038,7 @@ MADE_BANKS.geo = {
   },
   "geo-improving-food-security": {
     "title": "Improving food security",
+    "summary": "How less food waste, crop rotation and plant cover, trade in surplus food, and new crops that cope with drought or salty soil can help people get enough food.",
     "card": [
       [
         "Cutting waste",
@@ -6921,6 +7084,7 @@ MADE_BANKS.geo = {
   },
   "geo-transport-access": {
     "title": "Transport and access",
+    "summary": "How roads, flights and public transport affect access to jobs and services, the effects of poor access, and how a new road can change a quiet town.",
     "card": [
       "Access is how easily people can reach jobs, services and other places. Roads, flights and public transport all shape it.",
       "Good transport shortens the time and cost of a trip. A place with frequent trains or buses is easier to reach than one with no regular service.",
@@ -6954,6 +7118,7 @@ MADE_BANKS.geo = {
   },
   "geo-supply-chains": {
     "title": "Supply chains",
+    "summary": "The steps in a supply chain, followed through a cotton T-shirt from farm to shop, and how a problem at one step can affect later ones.",
     "card": [
       "A supply chain is every step a product takes from raw material to the buyer. Each step is done by a person or business, often in a different place.",
       "Take a cotton T-shirt. Cotton is grown on a farm, spun into thread, woven or knitted into cloth, sewn into a shirt, shipped to a country, and sold in a shop.",
@@ -6987,6 +7152,7 @@ MADE_BANKS.geo = {
   },
   "geo-digital-divide": {
     "title": "The digital divide",
+    "summary": "How internet access differs between and within countries, what can cause the gap, and how it may affect study, work and services.",
     "card": [
       "The digital divide is the gap between people who have good internet access and people who have little or none. Access means a connection that is available, fast enough to use and affordable.",
       [
@@ -7026,6 +7192,7 @@ MADE_BANKS.geo = {
   },
   "geo-services-across-borders": {
     "title": "Services across borders",
+    "summary": "How internet and phone links let businesses provide services from far away, such as call centres in India and the Philippines, and reasons a business may choose a distant country.",
     "card": [
       "A service is work done for a customer, such as answering a question, fixing a bill or giving advice. It is not a physical product.",
       "Fast internet and phone links let a business provide a service from far away. The worker and the customer can be in different countries.",
@@ -7059,6 +7226,7 @@ MADE_BANKS.geo = {
   },
   "geo-growth-tourism": {
     "title": "Growth of tourism",
+    "summary": "Reasons tourism has grown: larger planes and airline competition lowering fares, rising incomes that leave more families money for holidays, and comparing prices, booking and reading reviews online.",
     "card": [
       "Tourism is travel away from home for leisure, visiting people or other purposes. It is now one of the largest industries in the world.",
       [
@@ -7101,6 +7269,7 @@ MADE_BANKS.geo = {
   },
   "geo-impacts-tourism": {
     "title": "Impacts of tourism",
+    "summary": "How visitor spending and jobs in hotels, tours and restaurants can help a place, and how tourists can crowd towns, harm plants and wildlife, and change local customs.",
     "card": [
       "Tourism can bring benefits to a place. It creates jobs in hotels, tours and restaurants, and visitors spend money in the local economy.",
       [
@@ -7138,6 +7307,7 @@ MADE_BANKS.geo = {
   },
   "geo-managing-tourism-at-uluru": {
     "title": "Managing tourism at Uluru-Kata Tjuta",
+    "summary": "How Anangu Traditional Owners and Parks Australia jointly manage Uluru-Kata Tjuta National Park, why the Uluru climb closed in 2019, and what visitors can do there.",
     "card": [
       "Uluru-Kata Tjuta National Park is jointly managed by Anangu Traditional Owners and Parks Australia. A board with an Anangu majority makes the main decisions.",
       "Uluru is sacred to Anangu, and the climb route has deep cultural meaning. For many years Anangu asked visitors not to climb.",
@@ -7171,6 +7341,7 @@ MADE_BANKS.geo = {
   },
   "geo-trade-links-places": {
     "title": "Trade links places",
+    "summary": "What goods, services, exports and imports are, and how trade connects places at every scale, from a local shop to other countries.",
     "card": [
       "Trade is buying and selling goods and services. Goods are things you can touch, such as wheat or phones. Services are work done for others, such as banking or tourism.",
       "Each trade links two places: the place where something is made or provided and the place where it is bought. Products and money move between them, and sometimes people do too.",
@@ -7204,6 +7375,7 @@ MADE_BANKS.geo = {
   },
   "geo-changing-trade-links": {
     "title": "Changing trade links",
+    "summary": "How Australia's trade shifted from mostly Britain after 1788 to mostly Asia today, and some reasons for the change.",
     "card": [
       "Trade links between places are not fixed. They grow, shrink or shift to new partners over time.",
       "After British settlement in 1788, Australia's trade was mostly with Britain. Wool, wheat and other farm goods went there by ship.",
@@ -7237,6 +7409,7 @@ MADE_BANKS.geo = {
   },
   "geo-production-affects-places": {
     "title": "How production affects places",
+    "summary": "How mining, farming, forestry and factories can bring work and income, release waste into air, water and soil, and need cleared land, which can destroy habitat and expose soil.",
     "card": [
       "Production is making goods from natural resources. Mining, farming, forestry and factories all do this, and each one changes the place where it happens.",
       [
@@ -7279,6 +7452,7 @@ MADE_BANKS.geo = {
   },
   "geo-e-waste-product-s": {
     "title": "E-waste and a product's life",
+    "summary": "The stages in a phone's life from mining to disposal, and how e-waste sent to poorer countries can harm workers, soil and water.",
     "card": [
       "A product has a life with stages. For a phone, metals are mined, the phone is made in a factory, sold to a buyer, used, and then thrown away.",
       "E-waste is electronic goods that are thrown away, such as old phones, laptops and TVs. It often contains metals and chemicals that can harm people and land.",
@@ -7312,6 +7486,7 @@ MADE_BANKS.geo = {
   },
   "geo-managing-waste-sustainably": {
     "title": "Managing waste sustainably",
+    "summary": "How reducing, reusing and recycling differ, with an example of each, and how product stewardship laws make businesses take back old products.",
     "card": [
       ["Reduce", "use less in the first place, so less waste is made. Buying only what you need is one example."],
       [

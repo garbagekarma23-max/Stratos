@@ -4,6 +4,7 @@
 MADE_BANKS.eng = {
   "eng-imagery": {
     "title": "Imagery",
+    "summary": "How imagery appeals to the five senses, how specific details make a scene more vivid than general words do, and how the details chosen can shape a reader's feelings.",
     "card": [
       "Imagery is language that appeals to the senses. It helps a reader see, hear, smell, taste or feel a scene.",
       "A writer picks specific details instead of general words. \"Burnt toast and wet dog\" is more vivid than \"a bad smell\".",
@@ -37,6 +38,7 @@ MADE_BANKS.eng = {
   },
   "eng-metaphor-simile": {
     "title": "Metaphor and simile",
+    "summary": "How a simile differs from a metaphor, how both carry ideas from one thing to another, and what makes a metaphor extended.",
     "card": [
       ["Simile", "a comparison that uses like or as. Example: \"The crowd moved like a slow river.\""],
       ["Metaphor", "says one thing is another. Example: \"The crowd was a slow river.\" It does not use like or as."],
@@ -68,6 +70,7 @@ MADE_BANKS.eng = {
   },
   "eng-personification-symbolism": {
     "title": "Personification and symbolism",
+    "summary": "What personification and symbols are, how personification can affect a reader's feelings about a scene, and how repetition adds to a symbol's meaning.",
     "card": [
       [
         "Personification",
@@ -113,6 +116,7 @@ MADE_BANKS.eng = {
   },
   "eng-sound-devices": {
     "title": "Sound devices",
+    "summary": "What alliteration, assonance and onomatopoeia are, and how sharp sounds, soft sounds and long vowels can change the pace and mood of a line.",
     "card": [
       [
         "Alliteration",
@@ -155,6 +159,7 @@ MADE_BANKS.eng = {
   },
   "eng-tone-mood": {
     "title": "Tone and mood",
+    "summary": "How tone differs from mood, how word choice shows a writer's tone, and how to name a tone precisely, such as mocking or sorrowful, instead of using a vague word.",
     "card": [
       [
         "Tone",
@@ -189,6 +194,7 @@ MADE_BANKS.eng = {
   },
   "eng-sentence-structure-syntax": {
     "title": "Sentence structure and syntax",
+    "summary": "How short sentences, long layered sentences, fragments, lists and inverted word order can build tension or momentum, suggest overload or draw attention to an idea.",
     "card": [
       [
         "Short sentences",
@@ -234,6 +240,7 @@ MADE_BANKS.eng = {
   },
   "eng-purpose-audience-context": {
     "title": "Purpose, audience and context",
+    "summary": "What purpose, audience and context mean, and how each can affect a writer's choices, such as slang for teenagers or technical terms for experts.",
     "card": [
       [
         "Purpose",
@@ -276,6 +283,7 @@ MADE_BANKS.eng = {
   },
   "eng-imaginative-persuasive-informative-texts": {
     "title": "Imaginative, persuasive and informative texts",
+    "summary": "What imaginative, persuasive and informative texts each aim to do, and how to find the main purpose of a text that blends them.",
     "card": [
       [
         "Imaginative",
@@ -318,6 +326,7 @@ MADE_BANKS.eng = {
   },
   "eng-discursive-writing": {
     "title": "Discursive writing",
+    "summary": "The features of discursive writing, such as personal reflection, weighing up different views and an open ending, and how its aim differs from that of persuasive writing.",
     "card": [
       "A discursive text explores an idea from several angles. Its aim is to think about the idea, not to win an argument.",
       "It is reflective and often personal. The writer may draw on their own memories, doubts and observations as they think.",
@@ -351,6 +360,7 @@ MADE_BANKS.eng = {
   },
   "eng-register-diction": {
     "title": "Register and diction",
+    "summary": "What register and diction are, which features often suggest formal or informal language, and how both signal the writer's relationship with the reader.",
     "card": [
       [
         "Register",
@@ -390,6 +400,7 @@ MADE_BANKS.eng = {
   },
   "eng-point-view-voice": {
     "title": "Point of view and voice",
+    "summary": "How first, second and third person each place the reader in relation to the story, and how diction, rhythm and attitude build the voice a reader hears.",
     "card": [
       [
         "First person",
@@ -430,6 +441,7 @@ MADE_BANKS.eng = {
   },
   "eng-learning-from-mentor-text": {
     "title": "Learning from a mentor text",
+    "summary": "How to read a short published piece as a writer, choose one technique to study and borrow it for your own writing, and how this differs from plagiarism.",
     "card": [
       "A mentor text is a short published piece that you read closely to learn how the writer worked. You read it as a writer, not only as a reader.",
       "Choose one technique to study, such as the opening move, the structure or a recurring image. Ask what the writer did and why it works.",
@@ -463,6 +475,7 @@ MADE_BANKS.eng = {
   },
   "eng-showing-through-detail": {
     "title": "Showing through detail",
+    "summary": "How telling differs from showing, what makes a detail specific and concrete, how showing often makes a feeling seem stronger, and how to spot a detail that is still telling.",
     "card": [
       "Telling names a feeling directly: \"Sam was nervous.\" Showing gives details and lets the reader work out the feeling for themselves.",
       "Good details are specific and concrete. They can be seen, heard, touched or done, such as a clenched jaw, a dry mouth or a pen tapping on a desk.",
@@ -496,6 +509,7 @@ MADE_BANKS.eng = {
   },
   "eng-openings-endings": {
     "title": "Openings and endings",
+    "summary": "What an opening sets up for the reader, and three ways to end a piece: resolve the problem, circle back to the start or leave a deliberate question.",
     "card": [
       "An opening hooks the reader. It also sets up the voice (how the narrator sounds) and tells the reader what kind of piece to expect.",
       ["Resolve", "the ending settles the main problem or question, so the reader feels the story is complete."],
@@ -530,6 +544,7 @@ MADE_BANKS.eng = {
   },
   "eng-drafting-editing": {
     "title": "Drafting and editing",
+    "summary": "How drafting, revising and editing differ, what a writer changes at each stage, and how to spot words that add nothing.",
     "card": [
       ["Drafting", "getting your ideas down in full, without stopping to fix them. A first draft can be rough."],
       [
@@ -564,6 +579,7 @@ MADE_BANKS.eng = {
   },
   "eng-narrative-structure": {
     "title": "Narrative structure",
+    "summary": "The usual shape of a story from orientation to resolution, and how flashbacks, frame stories and open endings bend it.",
     "card": [
       "Many stories follow a shape. The orientation introduces the characters, setting and situation. The complication then disturbs that situation and sets up a problem.",
       "Tension rises as the problem grows harder. The climax is the turning point, where the tension peaks and the problem is faced. The resolution shows how things settle afterwards.",
@@ -597,6 +613,7 @@ MADE_BANKS.eng = {
   },
   "eng-characterisation": {
     "title": "Characterisation",
+    "summary": "How writers build characters through direct description and through speech, actions, thoughts and others' reactions, and how dynamic and static characters differ.",
     "card": [
       "Characterisation is how a writer builds a character for the reader. A writer can use direct description, which tells us outright what a character is like.",
       "A writer can also show a character indirectly: through what they say, what they do and what they think. Other characters' reactions to them also reveal who they are.",
@@ -636,6 +653,7 @@ MADE_BANKS.eng = {
   },
   "eng-setting-atmosphere": {
     "title": "Setting and atmosphere",
+    "summary": "What setting and atmosphere are, how a setting can mirror a character's state, and how a harsh place can sometimes act almost like a character.",
     "card": [
       "Setting is the time and place of a story. It includes the era, the location and the conditions, such as the weather or the season.",
       "Atmosphere is the mood a reader feels from the setting. A dark, silent house can feel tense. A sunlit beach can feel calm.",
@@ -669,6 +687,7 @@ MADE_BANKS.eng = {
   },
   "eng-narrators-reliability": {
     "title": "Narrators and reliability",
+    "summary": "How first-person and third-person narrators differ, what all-knowing and limited narration mean, and clues that a narrator is unreliable.",
     "card": [
       [
         "First person",
@@ -711,6 +730,7 @@ MADE_BANKS.eng = {
   },
   "eng-archetypes-story-patterns": {
     "title": "Archetypes and story patterns",
+    "summary": "What an archetype is, with the hero's journey, the trickster and the fall from grace as examples, and how writers can meet or overturn expectations.",
     "card": [
       "An archetype is a character type or plot pattern that recurs in stories across many cultures, so readers know what to expect from it. Writers can meet it to give readers what they expect, or overturn it to surprise them.",
       ["Hero's journey", "a plot pattern in which a hero leaves home, faces trials, and returns changed."],
@@ -745,6 +765,7 @@ MADE_BANKS.eng = {
   },
   "eng-narratives-across-cultures-time": {
     "title": "Narratives across cultures and time",
+    "summary": "How societies have used oral, written and screen narratives to pass on knowledge, values and identity, and what a narrative can show about its culture.",
     "card": [
       "Every society tells stories. People have used them to pass on knowledge, values and identity, long before writing and in every culture since.",
       [
@@ -784,6 +805,7 @@ MADE_BANKS.eng = {
   },
   "eng-narratives-many-forms": {
     "title": "Narratives in many forms",
+    "summary": "How forms such as film, graphic novels, podcasts and prose each use different tools, and why the same story can feel different in another form.",
     "card": [
       "A story can be told in many forms: prose, poetry, film, graphic novels, podcasts, games and social media posts.",
       "Each form has its own tools. Film uses camera angles, music and editing. A graphic novel uses panels, images and speech bubbles.",
@@ -812,6 +834,7 @@ MADE_BANKS.eng = {
   },
   "eng-narratives-shape-values": {
     "title": "How narratives shape values",
+    "summary": "How stories often show values through reward and punishment, how tone can invite readers to admire or judge, and how repeated patterns can help shape what seems normal or right.",
     "card": [
       "A value is a belief about what is good, right or worth admiring. Stories often show values through what happens to characters.",
       [
@@ -854,6 +877,7 @@ MADE_BANKS.eng = {
   },
   "eng-retelling-reimagining-stories": {
     "title": "Retelling and reimagining stories",
+    "summary": "What a retelling may change in an older story, and reasons for writing one, such as questioning its values, reaching a new audience or giving a silent character a voice.",
     "card": [
       "A retelling takes an older story and tells it again in a new way. The writer may change the setting, the time, the form or who tells it.",
       "Some writers retell a story to question its values, such as who is treated as the hero. Others update it, moving it to a new time or place so a new audience can connect with it.",
@@ -887,6 +911,7 @@ MADE_BANKS.eng = {
   },
   "eng-counter-narratives": {
     "title": "Counter-narratives",
+    "summary": "What a dominant narrative is, whose views it usually favours, and how a counter-narrative may question it by making a villain or background extra the narrator.",
     "card": [
       "A dominant narrative is the version of events a culture tells most often and treats as the normal one. It usually favours the views of those with the most power.",
       "A counter-narrative tells the story from a perspective the dominant story left out or silenced. It can come from a character, group or community whose experience was ignored.",
@@ -920,6 +945,7 @@ MADE_BANKS.eng = {
   },
   "eng-comparing-two-narratives": {
     "title": "Comparing two narratives",
+    "summary": "How to compare the forms, contexts and values of two stories, and what form, context and values each mean.",
     "card": [
       "Comparing means putting two stories side by side. You look at how their forms, contexts and values are alike and different.",
       [
@@ -956,6 +982,7 @@ MADE_BANKS.eng = {
   },
   "eng-analysing-narrative-technique": {
     "title": "Analysing a narrative technique",
+    "summary": "Four steps for analysing a narrative technique: name it, give an example, explain its effect on the reader and link it to an idea in the text.",
     "card": [
       [
         "Name",
@@ -998,6 +1025,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-your-own-narrative": {
     "title": "Writing your own narrative",
+    "summary": "How to start a story from one clear idea, choose between first-person and close third-person narration, order the events, and use a returning image whose meaning can shift.",
     "card": [
       "Start with a clear idea you want the story to carry, such as the cost of silence or the pull of home. Every choice should serve that idea.",
       [
@@ -1040,6 +1068,7 @@ MADE_BANKS.eng = {
   },
   "eng-form-genre-conventions": {
     "title": "Form and genre conventions",
+    "summary": "How form differs from genre, some conventions of gothic and dystopian stories, and what following or breaking a convention can do for readers.",
     "card": [
       [
         "Form",
@@ -1080,6 +1109,7 @@ MADE_BANKS.eng = {
   },
   "eng-context-composition": {
     "title": "Context of composition",
+    "summary": "What context of composition means, and how its historical, social and personal sides, such as war, ideas about class or the writer's upbringing, help explain a text's concerns.",
     "card": [
       "Context of composition is the set of circumstances in which a text was written. Knowing it helps explain a text's concerns, but a text is more than a record of its time.",
       ["Historical", "the events and period of the time, such as a war or an economic depression."],
@@ -1108,6 +1138,7 @@ MADE_BANKS.eng = {
   },
   "eng-context-reception": {
     "title": "Context of reception",
+    "summary": "What context of reception means, how readers' values, beliefs and experiences shape what they notice, and why interpretations shift without a new one having to cancel an older one.",
     "card": [
       "Context of reception is the time and place in which a text is read. It is about the readers, not the writer.",
       "Readers bring their own values, beliefs and experiences to a text. These shape what they notice and what they think it means.",
@@ -1141,6 +1172,7 @@ MADE_BANKS.eng = {
   },
   "eng-structure-across-whole-text": {
     "title": "Structure across a whole text",
+    "summary": "What the structure of a whole text is, and how the order of its parts can build tension, set up contrast and shape the final effect.",
     "card": [
       "Structure is how a whole text is ordered. Writers arrange it in parts such as chapters, acts, scenes or stanzas.",
       "The order is a choice. A writer decides what comes first, what is held back and what comes last.",
@@ -1174,6 +1206,7 @@ MADE_BANKS.eng = {
   },
   "eng-motifs-recurring-images": {
     "title": "Motifs and recurring images",
+    "summary": "What turns an image, phrase or idea into a motif, and how to trace its appearances and changes to explain what it suggests.",
     "card": [
       "A motif is an image, phrase or idea that returns many times in a text. One mention is just a detail. Repeating it makes it a motif.",
       "Each time a motif returns, it can carry a little more meaning. A reader traces it by noting where it appears and how it changes.",
@@ -1207,6 +1240,7 @@ MADE_BANKS.eng = {
   },
   "eng-readings-interpretations": {
     "title": "Readings and interpretations",
+    "summary": "How an interpretation differs from a personal opinion, when two different readings can both be valid, and what makes a reading weak.",
     "card": [
       "An interpretation is an argued view of what a text means. It is more than a personal opinion, because it has reasons behind it.",
       "A text can support more than one valid reading. Two readers can reach different views and both be sound.",
@@ -1240,6 +1274,7 @@ MADE_BANKS.eng = {
   },
   "eng-supporting-reading-with-evidence": {
     "title": "Supporting a reading with evidence",
+    "summary": "How to choose a precise quotation or reference, weave it into your sentence and analyse a word, technique or detail in it to support your reading.",
     "card": [
       "Evidence is a short, precise quotation or reference taken from the text. Choose the few words that matter, not a whole passage.",
       "Weave the quotation into your own sentence, so your argument stays in charge.",
@@ -1273,6 +1308,7 @@ MADE_BANKS.eng = {
   },
   "eng-some-texts-endure": {
     "title": "Why some texts endure",
+    "summary": "Why age or fame alone does not explain lasting texts, and what many offer, from questions about love or loss to skilful language and new layers on a second visit.",
     "card": [
       "Some texts are still studied generations after they were written. Age or fame alone does not explain this, as many old texts are forgotten.",
       "Many explore lasting human questions, such as love, power, loss or identity, which matter in every era.",
@@ -1306,6 +1342,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-thesis": {
     "title": "Writing a thesis",
+    "summary": "What a thesis is, what makes it arguable, how an idea about a text differs from a topic, and how a thesis differs from retelling the plot.",
     "card": [
       "A thesis is your answer to the essay question, in one or two sentences. The rest of the essay sets out to prove it.",
       "A thesis must be arguable. This means a reader could disagree with it, so you have to give reasons to persuade them.",
@@ -1339,6 +1376,7 @@ MADE_BANKS.eng = {
   },
   "eng-topic-sentences": {
     "title": "Topic sentences",
+    "summary": "What a topic sentence does at the start of a body paragraph, how it links to the thesis and question, and how a claim differs from naming a topic.",
     "card": [
       "A topic sentence is the first sentence of a body paragraph. It tells the reader what the paragraph will prove.",
       "It states one step of the argument, so each paragraph has one main point. A paragraph that tries to prove two points becomes hard to follow.",
@@ -1372,6 +1410,7 @@ MADE_BANKS.eng = {
   },
   "eng-embedding-evidence": {
     "title": "Embedding evidence",
+    "summary": "How to fit a short quotation into your own sentence so it keeps the grammar, and how this differs from one dropped in alone.",
     "card": [
       "Embedding means fitting a short quotation from the text into your own sentence, so the quotation and your words read as one flow.",
       [
@@ -1411,6 +1450,7 @@ MADE_BANKS.eng = {
   },
   "eng-technique-example-effect": {
     "title": "Technique, example and effect",
+    "summary": "How to write about a technique by naming it, giving a short example and explaining its effect, using verbs such as suggests, creates or emphasises.",
     "card": [
       ["Technique", "Name the technique the writer uses, such as metaphor, repetition or a short sentence."],
       [
@@ -1450,6 +1490,7 @@ MADE_BANKS.eng = {
   },
   "eng-conclusions": {
     "title": "Conclusions",
+    "summary": "What the conclusion of an analytical essay does with the thesis and the main steps of the argument, and where a new quotation or point belongs instead.",
     "card": [
       "A conclusion is the last paragraph of an analytical essay. It closes the argument by returning to the thesis.",
       "It restates the thesis in fresh words. It does not copy the thesis word for word.",
@@ -1483,6 +1524,7 @@ MADE_BANKS.eng = {
   },
   "eng-individual-collective-experience": {
     "title": "Individual and collective experience",
+    "summary": "How texts show experiences such as grief or ambition in one person and war or migration in a group, how many show both, and how to tell them apart.",
     "card": [
       [
         "Individual experience",
@@ -1522,6 +1564,7 @@ MADE_BANKS.eng = {
   },
   "eng-paradox-contradiction-people": {
     "title": "Paradox and contradiction in people",
+    "summary": "How writers show gaps between what characters say and do, or between two wants, and why such characters feel more true to life and invite readers to question quick judgements.",
     "card": [
       "People are not always consistent. They may act against values they state out loud, or want two things that cannot both be had.",
       [
@@ -1558,6 +1601,7 @@ MADE_BANKS.eng = {
   },
   "eng-anomalies-behaviour": {
     "title": "Anomalies in behaviour",
+    "summary": "What an anomaly in a character's behaviour is, and how to write about one by naming the pattern first, then showing what the break reveals about motivation.",
     "card": [
       "An anomaly is behaviour that breaks a pattern or surprises us. A character has acted one way for most of a text, then does something quite different.",
       "An example: a harsh landlord who has never shown mercy quietly pays a struggling tenant's rent. The reader does not expect it.",
@@ -1591,6 +1635,7 @@ MADE_BANKS.eng = {
   },
   "eng-emotions-motivations": {
     "title": "Emotions and motivations",
+    "summary": "How writers show a character's motivation through what they do, say, think or avoid, and how to explain the emotion that often drives it.",
     "card": [
       "A motivation is the reason a character acts. It is often driven by an emotion such as fear, love, guilt, pride or hope.",
       "Writers rarely state a motivation outright. They make it visible through what a character does, says, thinks or avoids.",
@@ -1624,6 +1669,7 @@ MADE_BANKS.eng = {
   },
   "eng-texts-build-empathy": {
     "title": "How texts build empathy",
+    "summary": "What empathy is, and how first-person or close narration, small specific details and one character's point of view can build it in a reader.",
     "card": [
       "Empathy is understanding and sharing what another person feels. A text can build it by placing the reader inside a life they have not lived.",
       [
@@ -1666,6 +1712,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-that-conveys-experience": {
     "title": "Language that conveys experience",
+    "summary": "How writers use word choice, imagery and rhythm to convey inner experiences such as anxiety or joy, which are hard to state directly.",
     "card": [
       "An inner experience, such as anxiety or joy, is hard to state directly. Writers use the way they write to let the reader feel it.",
       [
@@ -1708,6 +1755,7 @@ MADE_BANKS.eng = {
   },
   "eng-shaping-reader-s-response": {
     "title": "Shaping a reader's response",
+    "summary": "How holding back or revealing facts can create suspense or unease, and how point of view can bring a reader to feel sympathy for a character.",
     "card": [
       "Writers choose what the reader knows and when they find it out. Holding back a fact can build suspense. Revealing it early can create unease.",
       [
@@ -1747,6 +1795,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-about-experience-text": {
     "title": "Writing about experience and the text",
+    "summary": "How to write about human experience: stay tied to the question's idea, back named techniques with short examples, explain their effect and say what the text suggests about people.",
     "card": [
       "A strong response starts from the question's idea of human experience, such as isolation or belonging. Each paragraph stays tied to that idea.",
       "It names specific techniques in the text, such as imagery, a shift in tone or a repeated word. It backs each one with a short example from the text.",
@@ -1780,6 +1829,7 @@ MADE_BANKS.eng = {
   },
   "eng-answering-unseen-text-question": {
     "title": "Answering an unseen text question",
+    "summary": "Steps for a short-answer question on a text you have not studied: underline what the question names, choose brief quotations, name the technique and explain its effect.",
     "card": [
       "An unseen text is an extract you have not studied before. Short-answer questions usually ask how a technique shows an experience, such as loneliness or hope.",
       [
@@ -1822,6 +1872,7 @@ MADE_BANKS.eng = {
   },
   "eng-intertextuality": {
     "title": "Intertextuality",
+    "summary": "What intertextuality is, the forms a link can take, such as a retold story or borrowed form, and how earlier and later texts can change how each is read.",
     "card": [
       "No text is made from nothing. Writers draw on stories, characters, forms and ideas that came before them.",
       "Intertextuality is the relationship between texts that comes from this sharing. The link may be a retold story, a familiar character, a borrowed form or a repeated idea.",
@@ -1855,6 +1906,7 @@ MADE_BANKS.eng = {
   },
   "eng-allusion": {
     "title": "Allusion",
+    "summary": "What an allusion is, the forms it often takes, such as a name, phrase or image, and why its effect depends on the reader recognising the source.",
     "card": [
       "An allusion is a brief reference to another text, person or event. The writer expects the reader to recognise it, so it is not explained.",
       "Allusions often use a name, a phrase or an image. Calling a tough task a Herculean labour points to the myth of Hercules and his impossible tasks.",
@@ -1888,6 +1940,7 @@ MADE_BANKS.eng = {
   },
   "eng-appropriation-transformation": {
     "title": "Appropriation and transformation",
+    "summary": "How a later writer reshapes an earlier text by altering its setting, form or point of view, and how comparing the two can show different values in their contexts.",
     "card": [
       [
         "Appropriation",
@@ -1927,6 +1980,7 @@ MADE_BANKS.eng = {
   },
   "eng-context-values-paired-texts": {
     "title": "Context and values in paired texts",
+    "summary": "What context and values mean, and how to compare two texts that share a story by linking each one's choices to the values of its own time.",
     "card": [
       [
         "Context",
@@ -1966,6 +2020,7 @@ MADE_BANKS.eng = {
   },
   "eng-changing-form-medium": {
     "title": "Changing form and medium",
+    "summary": "The difference between form and medium, the tools of film, plays and novels, and what is shown differently, cut or added when a story moves to a new form.",
     "card": [
       "Form is the kind of text, such as a play, novel, poem or film. Medium is the channel that carries it, such as a stage, a page or a screen.",
       "Each form has its own tools. A film can use close-ups, music and editing. A play relies on live actors, dialogue, staging and lighting. A novel can take the reader inside a character's thoughts.",
@@ -1999,6 +2054,7 @@ MADE_BANKS.eng = {
   },
   "eng-comparative-thesis": {
     "title": "A comparative thesis",
+    "summary": "What makes a thesis comparative, why a separate claim about each text is not enough, and how saying the way a later text responds makes it stronger.",
     "card": [
       "A thesis is the main argument of an essay. In a comparative essay, it must be about both texts together.",
       "A comparative thesis makes one claim about how the texts relate. For example, a later text may challenge, reshape or extend the values of an earlier one.",
@@ -2032,6 +2088,7 @@ MADE_BANKS.eng = {
   },
   "eng-integrated-paragraphs": {
     "title": "Integrated paragraphs",
+    "summary": "How integrated structure differs from block structure in a comparative essay, and how to build a paragraph from a topic sentence with evidence and analysis from each text.",
     "card": [
       "An integrated essay discusses both texts in every body paragraph. Each paragraph is built around one shared idea, such as how both texts treat isolation.",
       [
@@ -2071,6 +2128,7 @@ MADE_BANKS.eng = {
   },
   "eng-linking-language-comparison": {
     "title": "Linking language in comparison",
+    "summary": "Words and phrases that signal similarity or difference between two texts, and why the sentence after them must explain the connection with evidence from both.",
     "card": [
       "Linking language shows a reader how two texts relate. It signals the direction of the comparison from one sentence to the next.",
       [
@@ -2110,6 +2168,7 @@ MADE_BANKS.eng = {
   },
   "eng-conversation-reveals": {
     "title": "What the conversation reveals",
+    "summary": "How to end a comparative essay with a new understanding drawn from both texts, tied to the module's focus, instead of repeating points or calling the texts similar and different.",
     "card": [
       "A comparative essay does more than list likenesses and differences. The ending should explain what reading the two texts together shows.",
       "This is a new understanding. It is an idea about a value, an experience or a concern that neither text shows fully on its own.",
@@ -2143,6 +2202,7 @@ MADE_BANKS.eng = {
   },
   "eng-style-across-whole-text": {
     "title": "Style across a whole text",
+    "summary": "What a writer's style can include, such as sentence rhythm, imagery, tone and irony, and how repeated techniques give evidence of it across a whole text.",
     "card": [
       "A writer's style is the pattern of choices that runs through a whole text. It is not one clever line. It is what the writer keeps doing.",
       "Style is about how a text is written, not what happens in it or what it is about. It can include sentence rhythm, imagery, tone, word choice and irony, such as short, blunt sentences in every chapter or recurring images of water.",
@@ -2176,6 +2236,7 @@ MADE_BANKS.eng = {
   },
   "eng-ambiguity-multiple-meanings": {
     "title": "Ambiguity and multiple meanings",
+    "summary": "Where ambiguity can sit in a text, such as an ending, a symbol or a character's motives, and how to show more than one reasonable meaning and what it adds.",
     "card": [
       "A text is ambiguous when it supports more than one reasonable meaning. A writer may do this on purpose, so that the reader has to weigh the possibilities.",
       "Ambiguity can sit in an ending that does not say what happens, in a symbol that points to several ideas, or in a character whose motives are unclear.",
@@ -2209,6 +2270,7 @@ MADE_BANKS.eng = {
   },
   "eng-critical-lenses": {
     "title": "Critical lenses",
+    "summary": "The questions that feminist, postcolonial, Marxist and psychoanalytic readings ask of a text, from gender, power and colonial rule to class and the mind.",
     "card": [
       "A critical lens is a way of reading a text that asks a particular kind of question. The same text can be read through different lenses, and each one brings different things into view.",
       [
@@ -2243,6 +2305,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-critics-well": {
     "title": "Using critics well",
+    "summary": "What a critic is, how quoting one can support or sharpen your argument, how to check their view against the text, and why their words cannot replace your analysis.",
     "card": [
       "A critic is a scholar or reviewer who has written an interpretation of a text. Quoting or referring to a critic can support your argument or sharpen it.",
       "Your own reading of the text must lead. The thesis and the main analysis are yours, and the critic's view comes in to serve them.",
@@ -2276,6 +2339,7 @@ MADE_BANKS.eng = {
   },
   "eng-personal-informed-reading": {
     "title": "A personal and informed reading",
+    "summary": "What makes a reading of a text personal and informed: close evidence, awareness of context and other readings, and your own judgement, including how judgement differs from analysis.",
     "card": [
       "A personal and informed reading is your own argument about a text. It rests on solid grounds. It is not a guess, and it is not a summary of what others have said.",
       [
@@ -2318,6 +2382,7 @@ MADE_BANKS.eng = {
   },
   "eng-sophisticated-thesis": {
     "title": "A sophisticated thesis",
+    "summary": "How a sophisticated thesis differs from an obvious one, and how words such as although, yet and while often help it show tension, change or complexity.",
     "card": [
       "A thesis is the main claim of an essay. It answers the question and sets the direction for every paragraph that follows.",
       [
@@ -2357,6 +2422,7 @@ MADE_BANKS.eng = {
   },
   "eng-developing-argument-across-paragraphs": {
     "title": "Developing an argument across paragraphs",
+    "summary": "The difference between a paragraph that repeats a point and one that builds on it, ordering points from simpler to more complex, and link sentences that show the growth.",
     "card": [
       "An essay argues one main idea, the thesis. Each body paragraph should add a new step to that argument, so the essay builds rather than repeats.",
       [
@@ -2396,6 +2462,7 @@ MADE_BANKS.eng = {
   },
   "eng-analysing-extract": {
     "title": "Analysing an extract",
+    "summary": "How to analyse an extract: say what its word choices, techniques and images suggest, link those details to patterns in the whole text, and stay tied to the question.",
     "card": [
       "An extract is a short passage from the text you have studied. The question wants you to use its details as evidence, not to retell it.",
       "Start with the details in front of you: word choices, techniques, images, and the speaker or setting. Say what each one suggests about a character, idea or value.",
@@ -2429,6 +2496,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-under-exam-conditions": {
     "title": "Writing under exam conditions",
+    "summary": "How to manage time and focus in an exam essay, from what to jot down when planning to leaving minutes for a conclusion, and why depth usually beats coverage.",
     "card": [
       "Spend the first few minutes planning. Jot down your thesis, the order of your points and the evidence for each one before you write the first sentence.",
       "Keep one clear thesis in view. Each paragraph should link back to it, so the essay stays on the question and does not drift.",
@@ -2462,6 +2530,7 @@ MADE_BANKS.eng = {
   },
   "eng-choosing-form-audience": {
     "title": "Choosing form and audience",
+    "summary": "How a writer's audience and purpose shape tone, language and form, and what a speech, an opinion piece, a short story and a personal essay each do.",
     "card": [
       "Start with two questions. Who is this writing for, and what should it do to them? The answers come before any decision about form.",
       [
@@ -2501,6 +2570,7 @@ MADE_BANKS.eng = {
   },
   "eng-finding-voice": {
     "title": "Finding a voice",
+    "summary": "How word choice, sentence rhythm and attitude create the sense of a particular person speaking, and how consistent choices make writing memorable and the speaker more likely to be trusted.",
     "card": [
       "Voice is the sense of a particular person speaking in a piece of writing. It comes from choices a writer makes again and again, not from one striking line.",
       ["Diction", "the words chosen. Slang, formal terms or plain words each suggest a different speaker."],
@@ -2535,6 +2605,7 @@ MADE_BANKS.eng = {
   },
   "eng-crafting-images": {
     "title": "Crafting images",
+    "summary": "What separates a fresh image from a familiar one, how exact details do more than vague words, and how a central image gathers meaning each time it returns.",
     "card": [
       "An image is language that helps a reader see, hear, touch, taste or smell something. It might be a simile, a metaphor or a plain detail.",
       [
@@ -2574,6 +2645,7 @@ MADE_BANKS.eng = {
   },
   "eng-structure-pace": {
     "title": "Structure and pace",
+    "summary": "How short or long paragraphs, scene breaks and detail given second by second let a writer speed up a text, slow it down, skip time or stretch a tense moment.",
     "card": [
       "Pace is how fast or slow a text feels to read. A writer controls it through structure: how the text is built and ordered.",
       [
@@ -2616,6 +2688,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-dialogue": {
     "title": "Writing dialogue",
+    "summary": "How good dialogue shows character and moves the story forward, what subtext is and how readers work it out, and why dialogue that states every feeling outright sounds flat.",
     "card": [
       "Good dialogue does two jobs at once. It shows what a character is like, and it moves the story forward.",
       "People rarely say exactly what they mean. A character may dodge, change the subject or say something small while feeling something large.",
@@ -2649,6 +2722,7 @@ MADE_BANKS.eng = {
   },
   "eng-persuasive-writing-craft": {
     "title": "Persuasive writing craft",
+    "summary": "How a persuasive piece uses a clear position, a fair voice, evidence, and appeals to reason and feeling, and the risk of too many rhetorical questions or repetition.",
     "card": [
       "A persuasive piece takes a clear position early and holds to it. A fair, confident voice helps the reader trust the writer.",
       "Evidence, such as facts, examples and expert views, supports the position. Without it, the piece is only opinion.",
@@ -2682,6 +2756,7 @@ MADE_BANKS.eng = {
   },
   "eng-discursive-writing-craft": {
     "title": "Discursive writing craft",
+    "summary": "How a discursive piece explores an idea, often mixing anecdote with reflection, lets the writer change their mind, and can end without a firm conclusion.",
     "card": [
       "A discursive piece explores an idea instead of arguing for one fixed position. The writer follows a line of thought and lets the reader watch it develop.",
       "It often mixes anecdote with reflection. An anecdote is a short story from life. Reflection steps back and asks what that story suggests about the wider idea.",
@@ -2715,6 +2790,7 @@ MADE_BANKS.eng = {
   },
   "eng-reflection-statements": {
     "title": "Reflection statements",
+    "summary": "What a reflection statement should discuss, including a writer's craft choices, their purpose and their effects on a reader, and why describing hard work or enjoyment does not count.",
     "card": [
       "A reflection statement is a short piece in which a writer explains the choices they made in their own writing. It says what they did and why.",
       "It links those choices to a purpose, an audience or a studied text. For example, a writer might say they used short sentences to build tension, as the author of a text they studied did.",
@@ -2748,6 +2824,7 @@ MADE_BANKS.eng = {
   },
   "eng-revising-impact": {
     "title": "Revising for impact",
+    "summary": "Four ways to revise a draft: cut repetition, sharpen verbs, vary sentence length, and check that each part serves the purpose of the piece.",
     "card": [
       [
         "Cut repetition",
@@ -2793,6 +2870,7 @@ MADE_BANKS.eng = {
   },
   "eng-persuasion-spoken-texts": {
     "title": "Persuasion in spoken texts",
+    "summary": "How a speaker's intonation, stress, volume, pace and pauses can change the effect of the same words in a speech, podcast or video.",
     "card": [
       "In a speech, podcast or video, a speaker persuades with the voice as well as the words. The same sentence can sound different, and so have a different effect, depending on how it is said.",
       [
@@ -2835,6 +2913,7 @@ MADE_BANKS.eng = {
   },
   "eng-context-argument": {
     "title": "Context and argument",
+    "summary": "What the context of an argument includes, how the audience affects its tone, language and evidence, and why it may be accepted in one setting but rejected in another.",
     "card": [
       "Context is the when, where and for whom of an argument. It includes the time, the place, the occasion and the audience.",
       "A writer or speaker shapes the argument to fit its context. The same issue can be argued in very different ways for different audiences.",
@@ -2868,6 +2947,7 @@ MADE_BANKS.eng = {
   },
   "eng-logic-reasoning-flaws": {
     "title": "Evaluating arguments",
+    "summary": "Questions to ask about an argument, how to spot a hasty generalisation or a personal attack, and what finding a flaw does and does not prove.",
     "card": [
       "Listen or read closely, then ask questions about the argument. Does the evidence really support the claim? Is anything left out?",
       [
@@ -2907,6 +2987,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-your-own-point": {
     "title": "Presenting your own point of view",
+    "summary": "How to plan your own point of view for an audience: choosing a main point, arguments and techniques that suit them, then using pace, pauses and emphasis.",
     "card": [
       "Start by planning. Decide your main point, who your audience is, and what you want them to think or do.",
       "Choose arguments that suit the audience. Pick reasons and examples that they care about and can follow, not just the ones you like best.",
@@ -2940,6 +3021,7 @@ MADE_BANKS.eng = {
   },
   "eng-generating-ideas": {
     "title": "Generating ideas",
+    "summary": "Four ways to find ideas for writing: brainstorming, freewriting, continuing a borrowed first line and starting from an image.",
     "card": [
       [
         "Brainstorming",
@@ -2975,6 +3057,7 @@ MADE_BANKS.eng = {
   },
   "eng-text-types-forms": {
     "title": "Text types and forms",
+    "summary": "What a form and its conventions are, and the features readers expect in two examples, a speech and a feature article.",
     "card": [
       "A form is a kind of text, such as a short story, speech, poem or feature article. Each form has conventions, which are features readers expect to find.",
       [
@@ -3009,6 +3092,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-modes": {
     "title": "Language modes",
+    "summary": "How writing for the page, for speaking aloud and for the screen differs, because readers can reread, listeners hear each word once and people on screens often scan.",
     "card": [
       [
         "Page",
@@ -3054,6 +3138,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-choices-effect": {
     "title": "Language choices for effect",
+    "summary": "How words carry feelings, imagery helps a reader picture or sense something, short and long sentences can change the pace or mood, and tone shows the writer's attitude.",
     "card": [
       [
         "Word choice",
@@ -3099,6 +3184,7 @@ MADE_BANKS.eng = {
   },
   "eng-drafting-refining": {
     "title": "Drafting and refining",
+    "summary": "What a first draft and feedback are, how revising structure and order differs from polishing word choice and spelling, and the reasons a writer can give for each change.",
     "card": [
       "A draft is a first version of a piece. It gets ideas onto the page and does not need to be perfect. Feedback is comments from a teacher or peer on how well it works for its purpose and audience.",
       ["Revise", "change bigger things, such as the structure, the order of ideas, or what to add or cut."],
@@ -3132,6 +3218,7 @@ MADE_BANKS.eng = {
   },
   "eng-analysing-text-built": {
     "title": "Analysing how a text is built",
+    "summary": "How an analytical response differs from a retelling, and how to write about the effect of a writer's choices in language, structure and form.",
     "card": [
       "An analytical response explains how a text creates meaning. It does not only retell what happens.",
       ["Language", "the words and techniques a writer picks, such as a metaphor, a harsh verb or a calm tone."],
@@ -3171,6 +3258,7 @@ MADE_BANKS.eng = {
   },
   "eng-values-text": {
     "title": "Values in a text",
+    "summary": "What a value is, how a character's values can differ from the values a text supports, and how to find both.",
     "card": [
       "A value is something a person or group believes is important, such as loyalty, justice, honesty or freedom.",
       [
@@ -3205,6 +3293,7 @@ MADE_BANKS.eng = {
   },
   "eng-context-text": {
     "title": "Context and a text",
+    "summary": "How historical context, social and cultural values, and a reader's own context can each affect the way a text is written or read.",
     "card": [
       "Context is the world a text comes from or is read in. It includes the time and place it was written, and the social and cultural values of that time.",
       [
@@ -3244,6 +3333,7 @@ MADE_BANKS.eng = {
   },
   "eng-building-analytical-paragraph": {
     "title": "Building an analytical paragraph",
+    "summary": "What the topic sentence, evidence, analysis and link each do in an analytical paragraph about a text.",
     "card": [
       [
         "Topic sentence",
@@ -3281,6 +3371,7 @@ MADE_BANKS.eng = {
   },
   "eng-issues-media": {
     "title": "Issues in the media",
+    "summary": "What makes a topic an issue and not a fact, where issues are debated, and why to name the issue before reading a writer's view.",
     "card": [
       "An issue is a topic that people disagree about. Reasonable people can hold different views on it.",
       "Issues are debated in many places: news reports, opinion pieces, speeches, podcasts and social media posts.",
@@ -3314,6 +3405,7 @@ MADE_BANKS.eng = {
   },
   "eng-contention": {
     "title": "Contention",
+    "summary": "What a contention is, how it differs from a topic or a fact, and where in a piece it is often stated.",
     "card": [
       "The contention is the main point a writer argues. It is the position they want readers to accept.",
       "It answers the issue. If the issue is whether zoos should close, the contention might be that zoos should close within ten years.",
@@ -3347,6 +3439,7 @@ MADE_BANKS.eng = {
   },
   "eng-arguments-evidence": {
     "title": "Arguments and evidence",
+    "summary": "How an argument differs from the evidence behind it, and three kinds of evidence: statistics, expert views and examples.",
     "card": [
       "An argument is a reason a writer gives to support their contention. A writer usually gives several arguments, each with its own point.",
       "Evidence is what a writer uses to back up an argument. It shows readers that the reason is not just an opinion.",
@@ -3378,6 +3471,7 @@ MADE_BANKS.eng = {
   },
   "eng-sequence-structure-argument": {
     "title": "Sequence and structure of an argument",
+    "summary": "What the opening, body and ending of a persuasive piece often do, and why a writer may place a strong argument first or last.",
     "card": [
       "A persuasive piece is built in a planned order. The order of the parts shapes how a reader meets the ideas and what they take away.",
       [
@@ -3420,6 +3514,7 @@ MADE_BANKS.eng = {
   },
   "eng-persuasive-techniques": {
     "title": "Persuasive techniques",
+    "summary": "How four persuasive techniques work on readers: appeals to feelings or fairness, inclusive language, rhetorical questions and attacks on opponents.",
     "card": [
       [
         "Appeal",
@@ -3460,6 +3555,7 @@ MADE_BANKS.eng = {
   },
   "eng-tone-effect": {
     "title": "Tone and its effect",
+    "summary": "How outraged, measured and sarcastic tones each sound, and the different ways each can affect readers, including putting some of them off.",
     "card": [
       "Tone is the attitude a writer shows toward the issue and the reader. It comes through word choice, sentence length and the way the writer addresses opponents.",
       [
@@ -3502,6 +3598,7 @@ MADE_BANKS.eng = {
   },
   "eng-visuals-persuasive-texts": {
     "title": "Visuals in persuasive texts",
+    "summary": "How cartoons, photos and graphics such as charts each work beside a written argument to push readers toward the writer's view.",
     "card": [
       "Writers often pair words with a visual, such as a cartoon, a photo or a graphic. The visual is chosen to push readers toward the writer's view.",
       [
@@ -3544,6 +3641,7 @@ MADE_BANKS.eng = {
   },
   "eng-analytical-text-response": {
     "title": "The analytical text response",
+    "summary": "What an analytical text response is, and how its contention, body paragraphs and evidence work together to answer the topic without retelling the story.",
     "card": [
       "An analytical text response is an essay that answers a topic about a set text. It argues a point of view. It does not retell the story.",
       [
@@ -3586,6 +3684,7 @@ MADE_BANKS.eng = {
   },
   "eng-reading-essay-topic": {
     "title": "Reading an essay topic",
+    "summary": "How to break an essay topic into its terms, its assumption and its instruction word, and what each one asks your essay to do.",
     "card": [
       "Before you plan, break the topic into its terms, its assumption and its instruction word. A statement topic also makes a main claim, which your essay tests.",
       [
@@ -3628,6 +3727,7 @@ MADE_BANKS.eng = {
   },
   "eng-kinds-essay-topics": {
     "title": "Kinds of essay topics",
+    "summary": "Four kinds of essay topic, on theme, character, a quotation or construction, and what to focus on when answering each.",
     "card": [
       [
         "Theme topic",
@@ -3668,6 +3768,7 @@ MADE_BANKS.eng = {
   },
   "eng-dynamics-text": {
     "title": "The dynamics of a text",
+    "summary": "What the dynamics of a text are, and how motives, relationships, setting, plot twists and point of view can create tension, reveal values and affect a reader's trust.",
     "card": [
       "The dynamics of a text are the parts that move the story and shape its meaning. They include motives, relationships, setting, plot and point of view.",
       [
@@ -3710,6 +3811,7 @@ MADE_BANKS.eng = {
   },
   "eng-views-values-author": {
     "title": "Views and values of the author",
+    "summary": "How historical context and a writer's choices, such as who is admired or punished, hint at a text's values, and how to write about an author's views carefully.",
     "card": [
       "A text is written at a certain time and in a certain place. Its historical context is that setting, including the events, laws and attitudes of the period.",
       "Values are beliefs about what matters, such as fairness, loyalty or tradition. A text can reflect the values of its society, or it can question them.",
@@ -3743,6 +3845,7 @@ MADE_BANKS.eng = {
   },
   "eng-form-shapes-meaning": {
     "title": "How form shapes meaning",
+    "summary": "The tools that plays, films, novels, memoirs and poetry collections each use to make meaning, and how to write about them in an essay.",
     "card": [
       "Form is the kind of text a writer chooses, such as a novel, play, film, poetry collection or memoir. Each form has its own tools for making meaning.",
       [
@@ -3782,6 +3885,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-metalanguage": {
     "title": "Using metalanguage",
+    "summary": "What metalanguage is, why exact terms help an analysis, and the meaning of three of them: motif, juxtaposition and characterisation.",
     "card": [
       "Metalanguage is the set of terms used to talk about how a text is made. Naming the exact term, then its effect, shows which choice the writer made.",
       [
@@ -3819,6 +3923,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-introduction-2": {
     "title": "Writing an introduction",
+    "summary": "What the introduction to a text response includes, from naming the text to previewing the main points, and what to leave for the body paragraphs.",
     "card": [
       "An introduction opens a text response. It names the text and its writer, so the reader knows what is being discussed.",
       "It then answers the topic with a contention. A contention is the one clear argument the whole essay will defend. It should respond to the words of the topic, not just repeat them.",
@@ -3852,6 +3957,7 @@ MADE_BANKS.eng = {
   },
   "eng-frameworks-ideas": {
     "title": "Frameworks of ideas",
+    "summary": "What a framework of ideas is in the VCE English area Creating texts, and how two students can write very different texts from the same one.",
     "card": [
       "In VCE English, the Creating texts area asks you to write your own texts. Your writing is built around one framework of ideas.",
       "A framework of ideas is a broad area to explore, such as country, protest, personal journeys or play. It gives your writing a focus, but it does not tell you what to say.",
@@ -3885,6 +3991,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-about-country": {
     "title": "Writing about country",
+    "summary": "What the framework of writing about country covers, how specific details make a bond with a place feel real, and what Country means for many First Nations peoples.",
     "card": [
       "Writing about country is a framework of ideas about place and belonging. It looks at the bonds between people and the places they know.",
       "A place can be a farm, a suburb, a coastline or a childhood street. It can be real or remembered, and it can be loved, lost or left behind.",
@@ -3918,6 +4025,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-about-protest": {
     "title": "Writing about protest",
+    "summary": "What the protest framework explores: causes such as a wrong, a fear or a belief, loud and quiet forms, and the cost or effect of speaking out.",
     "card": [
       "Protest is a framework of ideas. A writer explores why people speak out, resist or refuse, and the forms protest takes.",
       [
@@ -3957,6 +4065,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-about-personal-journeys": {
     "title": "Writing about personal journeys",
+    "summary": "What the personal journeys framework explores, how a journey can be literal or inner, and what a writer needs to show a change in a person.",
     "card": [
       "Personal journeys is a framework of ideas for creating texts. It explores change, growth and identity, and the paths people travel.",
       "A journey can be literal, such as moving to a new country or walking a long trail. It can also be inner, such as learning to trust someone or letting go of a goal.",
@@ -3990,6 +4099,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-about-play": {
     "title": "Writing about play",
+    "summary": "What the play framework covers, and how the way someone plays can show their fears, loyalties, need to win or wish to belong.",
     "card": [
       "Play is one framework of ideas for creating texts. It covers games, imagination, sport and fun, and asks what play shows about people.",
       "A writer can set a piece in a playground, on a sports field or at a board game table. Play can also be quiet, such as a child inventing a story with toys.",
@@ -4023,6 +4133,7 @@ MADE_BANKS.eng = {
   },
   "eng-rebuttal-respectful-disagreement": {
     "title": "Rebuttal and respectful disagreement",
+    "summary": "How a strong rebuttal deals with the best version of an opposing argument, how ignoring or twisting it looks unfair, and how a personal attack can lose the audience's trust.",
     "card": [
       "A rebuttal answers an opposing argument directly. The writer states the other side's point, then explains why it is weak, incomplete or outweighed.",
       "A strong rebuttal deals with the best version of the other side's case. Ignoring the opposing view, or twisting it into something weaker, makes the writer look unfair.",
@@ -4056,6 +4167,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-point-view-unit": {
     "title": "The spoken point of view",
+    "summary": "How to structure a spoken point of view, why speakers use signposts and repetition, and how to suit techniques to the audience and occasion.",
     "card": [
       "A spoken point of view is your own reasoned view on an issue, presented aloud to an audience. It needs a clear position and strong reasons, not just opinion.",
       "Structure helps listeners follow. Open with a clear contention, give your main arguments in order, and end by restating your view.",
@@ -4089,6 +4201,7 @@ MADE_BANKS.eng = {
   },
   "eng-making-personal-response": {
     "title": "Making a personal response",
+    "summary": "How to link something in a text to your own experience, feelings and views, and why a personal story or a plot retelling alone falls short.",
     "card": [
       "A personal response links a text to your own experience, feelings and views. It says what the text made you think or feel, and why.",
       "It stays grounded in the text. Point to something the text shows, such as an event, a character's choice or a detail of the setting.",
@@ -4122,6 +4235,7 @@ MADE_BANKS.eng = {
   },
   "eng-reading-inference": {
     "title": "Reading for inference",
+    "summary": "What an inference is, the kinds of clues that support one, such as word choice, detail and what is left out, and how it differs from a guess.",
     "card": [
       "An inference is something a text suggests but does not state. The reader works it out from clues and adds it to what the text says.",
       "Clues can be word choice, detail and what is left out. A character who \"slams\" a door shows more anger than one who \"closes\" it.",
@@ -4155,6 +4269,7 @@ MADE_BANKS.eng = {
   },
   "eng-ideas-themes": {
     "title": "Ideas, concerns and tensions",
+    "summary": "How an idea, a concern and a tension differ in a text, and questions about characters and values that help you find them.",
     "card": [
       [
         "Idea",
@@ -4197,6 +4312,7 @@ MADE_BANKS.eng = {
   },
   "eng-world-text": {
     "title": "The world of a text",
+    "summary": "How writers build the world of a text through setting and values, and how readers can understand its rules even when they differ from their own.",
     "card": [
       "Every text builds its own world. It is made from the places, people, time and values that the writer chooses to show.",
       "Setting is the place and time. A story set in a fishing town in the 1950s has different limits and chances from one set in a city today.",
@@ -4230,6 +4346,7 @@ MADE_BANKS.eng = {
   },
   "eng-characters-their-choices": {
     "title": "Characters and their choices",
+    "summary": "Four ways writers often show character: actions, speech, thoughts and others' reactions, and why a choice made at a cost is a strong clue.",
     "card": [
       "Writers often show what a character is like rather than simply state it. They do this through four things: what the character does, says and thinks, and how others react to them.",
       "Actions and speech show a character from the outside. Thoughts take us inside, and can show a gap between what a character says and what they truly feel.",
@@ -4263,6 +4380,7 @@ MADE_BANKS.eng = {
   },
   "eng-point-view-narration": {
     "title": "Point of view and narration",
+    "summary": "How first-person and third-person narrators differ, and how the choice affects what readers know, how close they feel to a character and how far they trust the telling.",
     "card": [
       [
         "First person",
@@ -4302,6 +4420,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-about-text": {
     "title": "Writing about a text",
+    "summary": "What claim, evidence and explanation each do in a paragraph about a text, and what goes wrong when one is missing.",
     "card": [
       [
         "Claim",
@@ -4344,6 +4463,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-with-clear-purpose": {
     "title": "Writing with a clear purpose",
+    "summary": "How writing to express, reflect, explain or argue differs in aim, and the kind of language that suits each.",
     "card": [
       "Every piece of writing has a main aim. Writers often aim to express, reflect, explain or argue, and they shape their language to serve that aim.",
       ["Express", "to show a feeling, a voice or an experience, often with vivid, sensory language."],
@@ -4380,6 +4500,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-modes-unit-3": {
     "title": "Language modes in Unit 3",
+    "summary": "What a mode is, and how writers can use layout and longer sentences for readers, repetition and short sentences for listeners, and images, movement and sound for viewers.",
     "card": [
       "A mode is the way a piece reaches its audience: it is read, heard or watched. The mode shapes how the writer builds the piece.",
       [
@@ -4422,6 +4543,7 @@ MADE_BANKS.eng = {
   },
   "eng-standard-non-standard-language": {
     "title": "Standard and non-standard language",
+    "summary": "How standard and non-standard language differ, and what slang, dialect or deliberately broken rules can add to a piece of writing.",
     "card": [
       [
         "Standard",
@@ -4461,6 +4583,7 @@ MADE_BANKS.eng = {
   },
   "eng-comparing-ideas-across-text": {
     "title": "Comparing ideas across a text",
+    "summary": "How to trace a single idea through a whole text, and the difference between an idea that develops, one that shifts and one that is contrasted.",
     "card": [
       "A strong text response follows one idea from the start of a text to the end. It shows how the idea changes, rather than staying inside one scene or just listing moments.",
       [
@@ -4500,6 +4623,7 @@ MADE_BANKS.eng = {
   },
   "eng-embedding-evidence-2": {
     "title": "Embedding evidence",
+    "summary": "How to fit a short quotation smoothly into your own sentence, what to avoid when quoting, and how to analyse its language afterwards.",
     "card": [
       "Embedding means building a short quotation into your own sentence, so your sentence still reads smoothly. Keep the writer's exact words in quotation marks, and quote only the few words you need.",
       ["Example", "The narrator calls the harbour \"a grey mouth\", which makes the water seem hungry."],
@@ -4533,6 +4657,7 @@ MADE_BANKS.eng = {
   },
   "eng-discussing-different-readings": {
     "title": "Discussing different readings",
+    "summary": "How to present an alternative reading of a moment fairly, argue for the more convincing one with a reason from the text, and avoid simply listing readings.",
     "card": [
       "A moment in a text can often be read in more than one way. Writers may leave room for different responses.",
       "Show you see this with phrases such as \"on one reading\" or \"alternatively\". Then explain the other reading fairly.",
@@ -4566,6 +4691,7 @@ MADE_BANKS.eng = {
   },
   "eng-identifying-contention-tone": {
     "title": "Identifying the contention and tone",
+    "summary": "How to work out a writer's contention, audience, tone and context, and the clues in a piece that point to its audience and tone.",
     "card": [
       [
         "Contention",
@@ -4611,6 +4737,7 @@ MADE_BANKS.eng = {
   },
   "eng-analysing-language-persuasive-effect": {
     "title": "Analysing language for persuasive effect",
+    "summary": "What a persuasive technique is, how to fit a short quote into your own sentence, and how to explain the technique's effect, using a metaphor about a new road.",
     "card": [
       "A persuasive technique is a choice of language meant to influence the reader, such as emotive words, a statistic or a rhetorical question.",
       "Good analysis names the technique and quotes a few of the writer's words. Keep the quote short and fit it into your own sentence.",
@@ -4644,6 +4771,7 @@ MADE_BANKS.eng = {
   },
   "eng-arguments-are-structured": {
     "title": "How arguments are structured",
+    "summary": "How a common argument pattern works, moving from anecdote to evidence to a call to action, and what each part does for the reader at that point.",
     "card": [
       "Writers order the parts of an argument on purpose, so each part builds on the last. One common pattern is anecdote, then evidence, then a call to action, but structures vary. Some pieces open with a statistic or a rebuttal instead.",
       [
@@ -4686,6 +4814,7 @@ MADE_BANKS.eng = {
   },
   "eng-analysing-visual-material": {
     "title": "Analysing visual material",
+    "summary": "Three things a visual can do beside a written argument, repeat its point, make it stronger or clearer, or bring in something new, and how to analyse each.",
     "card": [
       "A visual is an image, photo, cartoon or graph that appears with a written argument. Analyse it like the words: name what the viewer notices, then explain how it positions them.",
       [
@@ -4728,6 +4857,7 @@ MADE_BANKS.eng = {
   },
   "eng-argument-audio-video": {
     "title": "Argument in audio and video",
+    "summary": "How a speaker's pace, pitch, volume and pauses, the music and images, and the order and length of shots can position the audience of an audio or video text.",
     "card": [
       "Audio and video texts persuade with more than words. Voice, sound, images and editing all work with the script to position the audience.",
       [
@@ -4770,6 +4900,7 @@ MADE_BANKS.eng = {
   },
   "eng-context-writer-s-identity": {
     "title": "Context and the writer's identity",
+    "summary": "How the place a piece appears and the writer's role can affect an audience's trust, and how to include both in an analysis.",
     "card": [
       "Context is where and when a piece appears, and who it is meant for. A newspaper opinion page, a school assembly and a social media post can each shape how the same words are heard.",
       "The writer's identity is who they are and what they do, such as a doctor, a politician or a teenager. It can affect how far an audience trusts or accepts what they say.",
@@ -4803,6 +4934,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-argument-analysis": {
     "title": "Writing the argument analysis",
+    "summary": "What to put in the introduction and body paragraphs of an argument analysis, and how to write about persuasion and not your own opinion.",
     "card": [
       "An argument analysis is about how a text persuades, not whether you agree with it. Write about the writer's choices and their effect on the audience.",
       [
@@ -4845,6 +4977,7 @@ MADE_BANKS.eng = {
   },
   "eng-inclusive-exclusive-language": {
     "title": "Inclusive and exclusive language",
+    "summary": "How pronouns such as we, us and our can draw readers in, and how jargon, labels and stereotypes can shut some people out, even without the writer meaning to.",
     "card": [
       [
         "Inclusive language",
@@ -4884,6 +5017,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-that-empowers-or": {
     "title": "Language that empowers or disempowers",
+    "summary": "How language can present a group as capable people who act, or as helpless, a problem or objects, and the social effects these choices can have.",
     "card": [
       "The way a group is named and described shapes how readers see it. Word choice can give a group respect and a voice, or take them away.",
       [
@@ -4923,6 +5057,7 @@ MADE_BANKS.eng = {
   },
   "eng-evaluation-reveals-values": {
     "title": "Evaluation reveals values",
+    "summary": "How writers judge things openly in plain words or hint at a judgement through word choice, and what praise or mockery can suggest about their values.",
     "card": [
       "Evaluation is when a writer judges something as good or bad, important or trivial, right or wrong. Writers do it all the time, often without saying so.",
       ["Open judgement", "the writer states the opinion in plain words, such as 'This is a wonderful park'."],
@@ -4959,6 +5094,7 @@ MADE_BANKS.eng = {
   },
   "eng-modality": {
     "title": "Modality",
+    "summary": "What modality is, examples of high, middle and low modal words, and how writers use them to push readers hard or leave room for other views.",
     "card": [
       "Modality is the strength of a writer's certainty, or of the force of a demand. Modal words show it.",
       [
@@ -4998,6 +5134,7 @@ MADE_BANKS.eng = {
   },
   "eng-judging-well-structure-works": {
     "title": "Judging how well a structure works",
+    "summary": "How to judge a text's structure against its purpose, using evidence, and what a strong order of claim, evidence and opposing view might look like in an argument.",
     "card": [
       "A text has a purpose, such as to persuade, inform or entertain. Its structure is the order of its parts. Its language features are the word choices and techniques it uses.",
       "To judge a structure, first name the purpose. Then ask whether the order of the parts and the language help the text achieve it.",
@@ -5031,6 +5168,7 @@ MADE_BANKS.eng = {
   },
   "eng-varying-paragraph-structure": {
     "title": "Varying paragraph structure",
+    "summary": "What long and short paragraphs can each do, the risk of too many long ones in a row, and how linking words and repeated main ideas hold a text together.",
     "card": [
       "A paragraph is built around one idea. Writers can vary its length and shape rather than making every paragraph the same.",
       [
@@ -5070,6 +5208,7 @@ MADE_BANKS.eng = {
   },
   "eng-integrating-words-images": {
     "title": "Integrating words and images",
+    "summary": "How an image can make words clearer or add something they do not say, and how placing it near the related paragraph with a caption helps readers link the two.",
     "card": [
       "In many texts, words and images are placed together on purpose. Reports, websites and picture books all do this.",
       [
@@ -5109,6 +5248,7 @@ MADE_BANKS.eng = {
   },
   "eng-film-techniques-representation": {
     "title": "Film techniques and representation",
+    "summary": "How lighting and colour, framing and editing can make a character or place seem threatening, safe, powerful, weak, tense or calm.",
     "card": [
       "Representation is how a film presents a person, group or place to the audience. Filmmakers choose techniques to shape what we think and feel about them.",
       [
@@ -5151,6 +5291,7 @@ MADE_BANKS.eng = {
   },
   "eng-diegetic-non-diegetic-sound": {
     "title": "Diegetic and non-diegetic sound",
+    "summary": "The difference between diegetic sound, from the world of the story, and non-diegetic sound, added for the audience, and how both kinds can shape mood.",
     "card": [
       [
         "Diegetic sound",
@@ -5190,6 +5331,7 @@ MADE_BANKS.eng = {
   },
   "eng-sentence-structures-effect": {
     "title": "Sentence structures for effect",
+    "summary": "What periodic sentences and parallel structure are, the suspense, balance or rhythm they create, and when a very short sentence draws attention to a point.",
     "card": [
       "Writers shape sentences to create an effect on the reader. The length and pattern of a sentence are choices.",
       [
@@ -5232,6 +5374,7 @@ MADE_BANKS.eng = {
   },
   "eng-syntax-style": {
     "title": "Syntax and style",
+    "summary": "What syntax is, which places in a sentence tend to stand out, how moving a phrase to the front shifts emphasis, and how repeated word order habits help shape style.",
     "card": [
       "Syntax is the order of words in a sentence. The same ideas can be ordered in different ways.",
       "Words at the start or end of a sentence tend to stand out. Moving a word or phrase to the front shifts the emphasis onto it.",
@@ -5265,6 +5408,7 @@ MADE_BANKS.eng = {
   },
   "eng-precise-academic-vocabulary": {
     "title": "Precise academic vocabulary",
+    "summary": "Three technical terms to use in place of vague words when writing about texts: juxtaposition, characterisation and imagery.",
     "card": [
       "Academic writing about texts uses exact technical words. A vague word such as thing, good or stuff tells the reader very little.",
       ["Juxtaposition", "placing two different or opposite things side by side so the contrast stands out."],
@@ -5293,6 +5437,7 @@ MADE_BANKS.eng = {
   },
   "eng-experimenting-with-punctuation": {
     "title": "Experimenting with punctuation",
+    "summary": "How authors can make a voice feel like thought, rushed or hesitant by dropping speech marks, using few commas or full stops, or adding dashes, dots and sudden stops.",
     "card": [
       "Authors sometimes leave out or bend punctuation on purpose. This is a choice, not a mistake, and it changes how the text reads.",
       [
@@ -5332,6 +5477,7 @@ MADE_BANKS.eng = {
   },
   "eng-context-shapes-representation": {
     "title": "How context shapes representation",
+    "summary": "What context and representation mean, how an author's time, place and culture can affect who is shown or left out, and questions for evaluating a representation.",
     "card": [
       "Context is the time, place and culture a text comes from. Representation is the way a text shows individuals, groups and places.",
       "An author writes from within a context. Its beliefs, events and values can shape who is shown, how they are shown and what is left out.",
@@ -5365,6 +5511,7 @@ MADE_BANKS.eng = {
   },
   "eng-first-nations-australian-voices": {
     "title": "First Nations Australian voices and context",
+    "summary": "What Country means, how First Nations authors can give a view from inside a culture, and how context helps readers see why an author chose certain events, images or language.",
     "card": [
       "First Nations Australian authors write from the experience of Aboriginal and Torres Strait Islander peoples. Their works are read with the context in mind: the histories, cultures and communities the author speaks from.",
       "Connection to Country is a central idea in many First Nations works. Country means the land, waters and sky, and the ties of kin, culture and responsibility to them. It is more than a setting.",
@@ -5398,6 +5545,7 @@ MADE_BANKS.eng = {
   },
   "eng-extending-interpretations": {
     "title": "Extending interpretations",
+    "summary": "What an interpretation is, what to look for when testing another person's reading, what makes a reading weak, and how to add new evidence or a new angle.",
     "card": [
       "An interpretation is a reader's explanation of what a text means. A text can support more than one interpretation, as long as each one can be backed by the text.",
       "A strong reader tests another person's reading against the text. They look for words, images or events that support it, and for any that do not fit.",
@@ -5431,6 +5579,7 @@ MADE_BANKS.eng = {
   },
   "eng-social-moral-ethical-positions": {
     "title": "Social, moral and ethical positions",
+    "summary": "How to find a literary text's position on what is right, fair or just, what to ask when evaluating it, and how evaluating differs from agreeing or disagreeing.",
     "card": [
       "A literary text often takes a position on what is right, fair or just. The position may be stated outright, or it may be shown through events and characters.",
       "Readers can find a position by asking what the text treats as admirable or shameful, and who it asks the audience to sympathise with.",
@@ -5464,6 +5613,7 @@ MADE_BANKS.eng = {
   },
   "eng-aesthetic-qualities-audience-response": {
     "title": "Aesthetic qualities and audience response",
+    "summary": "What aesthetic qualities such as sound, rhythm and imagery are, how sentence length and the place a text is met can change its feel, and how to write about response.",
     "card": [
       "Aesthetic qualities are the beauty or power of a text's language, structure and images. They include sound, rhythm, striking pictures in words and the order in which a text is built.",
       "These qualities shape how a reader or viewer feels. Short, sharp sentences can make a scene feel tense. Soft, flowing lines can make it feel calm.",
@@ -5497,6 +5647,7 @@ MADE_BANKS.eng = {
   },
   "eng-intertextual-connections-interpretation": {
     "title": "Intertextual connections and interpretation",
+    "summary": "What an intertextual connection is, what a reader can ask after spotting one, and how structure and devices such as a repeated symbol also shape a reading.",
     "card": [
       "An intertextual connection is a link between one text and another. It might be a reference, a borrowed plot, a similar character or a retold story.",
       "Spotting a link gives the reader a second text to compare with. The reader can then ask what the new text keeps, changes or challenges.",
@@ -5530,6 +5681,7 @@ MADE_BANKS.eng = {
   },
   "eng-evaluating-aesthetic-qualities": {
     "title": "Evaluating aesthetic qualities",
+    "summary": "What aesthetic qualities such as imagery, sound, rhythm and word choice are, and what a good evaluation does beyond naming a feature, using a poem about a storm.",
     "card": [
       "Aesthetic qualities are the features of a text that make it striking, beautiful or moving, such as imagery, sound, rhythm and word choice.",
       "To evaluate them, a reader does more than name a feature. They judge how strongly it affects a reader.",
@@ -5563,6 +5715,7 @@ MADE_BANKS.eng = {
   },
   "eng-voice-as-literary-device": {
     "title": "Voice as a literary device",
+    "summary": "What voice is, how slang, formal or plain words suggest different speakers, how clipped and winding sentences feel different, and how a wry or tender attitude can affect readers.",
     "card": [
       "Voice is the personality that comes through a text's narration or speaker. It is built from choices a writer makes across a text, not from one striking line.",
       ["Diction", "the words chosen. Slang, formal terms or plain words each suggest a different speaker."],
@@ -5597,6 +5750,7 @@ MADE_BANKS.eng = {
   },
   "eng-voice-across-poetry-novels": {
     "title": "Voice across poetry, novels and film",
+    "summary": "How voice often comes through rhythm, line breaks and sound in poetry and through narration in novels, and how voice-over can create it in film.",
     "card": [
       "Each form of text gives a writer different tools for building voice. To study voice, look at the tools that form has.",
       [
@@ -5634,6 +5788,7 @@ MADE_BANKS.eng = {
   },
   "eng-representation-non-fiction-media": {
     "title": "Representation in non-fiction and media",
+    "summary": "How non-fiction and media texts present a version of events through selection and framing, and how these can reflect the text's context and purpose.",
     "card": [
       "A non-fiction or media text does not show an event exactly as it was. It represents it, which means it presents a version of people and events.",
       [
@@ -5673,6 +5828,7 @@ MADE_BANKS.eng = {
   },
   "eng-structure-features-spoken-texts": {
     "title": "Structure and features of spoken texts",
+    "summary": "The usual stages of a speech, from its opening to its final message, and what anecdotes, pauses and repetition can do for listeners.",
     "card": [
       "A speech is built in stages so a listener can follow it by ear. It usually opens to win attention, builds its case in the middle, and ends with a clear final message.",
       [
@@ -5715,6 +5871,7 @@ MADE_BANKS.eng = {
   },
   "eng-implicit-explicit-values": {
     "title": "Implicit and explicit values",
+    "summary": "What values and attitudes are, the difference between stating them outright and implying them, and questions that help a reader spot them in a text.",
     "card": [
       "Values are beliefs about what matters or what is right. Attitudes are the feelings a writer or speaker shows towards a topic or person.",
       ["Explicit", "stated outright. For example, 'Public libraries are essential to every town.'"],
@@ -5751,6 +5908,7 @@ MADE_BANKS.eng = {
   },
   "eng-organising-ideas-purpose": {
     "title": "Organising ideas for a purpose",
+    "summary": "How authors order and link their ideas to suit a purpose, such as answering an objection before the reader raises it, and how readers judge whether the order works.",
     "card": [
       "Authors choose the order of their ideas to suit their purpose. The same ideas in a different order can have a different effect on a reader.",
       "One common plan is to answer an objection before the reader raises it. The author states the opposing view, then replies to it, so the reader has fewer reasons to disagree.",
@@ -5784,6 +5942,7 @@ MADE_BANKS.eng = {
   },
   "eng-interpreting-abstract-ideas": {
     "title": "Interpreting abstract ideas",
+    "summary": "Three strategies for making sense of ideas such as freedom, loss or justice in a text: questioning the author's choices, connecting to other knowledge and inferring from clues.",
     "card": [
       "An abstract idea, such as freedom, loss or justice, cannot be seen or touched. A text often shows it through images, events and characters, so readers combine the strategies below to make sense of it.",
       ["Questioning", "asking what the text means by an idea and why the author chose a particular image or event."],
@@ -5823,6 +5982,7 @@ MADE_BANKS.eng = {
   },
   "eng-comparative-analytical-writing": {
     "title": "Comparative analytical writing",
+    "summary": "How to build a comparative essay point by point, using linking words such as whereas and similarly, with evidence and analysis for both texts in the paragraph.",
     "card": [
       "A comparative essay discusses two texts together. It shows how each text handles the same idea, and where they are alike or different.",
       [
@@ -5862,6 +6022,7 @@ MADE_BANKS.eng = {
   },
   "eng-ethos-pathos-logos": {
     "title": "Ethos, pathos and logos",
+    "summary": "Three kinds of persuasive appeal: ethos, which rests on credibility, pathos, which rests on emotion, and logos, which rests on logic, with ways a speaker can make each one.",
     "card": [
       "Persuaders use three kinds of appeal. Each one tries to win the audience in a different way.",
       [
@@ -5904,6 +6065,7 @@ MADE_BANKS.eng = {
   },
   "eng-rhetorical-devices": {
     "title": "Rhetorical devices",
+    "summary": "What anaphora, the rule of three and antithesis are, what they do for a speaker's words, and how to write about a device in a speech.",
     "card": [
       [
         "Anaphora",
@@ -5946,6 +6108,7 @@ MADE_BANKS.eng = {
   },
   "eng-spelling-patterns-from-other": {
     "title": "Spelling patterns from other languages",
+    "summary": "How words borrowed from French and Greek often keep their original spelling patterns, such as -et, -que and ch said as k, and how knowing this helps you spell.",
     "card": [
       "English has borrowed words from many languages. Borrowed words often keep the spelling patterns of the language they came from.",
       [
@@ -5985,6 +6148,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-identity-ac": {
     "title": "Language and identity",
+    "summary": "What slang, local sayings and idioms are, how word choices can hint at who we are, and how sharing a group's words can help people feel they belong.",
     "card": [
       "The words we choose show who we are. They can hint at where we live, how old we are and which groups we belong to. Sharing a group's words can help people feel they belong.",
       [
@@ -6027,6 +6191,7 @@ MADE_BANKS.eng = {
   },
   "eng-evaluative-language": {
     "title": "Evaluative language",
+    "summary": "What evaluative language is, examples of positive and negative judging words, and how to turn a bare opinion into a fair judgement.",
     "card": [
       "Evaluative language is made of words that judge something or show a feeling about it. Gripping, clumsy, moving and dull are all examples.",
       "Some evaluative words are positive, such as gripping and moving. Others are negative, such as clumsy and dull.",
@@ -6060,6 +6225,7 @@ MADE_BANKS.eng = {
   },
   "eng-text-structure-follows-purpose": {
     "title": "Text structure follows purpose",
+    "summary": "How the parts of a review and a persuasive text are ordered to suit their purposes, and how knowing the usual order helps a reader.",
     "card": [
       "Writers build a text to suit its purpose. The purpose is why the text exists, such as to judge, to persuade or to inform. The order of the parts helps the text do its job.",
       [
@@ -6099,6 +6265,7 @@ MADE_BANKS.eng = {
   },
   "eng-introductions-topic-sentences-conclusions": {
     "title": "Introductions, topic sentences and conclusions",
+    "summary": "What an introduction, a topic sentence and a conclusion each tell readers, how other sentences support a topic sentence, and what does not belong in a conclusion.",
     "card": [
       [
         "Introduction",
@@ -6141,6 +6308,7 @@ MADE_BANKS.eng = {
   },
   "eng-text-connectives": {
     "title": "Text connectives",
+    "summary": "What text connectives do, and which ones show order, contrast, or cause and result.",
     "card": [
       "Text connectives are words and phrases that link ideas. They show readers how one part of a text leads to the next.",
       ["Order", "firstly, next, then and finally show the order of steps or points."],
@@ -6167,6 +6335,7 @@ MADE_BANKS.eng = {
   },
   "eng-simple-compound-complex-sentences": {
     "title": "Simple, compound and complex sentences",
+    "summary": "What main and dependent clauses are, how they make simple, compound and complex sentences, and which joining words compound and complex sentences use.",
     "card": [
       [
         "Clause",
@@ -6209,6 +6378,7 @@ MADE_BANKS.eng = {
   },
   "eng-compound-complex-sentences": {
     "title": "Compound-complex sentences",
+    "summary": "How to tell main clauses from dependent clauses, how many of each a compound-complex sentence needs, and how it lets a writer add a reason or condition.",
     "card": [
       "A main clause has its own subject and verb and makes sense alone. A dependent clause has a verb but cannot stand alone, and often starts with because, when, if or although.",
       "A compound-complex sentence has at least two main clauses and at least one dependent clause. Two verbs that share one subject, as in \"Sam ran and hid\", make one main clause.",
@@ -6242,6 +6412,7 @@ MADE_BANKS.eng = {
   },
   "eng-keeping-verb-tense-consistent": {
     "title": "Keeping verb tense consistent",
+    "summary": "How past and present tense differ, how to spot a verb that slips into the wrong tense, and when a change of tense is right because the time really changes.",
     "card": [
       "Tense shows when something happens. Past tense is for things that already happened, such as walked. Present tense is for things happening now, such as walks.",
       "A writer picks one tense for a piece of writing and sticks to it. A story told in the past tense keeps its verbs in the past tense.",
@@ -6275,6 +6446,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-colons": {
     "title": "Using colons",
+    "summary": "How to use a colon after a complete clause to introduce a list or an explanation, and why it should not come straight after a verb.",
     "card": [
       "A colon (:) comes after a complete clause. A complete clause makes sense on its own, such as \"I packed three things\".",
       [
@@ -6314,6 +6486,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-brackets": {
     "title": "Using brackets",
+    "summary": "What kinds of extra information go inside brackets, and how to test the sentence by taking out the brackets and the words inside them.",
     "card": [
       "Brackets are a pair of curved marks, ( and ). They hold extra information inside a sentence.",
       "The extra information can be a date, a short explanation or a small detail. Example: Our school was built in 1962 (the year my grandmother was born).",
@@ -6347,6 +6520,7 @@ MADE_BANKS.eng = {
   },
   "eng-vectors-images": {
     "title": "Vectors in images",
+    "summary": "What a vector is, examples of real and imagined ones such as a road or a gaze, and how to find where the lines in an image lead.",
     "card": [
       "A vector is a line in an image that leads the viewer's eye in a direction. The line can be real or imagined.",
       "Vectors can be a pointing arm, a road, a fence, a river or the direction a person is looking. A gaze is an imagined line from the eyes to what they see.",
@@ -6380,6 +6554,7 @@ MADE_BANKS.eng = {
   },
   "eng-camera-angles": {
     "title": "Camera angles",
+    "summary": "How high, low and eye level camera angles can make a subject seem weak, powerful or equal to the viewer, and how an angle differs from closeness.",
     "card": [
       [
         "High angle",
@@ -6422,6 +6597,7 @@ MADE_BANKS.eng = {
   },
   "eng-social-distance-images": {
     "title": "Social distance in images",
+    "summary": "How close-ups, mid shots and long shots frame a subject, and how personal, social or distant each one feels to the viewer.",
     "card": [
       "Social distance is how close a subject seems to the viewer. The creator picks it by choosing how much of the subject fills the frame.",
       [
@@ -6464,6 +6640,7 @@ MADE_BANKS.eng = {
   },
   "eng-technical-everyday-meanings": {
     "title": "Technical and everyday meanings",
+    "summary": "How everyday words such as cell, volume and table take on exact meanings in science or maths, and how to choose the right meaning.",
     "card": [
       "Each subject has its own technical words. These are special words that name ideas in that subject, such as photosynthesis in science.",
       "Some everyday words take on a special meaning in a subject. The word is the same, but the meaning is more exact.",
@@ -6497,6 +6674,7 @@ MADE_BANKS.eng = {
   },
   "eng-ideas-issues-points-view": {
     "title": "Ideas, issues and points of view",
+    "summary": "How readers work out a text's ideas or issues, which are rarely stated outright, and how the position a story is told from affects what they know and feel.",
     "card": [
       [
         "Idea or issue",
@@ -6531,6 +6709,7 @@ MADE_BANKS.eng = {
   },
   "eng-literature-from-different-contexts": {
     "title": "Literature from different contexts",
+    "summary": "What a text's context is, how knowing it helps a reader understand characters, and how works by First Nations Australian authors often draw on their own Country, communities and cultures.",
     "card": [
       "Stories, poems and plays come from many times and places. Some were written long ago and some were written this year.",
       [
@@ -6567,6 +6746,7 @@ MADE_BANKS.eng = {
   },
   "eng-forming-justifying-opinion": {
     "title": "Forming and justifying an opinion",
+    "summary": "How to state an opinion about a character, setting or event and justify it from the text, and what keeps it sound when other readers think differently.",
     "card": [
       "An opinion is what you think about a character, setting or event in a text. A good response states the opinion clearly, for example: \"Zara is brave.\"",
       "To justify an opinion, give a reason. The reason explains why you think it, for example: \"She faces danger to protect her little brother.\"",
@@ -6600,6 +6780,7 @@ MADE_BANKS.eng = {
   },
   "eng-dialogue-builds-character": {
     "title": "How dialogue builds character",
+    "summary": "What dialogue is, how an apology, short replies or long pauses can show a character's personality or feelings, and how dialogue can make readers like, pity or distrust them.",
     "card": [
       "Dialogue is the words characters speak to each other. It shows a reader what a character is like without the narrator saying so.",
       "What a character says shows their personality and feelings. A character who admits taking a friend's pen by mistake and says sorry shows honesty and care.",
@@ -6633,6 +6814,7 @@ MADE_BANKS.eng = {
   },
   "eng-words-talking-about-texts": {
     "title": "Words for talking about texts",
+    "summary": "What metalanguage is, and what the terms narrator, setting and theme mean, including how a theme differs from the plot.",
     "card": [
       "Metalanguage is the set of terms we use to talk about texts. Using exact terms makes a response clear and precise.",
       ["Narrator", "the voice that tells the story. A narrator can be a character or an outside voice."],
@@ -6664,6 +6846,7 @@ MADE_BANKS.eng = {
   },
   "eng-character-setting-events-together": {
     "title": "Character, setting and events together",
+    "summary": "What characters, setting and events are in a narrative, and how a storm, flood or sudden shock can bring out traits such as bravery, fear or kindness.",
     "card": [
       "A narrative is a story. Its characters are the people or creatures in it. Its setting is the time and place. Its events are what happens.",
       "These three work together. A writer can use the setting or an event to show what a character is like.",
@@ -6697,6 +6880,7 @@ MADE_BANKS.eng = {
   },
   "eng-narrative-structure-2": {
     "title": "Narrative structure",
+    "summary": "The parts of a narrative and what each one does: orientation, complication, rising action, climax and resolution.",
     "card": [
       [
         "Orientation",
@@ -6726,6 +6910,7 @@ MADE_BANKS.eng = {
   },
   "eng-simile-metaphor-personification": {
     "title": "Simile, metaphor and personification",
+    "summary": "How similes, metaphors and personification differ, how to recognise each one, and why writers use them.",
     "card": [
       ["Simile", "compares two things using the word like or as. Example: The bus was as slow as a snail."],
       ["Metaphor", "says one thing is another, without like or as. Example: The classroom was a zoo."],
@@ -6752,6 +6937,7 @@ MADE_BANKS.eng = {
   },
   "eng-sound-devices-poetry": {
     "title": "Sound devices in poetry",
+    "summary": "What alliteration, assonance, onomatopoeia, rhyme and rhythm are, and how soft, slow sounds or sharp, quick ones can affect mood.",
     "card": [
       [
         "Alliteration and assonance",
@@ -6781,6 +6967,7 @@ MADE_BANKS.eng = {
   },
   "eng-imagery-layers-meaning": {
     "title": "Imagery and layers of meaning",
+    "summary": "What imagery is, how it appeals to senses such as smell and touch, and how to look for a second meaning in a single image, such as a locked gate.",
     "card": [
       "Imagery is language that appeals to the senses: sight, sound, smell, taste and touch. It helps readers picture a scene as if they were in it.",
       "Example: The kitchen smelled of burnt toast, and the cold tiles stung her bare feet. This uses smell and touch.",
@@ -6814,6 +7001,7 @@ MADE_BANKS.eng = {
   },
   "eng-show-don-t-tell": {
     "title": "Show, don't tell",
+    "summary": "The difference between naming a feeling outright and showing it through actions, small details and dialogue, and why showing draws the reader in.",
     "card": [
       ["Tell", "Telling names the feeling outright. For example: \"Sam was nervous.\""],
       [
@@ -6850,6 +7038,7 @@ MADE_BANKS.eng = {
   },
   "eng-technology-changes-reading": {
     "title": "How technology changes reading",
+    "summary": "How links, video, comment boxes and scrolling make reading a digital text different from reading a printed page, and how writers catch the attention of readers who skim.",
     "card": [
       "A digital text is a text read on a screen, such as a news site, a blog or a social media post. It can use features that a printed page cannot.",
       [
@@ -6889,6 +7078,7 @@ MADE_BANKS.eng = {
   },
   "eng-discussion-skills": {
     "title": "Discussion skills",
+    "summary": "How to take part in a discussion: wait until the speaker finishes, add an example or reason, ask for more detail, and disagree with the idea, not the person.",
     "card": [
       [
         "Listening",
@@ -6934,6 +7124,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-your-voice-presentation": {
     "title": "Using your voice in a presentation",
+    "summary": "How to use volume, tone, pitch and pace when presenting, such as speaking loudly enough for the back of the room and pausing at important points.",
     "card": [
       ["Volume", "how loud or soft you speak. Speak loudly enough for the back of the room to hear."],
       ["Tone", "the feeling in your voice, such as excited, serious or friendly. It should suit your message."],
@@ -6962,6 +7153,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-features-suit-audience": {
     "title": "Language features suit audience and purpose",
+    "summary": "What audience and purpose mean, and how word choice, sentence length and features may differ between a text for young children and a report for adults.",
     "card": [
       [
         "Audience",
@@ -6998,6 +7190,7 @@ MADE_BANKS.eng = {
   },
   "eng-ways-organise-ideas": {
     "title": "Ways to organise ideas",
+    "summary": "Three ways to organise ideas in a text: time order, cause and effect, and taxonomy, which sorts ideas into groups and sub-groups.",
     "card": [
       [
         "Time order",
@@ -7035,6 +7228,7 @@ MADE_BANKS.eng = {
   },
   "eng-summarising": {
     "title": "Summarising",
+    "summary": "How to write a summary: ask what each paragraph is mostly about, leave out minor details and examples, and join the points in a few clear sentences of your own.",
     "card": [
       "A summary gives the main ideas of a text briefly. It is shorter than the original text.",
       "Write a summary in your own words. Do not copy whole sentences from the text.",
@@ -7068,6 +7262,7 @@ MADE_BANKS.eng = {
   },
   "eng-predicting-questioning-while-reading": {
     "title": "Predicting and questioning while reading",
+    "summary": "Which clues help readers predict, what questions they can ask as they read, and what to do when a prediction is wrong or they stop understanding.",
     "card": [
       [
         "Predicting",
@@ -7110,6 +7305,7 @@ MADE_BANKS.eng = {
   },
   "eng-text-purposes": {
     "title": "Text purposes",
+    "summary": "What imaginative, reflective, informative, persuasive and analytical texts each aim to do, and the features that help them do it.",
     "card": [
       "An imaginative text tells a made-up story to entertain, using characters and vivid description. A reflective text looks back on a personal experience, often using I, and thinks about what it meant.",
       "An informative text gives facts so the reader learns something. It uses clear, neutral language and often has headings.",
@@ -7143,6 +7339,7 @@ MADE_BANKS.eng = {
   },
   "eng-planning-drafting-editing": {
     "title": "Planning, drafting and editing",
+    "summary": "What writers do at each stage of writing, from a mind map or list, to a rough first version, to checking meaning before spelling, to sharing with readers.",
     "card": [
       [
         "Planning",
@@ -7180,6 +7377,7 @@ MADE_BANKS.eng = {
   },
   "eng-greek-latin-roots": {
     "title": "Greek and Latin roots",
+    "summary": "What a word root is, what the Greek root bio and the Latin root port mean, and how roots help with the meaning and spelling of new words.",
     "card": [
       "Many English words are built from roots that come from Greek and Latin. A root carries a core meaning that is joined with other word parts.",
       [
@@ -7216,6 +7414,7 @@ MADE_BANKS.eng = {
   },
   "eng-prefixes-suffixes-base-words": {
     "title": "Prefixes, suffixes and base words",
+    "summary": "How prefixes and suffixes attach to a base word, what each can change, and how to split words such as unkindness into parts.",
     "card": [
       ["Base word", "the main word that other parts can be added to. In unhappy, the base word is happy."],
       [
@@ -7250,6 +7449,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-relationships": {
     "title": "Language and relationships",
+    "summary": "How formal and casual language suit different people, and how using a first name or a very formal tone can affect a relationship.",
     "card": [
       "The words we choose show how we see the other person. We talk differently to a principal than to a friend.",
       [
@@ -7286,6 +7486,7 @@ MADE_BANKS.eng = {
   },
   "eng-evaluating-with-simile-metaphor": {
     "title": "Evaluating with simile and metaphor",
+    "summary": "How a simile differs from a metaphor, how both can judge a text or event in a review, and how the comparison chosen can suggest thrills or dullness.",
     "card": [
       ["Simile", "compares two things using like or as. Example: \"The game was as slow as a wet Monday.\""],
       ["Metaphor", "says one thing is another. Example: \"The game was a snail race.\""],
@@ -7319,6 +7520,7 @@ MADE_BANKS.eng = {
   },
   "eng-hybrid-texts": {
     "title": "Hybrid texts",
+    "summary": "What a hybrid text is, such as a novel told through diary entries and emails, the effects a mix can create, and what each part keeps from its own type.",
     "card": [
       "A genre or text type is a kind of text with familiar features, such as a diary, a recipe or a news report.",
       "A hybrid text mixes two or more genres or text types in one work. A novel told through diary entries and emails is one example.",
@@ -7352,6 +7554,7 @@ MADE_BANKS.eng = {
   },
   "eng-building-strong-paragraph": {
     "title": "Building a strong paragraph",
+    "summary": "What a topic sentence does in a body paragraph, what can support its claim, why the paragraph needs analysis, and how a last sentence can link back.",
     "card": [
       "A body paragraph argues one main point. Its first sentence, the topic sentence, states that point as a claim.",
       "The next sentences support the claim with an example or evidence, such as an event, a detail or a quotation from the text.",
@@ -7385,6 +7588,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-quotations-as-evidence": {
     "title": "Using quotations as evidence",
+    "summary": "How much of a text to quote as evidence, how to make the quotation read smoothly in your sentence, and what to say about a word or technique in it.",
     "card": [
       "A quotation is the exact words from a text, placed inside quotation marks. Use it as evidence to back up your claim.",
       "Keep it short. Pick only the few words that prove your point, rather than a whole sentence or passage.",
@@ -7418,6 +7622,7 @@ MADE_BANKS.eng = {
   },
   "eng-embedded-clauses": {
     "title": "Embedded clauses",
+    "summary": "What an embedded clause is, how to spot one, often by the words who, which or that, and how it lets a writer pack more detail into a sentence.",
     "card": [
       "A clause is a group of words with a verb. A main clause makes sense on its own, such as: The dog barked.",
       "An embedded clause sits inside another clause and adds information about a noun. It often starts with who, which or that.",
@@ -7446,6 +7651,7 @@ MADE_BANKS.eng = {
   },
   "eng-nominalisation": {
     "title": "Nominalisation",
+    "summary": "How nominalisation turns verbs and adjectives into nouns, can leave out who acted and packs more into a noun group, and why it is common in reports and textbooks.",
     "card": [
       "Nominalisation turns a verb or an adjective into a noun. The verb decide becomes the noun decision. The adjective safe becomes the noun safety.",
       "A sentence with a verb often names who did the action: The council decided to close the pool. Nominalising gives: The decision to close the pool was made.",
@@ -7474,6 +7680,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-semicolons": {
     "title": "Using semicolons",
+    "summary": "How to use a semicolon between two main clauses with no conjunction, how to check that each part can stand alone, and when a semicolon can separate list items.",
     "card": [
       "A main clause is a group of words that makes complete sense on its own. It has a subject and a verb.",
       [
@@ -7513,6 +7720,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-dashes": {
     "title": "Using dashes",
+    "summary": "How a dash differs from a hyphen, and how to use a single dash for an extra idea or a dramatic pause, and a pair around an aside.",
     "card": [
       "A dash is a long line in writing. It is longer than a hyphen, which joins two words into one, as in well-known.",
       [
@@ -7555,6 +7763,7 @@ MADE_BANKS.eng = {
   },
   "eng-intertextual-references-images": {
     "title": "Intertextual references in images",
+    "summary": "How posters, ads and cartoons can borrow the pose, layout or colours of a well-known image, and what viewers gain or may miss.",
     "card": [
       "Intertextuality is when one text refers to another text. A visual text, such as a poster, ad or cartoon, can borrow from a well-known image.",
       "The borrowed image might be a famous painting, a film poster or a photograph. Creators copy its pose, layout or colours on purpose so viewers recognise it.",
@@ -7588,6 +7797,7 @@ MADE_BANKS.eng = {
   },
   "eng-intertextual-references-literature": {
     "title": "Intertextual references in literature",
+    "summary": "What intertextuality is in literature, the forms a reference can take, such as a name or situation, and what readers may miss if they do not notice it.",
     "card": [
       "Intertextuality is when one text refers to another text. The other text might be a fairy tale, a myth, a poem or a famous story.",
       "The reference can be a name, a character type, a situation or a few echoed words. The writer expects readers to know the older text.",
@@ -7621,6 +7831,7 @@ MADE_BANKS.eng = {
   },
   "eng-academic-vocabulary": {
     "title": "Academic vocabulary",
+    "summary": "What kind of words academic texts use, the meanings of analyse, significant, evidence and consequently, and how such words often replace vaguer everyday ones.",
     "card": [
       "Academic texts, such as essays, reports and textbooks, use formal and precise words. They avoid casual words and slang.",
       "Common academic words include analyse (examine closely), significant (important enough to matter), evidence (facts that support a claim) and consequently (as a result).",
@@ -7649,6 +7860,7 @@ MADE_BANKS.eng = {
   },
   "eng-texts-represent-values": {
     "title": "Texts represent values",
+    "summary": "What values are, how a literary text can show them through characters, rewards, punishments, ideas and points of view, and what to ask to find them.",
     "card": [
       "Values are what a person or group believes is right, fair or important. Examples include honesty, loyalty, fairness and care for others.",
       "A literary text can show values through what characters do and say, and through what the story rewards or punishes.",
@@ -7677,6 +7889,7 @@ MADE_BANKS.eng = {
   },
   "eng-values-first-nations-australian": {
     "title": "Values in First Nations Australian literature",
+    "summary": "How literature by First Nations Australian authors can share values such as connection to Country, and family and community, and why readers also consider a text's context.",
     "card": [
       "Literature by First Nations Australian authors can share values that matter to the people and communities it comes from. Two examples are connection to Country, and family and community.",
       [
@@ -7716,6 +7929,7 @@ MADE_BANKS.eng = {
   },
   "eng-author-s-style": {
     "title": "An author's style",
+    "summary": "How choices of words, sentence lengths, devices and structure make up an author's style, and how to describe a style by looking for what is repeated.",
     "card": [
       "Style is the way an author typically writes. It is the pattern in their choices, so it shows across a text or across several texts.",
       "Style comes from choices of words (plain or fancy, formal or casual), sentence lengths (short and sharp or long and flowing), devices (such as simile or repetition) and structure (how the text is ordered).",
@@ -7749,6 +7963,7 @@ MADE_BANKS.eng = {
   },
   "eng-positioning-reader": {
     "title": "Positioning the reader",
+    "summary": "What positioning a reader means, and how words that feel relaxed or sneaky, details kept in or left out, and pictures of a small, lonely figure can guide feelings.",
     "card": [
       "Positioning means leading readers to feel a certain way about a character, event or issue. Writers and creators do this through the choices they make.",
       [
@@ -7791,6 +8006,7 @@ MADE_BANKS.eng = {
   },
   "eng-sentence-patterns-tone": {
     "title": "Sentence patterns and tone",
+    "summary": "What tone is, how sentence length can create tension or calm, and what can happen when one short sentence follows a run of long ones.",
     "card": [
       "Tone is the feeling a writer's voice creates, such as tense, calm or playful. The length of sentences is one way a writer shapes it.",
       [
@@ -7825,6 +8041,7 @@ MADE_BANKS.eng = {
   },
   "eng-repetition-effect": {
     "title": "Repetition for effect",
+    "summary": "How repeating a word, phrase or sentence pattern makes a reader notice an idea, and why it can sound powerful when read aloud and stay in the mind.",
     "card": [
       "Repetition means using the same word, phrase or sentence pattern more than once. Writers do it on purpose.",
       [
@@ -7864,6 +8081,7 @@ MADE_BANKS.eng = {
   },
   "eng-choosing-devices-effect": {
     "title": "Choosing devices for an effect",
+    "summary": "How to match a writing device to an effect, such as short sentences for suspense or exaggeration for humour, and how a poor match can weaken the writing.",
     "card": [
       "In your own writing, start with the effect you want the reader to feel. Then pick a device that suits it.",
       ["Suspense", "Use short sentences to build suspense. Example: A shadow moved. I stopped. Waited."],
@@ -7900,6 +8118,7 @@ MADE_BANKS.eng = {
   },
   "eng-texts-reflect-contexts": {
     "title": "Texts reflect contexts",
+    "summary": "What context is, and how words that now sound odd, common beliefs of the time and unexplained everyday details can be signs of when and where a text was made.",
     "card": [
       "Context is the time, place and society in which a text is made. A text carries signs of that context, even when it is not about it.",
       [
@@ -7942,6 +8161,7 @@ MADE_BANKS.eng = {
   },
   "eng-stated-implied-meanings": {
     "title": "Stated and implied meanings",
+    "summary": "How stated and implied meanings differ, how a listener works out what is only suggested, and ways to support, check or challenge a meaning.",
     "card": [
       ["Stated", "a meaning said directly in the words. The listener does not have to work it out."],
       [
@@ -7978,6 +8198,7 @@ MADE_BANKS.eng = {
   },
   "eng-formal-informal-register": {
     "title": "Formal and informal register",
+    "summary": "What register is, the features of formal and informal language, where each one suits, and how the wrong one can sound out of place.",
     "card": [
       "Register is how formal or informal language is. Writers and speakers choose it to suit their audience, purpose and setting.",
       [
@@ -8017,6 +8238,7 @@ MADE_BANKS.eng = {
   },
   "eng-sources-quotations-text": {
     "title": "Sources and quotations in a text",
+    "summary": "What sources and quotations are, why writers use them, and how to check whether a named source is reliable.",
     "card": [
       "A source is where a writer got information. A quotation uses the exact words of a person or document, usually inside quotation marks.",
       "Writers quote experts and name their sources to make a text seem reliable. A named source suggests the claim has backing.",
@@ -8050,6 +8272,7 @@ MADE_BANKS.eng = {
   },
   "eng-persuasive-devices": {
     "title": "Persuasive devices",
+    "summary": "How rhetorical questions, emotive words, inclusive language and statistics each work to persuade readers.",
     "card": [
       [
         "Rhetorical question",
@@ -8087,6 +8310,7 @@ MADE_BANKS.eng = {
   },
   "eng-authors-organise-ideas": {
     "title": "How authors organise ideas",
+    "summary": "Three ways to order ideas, problem and solution, comparison, and least to most important, and the effect each one has on the reader.",
     "card": [
       "Authors choose the order of their ideas on purpose. The order can shape what a reader thinks and feels.",
       [
@@ -8124,6 +8348,7 @@ MADE_BANKS.eng = {
   },
   "eng-evaluating-ideas-texts": {
     "title": "Evaluating ideas in texts",
+    "summary": "What makes a claim stronger or weaker, how omissions can make an idea seem stronger than it is, and how a reader can accept it, doubt it or look further.",
     "card": [
       "Evaluating an idea means judging how well a text supports it. A reader does not just accept a claim because it sounds confident.",
       [
@@ -8163,6 +8388,7 @@ MADE_BANKS.eng = {
   },
   "eng-elaborating-ideas": {
     "title": "Elaborating ideas",
+    "summary": "What it means to elaborate on a bare statement, what does not count, and how a real case, a reason, sounds, colours or a familiar comparison can expand an idea.",
     "card": [
       "To elaborate is to expand an idea so the reader understands it fully. A bare statement such as \"The market was busy\" leaves the reader to guess. Saying the same thing in new words is not elaborating.",
       ["Example", "shows the idea in a real case. \"The market was busy: three people queued at every stall.\""],
@@ -8199,6 +8425,7 @@ MADE_BANKS.eng = {
   },
   "eng-structure-persuasive-essay": {
     "title": "Structure of a persuasive essay",
+    "summary": "What goes in the introduction, body paragraphs and conclusion of a persuasive essay, and what counts as evidence.",
     "card": [
       [
         "Introduction",
@@ -8244,6 +8471,7 @@ MADE_BANKS.eng = {
   },
   "eng-homophones": {
     "title": "Homophones",
+    "summary": "What homophones are, and how to choose between their, there and they're when writing.",
     "card": [
       "Homophones are words that sound the same but have different spellings and meanings. Examples are their, there and they're.",
       ["Their", "shows that something belongs to them, as in their bags."],
@@ -8277,6 +8505,7 @@ MADE_BANKS.eng = {
   },
   "eng-spelling-strategies-new-words": {
     "title": "Spelling strategies for new words",
+    "summary": "How to spell an unfamiliar word by clapping its syllables, spotting base words, prefixes and suffixes, and using rules such as changing y to i.",
     "card": [
       [
         "Syllables",
@@ -8319,6 +8548,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-that-gives-power": {
     "title": "Language that gives power",
+    "summary": "How titles, technical terms and commands can show a speaker's authority, and how words such as we, us and our can build belonging.",
     "card": [
       "Speakers choose words to show authority or to bring listeners in. Four common choices are titles, technical terms, commands and the inclusive we.",
       [
@@ -8361,6 +8591,7 @@ MADE_BANKS.eng = {
   },
   "eng-direct-indirect-evaluation": {
     "title": "Direct and indirect evaluation",
+    "summary": "How writers can judge something openly or hint at a judgement through comparisons and loaded words, such as calling a speech rambling instead of long.",
     "card": [
       "Evaluation means judging something as good or bad. Writers can do this in two ways.",
       [
@@ -8400,6 +8631,7 @@ MADE_BANKS.eng = {
   },
   "eng-evocative-vocabulary": {
     "title": "Evocative vocabulary",
+    "summary": "How evocative words suggest more than their plain meaning, shown by comparing trudged with walked and mob with group, and what to ask to spot them.",
     "card": [
       "Evocative words call up strong pictures and feelings in the reader. They are chosen for more than their basic meaning.",
       "Compare \"The boy walked home\" with \"The boy trudged home.\" Trudged suggests heavy, tired steps, so the reader pictures and feels the tiredness.",
@@ -8433,6 +8665,7 @@ MADE_BANKS.eng = {
   },
   "eng-subverting-text-conventions": {
     "title": "Subverting text conventions",
+    "summary": "What a genre convention is, what it means to subvert one, and how a fairy tale told by the villain may make readers question whose side they usually hear.",
     "card": [
       "A convention is a usual feature of a genre that readers expect. A fairy tale often has a princess rescued by a prince. A mystery usually hides the culprit until the end.",
       "To subvert a convention is to break or twist it on purpose. An author might start a story at its end, or give a hero a sad ending.",
@@ -8466,6 +8699,7 @@ MADE_BANKS.eng = {
   },
   "eng-combining-modes-multimodal-texts": {
     "title": "Combining modes in multimodal texts",
+    "summary": "What modes such as words, images, sound and movement can each add to a multimodal text, and how a picture can support, extend or disagree with its caption.",
     "card": [
       "A multimodal text uses more than one mode to make meaning. Modes include written and spoken words, images, sound and movement.",
       "Each mode adds something the others cannot. Words can explain, images can show, sound can set a mood and movement can show change over time.",
@@ -8499,6 +8733,7 @@ MADE_BANKS.eng = {
   },
   "eng-cohesion-through-pronouns-word": {
     "title": "Cohesion through pronouns and word chains",
+    "summary": "What cohesion is, how pronouns refer back and chains of related words hold a topic, and how an unclear pronoun may confuse a reader.",
     "card": [
       "Cohesion means the sentences in a text link together so it reads as one connected whole, not a set of separate lines.",
       [
@@ -8533,6 +8768,7 @@ MADE_BANKS.eng = {
   },
   "eng-connectives-that-build-argument": {
     "title": "Connectives that build an argument",
+    "summary": "What connectives do in an argument, and when to use furthermore or in addition, in contrast, however or despite this, and therefore or as a result.",
     "card": [
       "Connectives are words or phrases that link ideas. In an argument, they show how each idea relates to the one before it.",
       ["Adding", "furthermore and in addition add another point in the same direction."],
@@ -8564,6 +8800,7 @@ MADE_BANKS.eng = {
   },
   "eng-sentence-fragments-effect": {
     "title": "Sentence fragments for effect",
+    "summary": "What makes a sentence a fragment, and how writers use fragments on purpose to add emphasis or drama, or to sound like someone talking.",
     "card": [
       "A complete sentence has a subject and a verb and makes sense on its own. A sentence fragment is missing one of these, or is a dependent clause standing alone.",
       "A dependent clause cannot stand alone because it begins with a word like because, when or although. Example: Because nobody came.",
@@ -8597,6 +8834,7 @@ MADE_BANKS.eng = {
   },
   "eng-abstract-nouns": {
     "title": "Abstract nouns",
+    "summary": "How abstract nouns such as courage and justice differ from concrete nouns, and how a single word such as hardship can cover many separate details.",
     "card": [
       ["Concrete noun", "names something you can see, touch, hear, taste or smell, such as bridge, dog or rain."],
       [
@@ -8623,6 +8861,7 @@ MADE_BANKS.eng = {
   },
   "eng-connotation-denotation": {
     "title": "Connotation and denotation",
+    "summary": "The difference between a word's denotation and its connotation, shown with slim and skinny, and why writers choose words for their connotations.",
     "card": [
       ["Denotation", "a word's dictionary meaning, the plain meaning that most people agree on."],
       [
@@ -8654,6 +8893,7 @@ MADE_BANKS.eng = {
   },
   "eng-punctuation-quoting-citing": {
     "title": "Punctuation for quoting and citing",
+    "summary": "How to use quotation marks, ellipses, square brackets and citations when borrowing words from a source.",
     "card": [
       [
         "Quotation marks",
@@ -8696,6 +8936,7 @@ MADE_BANKS.eng = {
   },
   "eng-representation-people-places": {
     "title": "Representation of people and places",
+    "summary": "What a representation is, how warm or bleak details can portray the same town differently, and how a creator's time, place, values and purpose affect what they portray.",
     "card": [
       "A representation is how a text portrays a person, group or place. It is not the real thing. It is a version built by the creator.",
       "Creators choose what to include, what to leave out, and which words, images and viewpoints to use. These choices shape how the audience sees the subject.",
@@ -8729,6 +8970,7 @@ MADE_BANKS.eng = {
   },
   "eng-representation-first-nations-australian": {
     "title": "Representation in First Nations Australian literature",
+    "summary": "How First Nations Australian authors write about their own peoples, Country and histories, and how many challenge earlier representations, which were often made by others.",
     "card": [
       "First Nations Australian authors write about their own peoples, Country and histories. They write as insiders, from their own experience and knowledge.",
       "Country is a word for the land, waters and sky, and the living connections that First Nations peoples have with them.",
@@ -8762,6 +9004,7 @@ MADE_BANKS.eng = {
   },
   "eng-personal-response-that-develops": {
     "title": "Personal response that develops",
+    "summary": "What closer study of a whole text can bring out, and how to explain, with evidence, why a first impression shifted, stayed the same or became more detailed.",
     "card": [
       "A personal response is your own reaction to a text: what you think, feel and notice. It starts with a first impression, formed from the opening or a first read.",
       "Closer study means looking at the whole text and how it is built. You notice the ending, repeated images, and how characters change.",
@@ -8795,6 +9038,7 @@ MADE_BANKS.eng = {
   },
   "eng-readers-prefer-certain-texts": {
     "title": "Why readers prefer certain texts",
+    "summary": "What can draw readers to a text, from genre patterns they enjoy to characters they care about, and how tastes differ over fast or slow pace and a strong voice.",
     "card": [
       [
         "Genre",
@@ -8832,6 +9076,7 @@ MADE_BANKS.eng = {
   },
   "eng-evaluating-literary-style": {
     "title": "Evaluating literary style",
+    "summary": "What makes up an author's style, how features can suit a chase scene or a story for young children, and how to give a reason for a judgement.",
     "card": [
       "Style is the way an author writes. It includes sentence rhythm, imagery (language that creates pictures in the mind) and voice (the personality that seems to speak).",
       "To evaluate style, ask how well these features suit the text's purpose. A chase scene may use short, quick sentences to build tension.",
@@ -8865,6 +9110,7 @@ MADE_BANKS.eng = {
   },
   "eng-extended-metaphor": {
     "title": "Extended metaphor",
+    "summary": "How an extended metaphor differs from a single metaphor, using life as a journey as the example, and how it lets a writer explore an idea in more depth.",
     "card": [
       "A metaphor says one thing is another, such as \"Time is a thief.\" It compares two things without using like or as.",
       "An extended metaphor keeps the same comparison going through several lines, a stanza or a whole text. Each new line adds another detail to the comparison.",
@@ -8898,6 +9144,7 @@ MADE_BANKS.eng = {
   },
   "eng-metonymy": {
     "title": "Metonymy",
+    "summary": "What metonymy is, with examples such as the crown and the press, why writers use it, and how it differs from metaphor and simile.",
     "card": [
       "Metonymy names something by using a thing closely linked to it. The link is one of association, not likeness.",
       "The crown can mean a king or queen. Canberra can mean the federal government, because that is where it sits. The press can mean journalists.",
@@ -8931,6 +9178,7 @@ MADE_BANKS.eng = {
   },
   "eng-allegory": {
     "title": "Allegory",
+    "summary": "What an allegory is, how to work out what its characters and events could stand for, and why a writer may use one to comment on ideas or real events.",
     "card": [
       "An allegory is a story with two levels of meaning. On the surface it tells a story. Underneath, its characters and events stand for ideas or real events.",
       "The surface story might be about animals on a farm or travellers on a road. The deeper meaning is what those animals or travellers represent.",
@@ -8964,6 +9212,7 @@ MADE_BANKS.eng = {
   },
   "eng-symbolism-literature": {
     "title": "Symbolism in literature",
+    "summary": "What a symbol is in literature, how it can gather meaning across a text while staying a real thing in the story, and how to read one.",
     "card": [
       "A symbol is an object, colour or setting that stands for an idea. A dove can stand for peace, and a red rose can stand for love.",
       "A symbol is still a real thing in the story. A dove is a bird on the page, and it also points to an idea beyond itself.",
@@ -8997,6 +9246,7 @@ MADE_BANKS.eng = {
   },
   "eng-symbols-film-images": {
     "title": "Symbols in film and images",
+    "summary": "How objects, colours and settings can stand for ideas in images, how close-ups, lighting, bright colours and repetition draw attention to them, and how to read a symbol.",
     "card": [
       "A symbol in an image is an object, colour or setting that stands for an idea. Photos, paintings and films all use them.",
       "A filmmaker can show an idea without a word. A stopped clock in an empty room might suggest that time has run out, or that someone is stuck in the past.",
@@ -9030,6 +9280,7 @@ MADE_BANKS.eng = {
   },
   "eng-representation-media-texts": {
     "title": "Representation in media texts",
+    "summary": "What makers of news stories choose, such as headlines, images and sources, how advertisements often show people and places attractively, and how two makers can represent the same thing differently.",
     "card": [
       "A media text does not show the world exactly as it is. It represents people, places and events: the maker chooses how to present them.",
       [
@@ -9069,6 +9320,7 @@ MADE_BANKS.eng = {
   },
   "eng-speakers-position-listeners": {
     "title": "How speakers position listeners",
+    "summary": "What it means to position listeners, and how a serious tone, words that stir feelings, a short personal story or speaking to people as you can affect an audience.",
     "card": [
       "Speakers position listeners: they use spoken techniques to lead the audience to feel or respond in a certain way.",
       [
@@ -9111,6 +9363,7 @@ MADE_BANKS.eng = {
   },
   "eng-representing-perspective": {
     "title": "Representing a perspective",
+    "summary": "What perspective and bias are, and how quoting only one side, skipping a view or choosing words with positive or negative feelings can shape how readers see an issue.",
     "card": [
       "A perspective is a point of view on an issue. A text shows it through what it includes, what it leaves out and the words it uses.",
       [
@@ -9153,6 +9406,7 @@ MADE_BANKS.eng = {
   },
   "eng-paragraph-organisation-meaning": {
     "title": "Paragraph organisation and meaning",
+    "summary": "What an idea can do for the reader when it is placed first, in the middle or last in a paragraph or text.",
     "card": [
       "Authors choose where to place an idea. The same idea can have a different effect on the reader depending on its position.",
       [
@@ -9192,6 +9446,7 @@ MADE_BANKS.eng = {
   },
   "eng-comparing-texts": {
     "title": "Comparing texts",
+    "summary": "How to compare the messages, techniques, tone and points of view of two texts that share an idea, and how to link each difference to purpose, audience or context.",
     "card": [
       "Comparing texts means looking at how two texts deal with the same idea. Both texts must be about that shared idea, such as bravery or change.",
       [
@@ -9231,6 +9486,7 @@ MADE_BANKS.eng = {
   },
   "eng-fact-opinion-claims": {
     "title": "Fact, opinion and claims",
+    "summary": "How to tell facts, opinions and claims apart, and how to test a claim by asking who says it, what supports it and whether the source is reliable.",
     "card": [
       [
         "Fact",
@@ -9273,6 +9529,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-critically": {
     "title": "Writing critically",
+    "summary": "How critical writing differs from descriptive writing, and what a critical writer asks about whose views a text presents, who benefits and who is left out.",
     "card": [
       "Descriptive writing says what a text is about or what happens in it. Critical writing goes further and asks questions about the text or idea.",
       "A critical writer asks whose views the text presents and who benefits from them. They also ask whose views are left out.",
@@ -9306,6 +9563,7 @@ MADE_BANKS.eng = {
   },
   "eng-creating-hybrid-texts": {
     "title": "Creating hybrid texts",
+    "summary": "What a hybrid text is, what parts such as a text message or photo can show, how audience affects which forms are mixed, and how to keep it one text.",
     "card": [
       "A hybrid text mixes the structures or features of two or more text types or modes. One example is a story told through text messages, emails and photos.",
       "Each part does a job. A text message can show a quick, casual voice. A photo can show a place or mood without any description.",
@@ -9339,6 +9597,7 @@ MADE_BANKS.eng = {
   },
   "eng-structuring-speech": {
     "title": "Structuring a speech",
+    "summary": "How to structure a speech with a hook, signposting, developed main points and a memorable ending, and what each part does for the audience.",
     "card": [
       [
         "Hook",
@@ -9384,6 +9643,7 @@ MADE_BANKS.eng = {
   },
   "eng-spelling-effect": {
     "title": "Spelling for effect",
+    "summary": "How writers bend standard spelling to suggest an accent, a character's way of speaking or a joke, and why they do it sparingly.",
     "card": [
       "Standard spelling is the norm in most writing. A writer who bends it on purpose is making a choice, not a mistake.",
       [
@@ -9426,6 +9686,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-that-empowers-or-vic": {
     "title": "Language that empowers or disempowers",
+    "summary": "How naming and word choice can show a group as capable agents or as helpless, a problem or objects, and the social effects these choices can have.",
     "card": [
       "The way a group is named and described shapes how readers see it. Word choice can give a group respect and a voice, or take them away.",
       [
@@ -9465,6 +9726,7 @@ MADE_BANKS.eng = {
   },
   "eng-frames-circular-structures": {
     "title": "Frames and circular structures",
+    "summary": "What a frame story and a circular structure are, and how to evaluate what the link between a text's start and end adds.",
     "card": [
       [
         "Frame story",
@@ -9504,6 +9766,7 @@ MADE_BANKS.eng = {
   },
   "eng-cohesion-across-extended-essay": {
     "title": "Cohesion across an extended essay",
+    "summary": "What cohesion means in a long essay, how topic sentences echo points previewed in the introduction, and how linking words show whether the next point adds, contrasts or follows on.",
     "card": [
       "Cohesion means the parts of a text hold together. In a long essay, readers need to see how each paragraph connects to the whole argument.",
       [
@@ -9546,6 +9809,7 @@ MADE_BANKS.eng = {
   },
   "eng-parallel-structure": {
     "title": "Parallel structure",
+    "summary": "What parallel structure is, how to fix a list with a part that breaks the pattern, and how a repeated form gives rhythm and makes ideas easy to compare.",
     "card": [
       "Parallel structure means using the same grammatical pattern for each item in a list or each part of a pair. For example: \"She likes to swim, to run and to climb.\"",
       "Each part has the same form, such as all -ing words, all \"to\" verbs, or all short clauses built the same way. A part that breaks the pattern sounds clumsy.",
@@ -9579,6 +9843,7 @@ MADE_BANKS.eng = {
   },
   "eng-active-passive-voice-vic": {
     "title": "Active and passive voice",
+    "summary": "How active and passive sentences are built, how the passive can name or leave out the doer, and why a writer may choose each voice.",
     "card": [
       ["Active voice", "The doer of the action is the subject and comes first. \"The coach cancelled the match.\""],
       [
@@ -9615,6 +9880,7 @@ MADE_BANKS.eng = {
   },
   "eng-shades-meaning": {
     "title": "Shades of meaning",
+    "summary": "How near synonyms such as ask, request, demand and plead differ, how words can carry positive or negative feeling, and how to choose the one that fits.",
     "card": [
       "Near synonyms are words with similar meanings. They are not identical. Each one carries a slightly different shade of meaning.",
       "Take ask, request, demand and plead. Ask is neutral. Request is polite and formal. Demand is forceful and expects a yes. Plead is emotional and desperate.",
@@ -9648,6 +9914,7 @@ MADE_BANKS.eng = {
   },
   "eng-punctuation-rhythm-effect": {
     "title": "Punctuation for rhythm and effect",
+    "summary": "How ellipsis, a colon and a short sentence after long ones control a reader's pace and give certain words more weight.",
     "card": [
       "Writers choose punctuation on purpose. It controls how fast a reader moves through a sentence and which words get the most weight.",
       [
@@ -9690,6 +9957,7 @@ MADE_BANKS.eng = {
   },
   "eng-mise-en-scene": {
     "title": "Mise en scene",
+    "summary": "What mise en scene means, and how setting, costume, props, lighting and where actors stand can build meaning and mood in a shot.",
     "card": [
       "Mise en scene (say it \"meez on sen\") means everything placed in the frame of a shot. It is French for \"put on stage\". Filmmakers choose each item to build meaning.",
       "Setting is where the shot takes place. Costume is what characters wear. Props are the objects in the scene. Each one tells viewers something about a character or a mood.",
@@ -9723,6 +9991,7 @@ MADE_BANKS.eng = {
   },
   "eng-editing-choices-film": {
     "title": "Editing choices in film",
+    "summary": "How shot order, long takes and short shots, montage and slow motion affect what film viewers feel, notice and understand.",
     "card": [
       [
         "Shot order",
@@ -9768,6 +10037,7 @@ MADE_BANKS.eng = {
   },
   "eng-documentary-techniques": {
     "title": "Documentary techniques",
+    "summary": "How interviews, archival footage, voice-over and the choice of who speaks shape the way a documentary represents its subject.",
     "card": [
       [
         "Interviews",
@@ -9808,6 +10078,7 @@ MADE_BANKS.eng = {
   },
   "eng-building-interpretation": {
     "title": "Building an interpretation",
+    "summary": "What an interpretation is, why one quote or scene is not enough to support it, and what counts as a pattern of evidence across a text.",
     "card": [
       "An interpretation is a reasoned view of what a text means. It goes beyond what happens and says what the text suggests about people, ideas or the world.",
       "It is built from a pattern of evidence. A pattern is something that repeats or links across the whole text, such as a recurring image, a character's repeated choices or a shift in tone.",
@@ -9841,6 +10112,7 @@ MADE_BANKS.eng = {
   },
   "eng-other-readings-text": {
     "title": "Other readings of a text",
+    "summary": "Why readers interpret the same text differently, how a focus on power, gender or history changes a reading, and what makes a reading worth considering.",
     "card": [
       "Different readers can interpret the same text in different ways. Each reader brings their own focus, experiences and questions.",
       "Readers often choose a focus. A reading focused on power looks at who controls others. One focused on gender looks at how men and women are shown. One focused on history looks at the time the text came from.",
@@ -9874,6 +10146,7 @@ MADE_BANKS.eng = {
   },
   "eng-ethical-dilemmas-literature": {
     "title": "Ethical dilemmas in literature",
+    "summary": "What an ethical dilemma is, how it usually sets two values such as loyalty and honesty against each other, and how to explain one without just judging the character.",
     "card": [
       "An ethical dilemma is a situation where a character must choose between options and each choice has a cost. No choice is clearly right.",
       "Dilemmas usually set two values against each other, such as loyalty and honesty, or duty and mercy. Choosing one value means giving up part of the other.",
@@ -9907,6 +10180,7 @@ MADE_BANKS.eng = {
   },
   "eng-voice-as-literary-device-vic": {
     "title": "Voice as a literary device",
+    "summary": "What voice is, how word choice, sentence length, attitude and point of view make speakers sound different, and how together they can lead readers to trust, pity or doubt them.",
     "card": [
       "Voice is the personality that comes through in the way a speaker or narrator tells something. A writer builds it through choices, so two speakers can describe the same event and sound very different.",
       [
@@ -9949,6 +10223,7 @@ MADE_BANKS.eng = {
   },
   "eng-comparing-voice-across-texts": {
     "title": "Comparing voice across texts",
+    "summary": "How to compare two voices on the same subject by looking at words, sentence shapes and attitude, using two descriptions of an empty house.",
     "card": [
       "Two texts can describe the same subject in very different voices. Setting them side by side shows how each writer's choices shape what a reader feels.",
       "To compare voices, keep the subject the same and look at what differs. Ask which words, which sentence shapes and which attitude each writer chose.",
@@ -9982,6 +10257,7 @@ MADE_BANKS.eng = {
   },
   "eng-parody-pastiche-homage": {
     "title": "Parody, pastiche and homage",
+    "summary": "How to tell parody, pastiche and homage apart by asking what each one does with the original text or style it borrows from.",
     "card": [
       [
         "Parody",
@@ -10014,6 +10290,7 @@ MADE_BANKS.eng = {
   },
   "eng-endings-shape-interpretation": {
     "title": "How endings shape interpretation",
+    "summary": "How resolved, open and twist endings differ, and how each can leave readers with closure, more than one possible reading or a new view of earlier details.",
     "card": [
       "An ending is the last part of a text. It gives readers a final view that can change how they understand everything that came before.",
       [
@@ -10051,6 +10328,7 @@ MADE_BANKS.eng = {
   },
   "eng-keeping-voice-consistent": {
     "title": "Keeping a voice consistent",
+    "summary": "What viewpoint, vocabulary and attitude mean in a speaker's voice, and how a sustained voice holds all three steady from start to finish.",
     "card": [
       "A voice is the sound of a speaker on the page. It comes from the speaker's viewpoint, vocabulary and attitude, and a sustained voice keeps all three steady from start to finish.",
       [
@@ -10087,6 +10365,7 @@ MADE_BANKS.eng = {
   },
   "eng-transforming-text-into-new": {
     "title": "Transforming a text into a new form",
+    "summary": "How a new form, such as a diary entry or news report, or a new narrator shapes a retelling, and how writers choose which details to keep, drop or add.",
     "card": [
       "To transform a text is to retell it in a new form, such as a letter, diary entry, poem or speech. You can also change who tells it.",
       [
@@ -10126,6 +10405,7 @@ MADE_BANKS.eng = {
   },
   "eng-dramatic-monologue": {
     "title": "The dramatic monologue",
+    "summary": "What a dramatic monologue is, why the speaker is not the writer, and how boasts, excuses and slips let readers work out the truth.",
     "card": [
       "A dramatic monologue is one character speaking aloud to a listener who stays silent. The listener is in the scene, but the reader only hears the speaker.",
       "The speaker is not the writer. The writer invents a character and lets that character talk, so the voice belongs to someone else.",
@@ -10159,6 +10439,7 @@ MADE_BANKS.eng = {
   },
   "eng-supporting-view-discussion": {
     "title": "Supporting a view in discussion",
+    "summary": "How naming a moment, character or technique supports your view of a text in discussion, and how to build on or politely disagree with what others have said.",
     "card": [
       "A view is your judgement about a text, such as what it suggests or how well it works. State it clearly so others know your position.",
       "Back the view with an example from the text. Name the moment, character or technique, and say how it supports your view.",
@@ -10192,6 +10473,7 @@ MADE_BANKS.eng = {
   },
   "eng-choosing-level-formality": {
     "title": "Choosing the level of formality",
+    "summary": "The features of formal and informal language, where formal language suits, and how an informal moment in a formal speech can make a speaker seem like one of the audience.",
     "card": [
       [
         "Formal",
@@ -10231,6 +10513,7 @@ MADE_BANKS.eng = {
   },
   "eng-evaluating-representations-concepts": {
     "title": "Evaluating representations of concepts",
+    "summary": "How to judge the way a text presents a concept such as success or justice, by asking what it leaves out, whether it is even-handed and how context shaped it.",
     "card": [
       "A representation is the way a text presents a concept, such as success or justice. A text shows one version of the concept. It does not show the whole of it.",
       [
@@ -10273,6 +10556,7 @@ MADE_BANKS.eng = {
   },
   "eng-playing-with-spelling-effect": {
     "title": "Playing with spelling for effect",
+    "summary": "Why writers and brands sometimes bend standard spelling, to catch the eye, copy a sound or suit an audience, and why readers must know the standard form.",
     "card": [
       "Writers sometimes bend standard spelling on purpose. A brand might write \"Kwik Wash\" instead of \"Quick Wash\". The change is a choice, not a mistake.",
       "The bent spelling can catch the eye, because it looks odd on a sign or page. It can also copy a sound, such as \"Sooo good\" to stretch a word out, or \"gonna\" to sound casual.",
@@ -10306,6 +10590,7 @@ MADE_BANKS.eng = {
   },
   "eng-implicit-values": {
     "title": "Implicit values",
+    "summary": "How a text can carry values without stating them, through details shown as ordinary, whose view readers share, and silences, which can also have other causes.",
     "card": [
       "A value is something a text treats as important or right. An explicit value is stated outright. An implicit value is carried without being stated, and the reader works it out.",
       [
@@ -10348,6 +10633,7 @@ MADE_BANKS.eng = {
   },
   "eng-irony-satire": {
     "title": "Irony and satire",
+    "summary": "What verbal and situational irony are, and how satire uses irony, humour and sometimes exaggeration to criticise, which can make readers laugh and question its target.",
     "card": [
       [
         "Irony",
@@ -10393,6 +10679,7 @@ MADE_BANKS.eng = {
   },
   "eng-inferring-themes": {
     "title": "Inferring themes",
+    "summary": "How a theme differs from a topic, which clues help you infer one, such as conflicts and returning symbols, and how to write it as a general statement.",
     "card": [
       "A theme is an idea about life that a text explores. A word such as loyalty, power or belonging names a topic. The theme is what the text suggests about that topic.",
       "A text rarely states its theme. The reader infers it by joining clues into a pattern.",
@@ -10429,6 +10716,7 @@ MADE_BANKS.eng = {
   },
   "eng-refining-analytical-essay": {
     "title": "Refining an analytical essay",
+    "summary": "What to check when rereading an essay draft: paragraphs that drift or retell the plot, evidence left unexplained, wordy expression, and a conclusion that copies the introduction.",
     "card": [
       "Refining is the check you do after a draft is written. You reread the essay against your thesis and fix what does not serve it.",
       [
@@ -10471,6 +10759,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-identity-vic": {
     "title": "Language and identity",
+    "summary": "How our words, accent and formality can show our age, where we live and the groups we belong to, and what slang, local sayings and idioms are.",
     "card": [
       "Our words, accent and how formal we sound can show our age, where we live and which groups we belong to. Sharing a group's words can help people feel they belong.",
       [
@@ -10513,6 +10802,7 @@ MADE_BANKS.eng = {
   },
   "eng-evaluative-language-vic": {
     "title": "Evaluative language",
+    "summary": "What evaluative language is, how it differs from reporting a fact, how judging words range from mild to very strong, and how they shape a reader's feelings.",
     "card": [
       "Evaluative language is made up of words that judge something as good or bad, right or wrong, or worth or not worth our time. Brilliant, careless and unfair are examples.",
       "These words show the writer's opinion. Compare \"The team lost the match\" with \"The team played a careless match\". The first reports a fact. The second judges it.",
@@ -10541,6 +10831,7 @@ MADE_BANKS.eng = {
   },
   "eng-backing-up-opinion": {
     "title": "Backing up an opinion",
+    "summary": "What an opinion is, and how a writer can support one with a reason that explains it, a specific example, and evidence that can be checked, such as survey results.",
     "card": [
       "An opinion is what a person thinks or feels about something. On its own, it is only a claim, and a reader has no reason to agree.",
       ["Reason", "explains why the writer thinks this. It often follows the word because."],
@@ -10574,6 +10865,7 @@ MADE_BANKS.eng = {
   },
   "eng-purpose-shapes-structure": {
     "title": "How purpose shapes structure",
+    "summary": "How narratives, information reports, persuasive texts and procedures are usually organised, and how each order suits what the text is for.",
     "card": [
       [
         "Narrative",
@@ -10614,6 +10906,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-features-change-with": {
     "title": "Language features change with purpose",
+    "summary": "How reports use technical words and facts, persuasive texts use emotive words and opinions, and stories use description and dialogue, each to suit a different purpose.",
     "card": [
       [
         "Report",
@@ -10656,6 +10949,7 @@ MADE_BANKS.eng = {
   },
   "eng-overviews-topic-sentences-conclusions": {
     "title": "Overviews, topic sentences and conclusions",
+    "summary": "Where the overview, topic sentences and conclusion go in a text, and how each one guides readers from start to finish.",
     "card": [
       [
         "Overview",
@@ -10698,6 +10992,7 @@ MADE_BANKS.eng = {
   },
   "eng-compound-complex-sentences-vic": {
     "title": "Compound and complex sentences",
+    "summary": "What main and dependent clauses are, how joining them makes compound and complex sentences, and where the comma goes when the dependent clause comes first.",
     "card": [
       "A clause is a group of words with a subject and a verb. A main clause makes sense on its own: \"The bus was late.\"",
       [
@@ -10737,6 +11032,7 @@ MADE_BANKS.eng = {
   },
   "eng-colons-brackets": {
     "title": "Colons and brackets",
+    "summary": "How a colon leads into a list, an example or an explanation after a complete main clause, and how to check that a sentence still makes sense without its brackets.",
     "card": [
       [
         "Colon",
@@ -10771,6 +11067,7 @@ MADE_BANKS.eng = {
   },
   "eng-camera-shots-angles": {
     "title": "Camera shots and angles",
+    "summary": "What close-ups, long shots, low angles and high angles are, what each lets a viewer see, and how the camera's angle can change the way a person seems.",
     "card": [
       [
         "Close-up",
@@ -10810,6 +11107,7 @@ MADE_BANKS.eng = {
   },
   "eng-sound-film": {
     "title": "Sound in film",
+    "summary": "What music, sound effects and silence can do in a film scene, from setting a mood to building suspense, even before anything happens on screen.",
     "card": [
       [
         "Music",
@@ -10852,6 +11150,7 @@ MADE_BANKS.eng = {
   },
   "eng-aboriginal-torres-strait-islander": {
     "title": "Aboriginal and Torres Strait Islander literature",
+    "summary": "What Aboriginal and Torres Strait Islander literature includes, what Country means for many First Nations peoples, and how writers may use their own languages and draw on storytelling traditions.",
     "card": [
       "Aboriginal and Torres Strait Islander literature includes stories, poems, plays and memoirs written by Aboriginal and Torres Strait Islander authors. A memoir is a true account of part of the author's own life.",
       [
@@ -10894,6 +11193,7 @@ MADE_BANKS.eng = {
   },
   "eng-showing-character": {
     "title": "Showing character",
+    "summary": "The difference between direct and indirect ways of presenting a character, and how actions, speech, thoughts and other characters' reactions let a reader work out what someone is like.",
     "card": [
       ["Direct", "The writer tells the reader what a character is like. For example: \"Tariq was a generous boy.\""],
       [
@@ -10930,6 +11230,7 @@ MADE_BANKS.eng = {
   },
   "eng-setting-mood": {
     "title": "Setting and mood",
+    "summary": "What setting and mood are, how writers use details such as sounds, light, weather and objects to create a feeling, and how setting can reflect a character's emotions.",
     "card": [
       "The setting is where and when a story happens. It includes the place, the time of day, the season, the weather and the period in history.",
       "Mood is the feeling a reader gets from a scene. Writers build mood by choosing details of the setting, such as sounds, light, weather and objects.",
@@ -10963,6 +11264,7 @@ MADE_BANKS.eng = {
   },
   "eng-plot-structure": {
     "title": "Plot structure",
+    "summary": "The stages of a plot, from the orientation before anything goes wrong, through the complication, rising action and climax, to the resolution where things settle.",
     "card": [
       [
         "Orientation",
@@ -10995,6 +11297,7 @@ MADE_BANKS.eng = {
   },
   "eng-types-conflict": {
     "title": "Types of conflict",
+    "summary": "What conflict adds to a story, and its four types: character against character, against nature, against society and against self.",
     "card": [
       "Conflict is a struggle between a character and something that stands in their way. It gives a story its tension and keeps readers wanting to know what happens.",
       [
@@ -11034,6 +11337,7 @@ MADE_BANKS.eng = {
   },
   "eng-rhyme-rhythm": {
     "title": "Rhyme and rhythm",
+    "summary": "How to tell whether two words rhyme, what stressed and unstressed syllables are, and how rhyme and a steady rhythm can make a poem sound musical.",
     "card": [
       [
         "Rhyme",
@@ -11071,6 +11375,7 @@ MADE_BANKS.eng = {
   },
   "eng-lines-stanzas-free-verse": {
     "title": "Lines, stanzas and free verse",
+    "summary": "What lines, stanzas and free verse are in poetry, and how line breaks and gaps can make a word stand out or a reader pause.",
     "card": [
       [
         "Line",
@@ -11113,6 +11418,7 @@ MADE_BANKS.eng = {
   },
   "eng-formal-spoken-presentations": {
     "title": "Formal spoken presentations",
+    "summary": "How to greet the audience and state the topic, order points with reasons or examples, sum up without new points, and choose formal words to suit the audience.",
     "card": [
       [
         "Opening",
@@ -11158,6 +11464,7 @@ MADE_BANKS.eng = {
   },
   "eng-spelling-rules-adding-endings": {
     "title": "Spelling rules for adding endings",
+    "summary": "Three spelling patterns for adding endings: doubling the last consonant, dropping a silent e and changing y to i, and what to do when none of them fits.",
     "card": [
       [
         "Doubling",
@@ -11195,6 +11502,7 @@ MADE_BANKS.eng = {
   },
   "eng-ways-organising-ideas": {
     "title": "Ways of organising ideas",
+    "summary": "Three common ways to organise ideas: time order, cause and effect, and groups and types, with the linking words that are common in each.",
     "card": [
       "Writers organise ideas so a reader can follow them. Three common ways are time order, cause and effect, and groups and types.",
       [
@@ -11237,6 +11545,7 @@ MADE_BANKS.eng = {
   },
   "eng-summarising-vic": {
     "title": "Summarising",
+    "summary": "How to write a summary: find what each paragraph is mostly about, leave out minor details and examples, and join the main ideas in your own words.",
     "card": [
       "A summary gives the main ideas of a text briefly. It is shorter than the original text.",
       "Write a summary in your own words. Do not copy whole sentences from the text.",
@@ -11270,6 +11579,7 @@ MADE_BANKS.eng = {
   },
   "eng-choosing-text-type": {
     "title": "Choosing a text type",
+    "summary": "How to match a text type to why you are writing and who will read or hear it, by comparing speeches, reports, stories and letters.",
     "card": [
       "A text type is the form a piece of writing takes, such as a letter, a report, a speech or a story. Each form has its own features and suits certain jobs.",
       "Start with your purpose: why are you writing? You might want to inform, persuade, entertain or explain. Then think about your audience: who will read or hear it?",
@@ -11303,6 +11613,7 @@ MADE_BANKS.eng = {
   },
   "eng-editing-impact": {
     "title": "Editing for impact",
+    "summary": "Three common edits that give a draft more effect: cutting repetition, reordering sentences so each leads to the next, and swapping vague words for precise ones.",
     "card": [
       "Editing means rereading a draft and changing it so it has more effect on the reader. Three common edits are below.",
       [
@@ -11345,6 +11656,7 @@ MADE_BANKS.eng = {
   },
   "eng-main-subordinate-clauses": {
     "title": "Main and subordinate clauses",
+    "summary": "What a clause is, how to tell a main clause from a subordinate clause, and the words that often begin a subordinate clause.",
     "card": [
       ["Clause", "A clause is a group of words built around a verb. It usually says who or what does something."],
       [
@@ -11384,6 +11696,7 @@ MADE_BANKS.eng = {
   },
   "eng-connotation": {
     "title": "Connotation",
+    "summary": "How a word's denotation, its dictionary meaning, differs from its connotation, the feeling it carries, and how writers use connotations to shape a reader's response.",
     "card": [
       [
         "Denotation",
@@ -11418,6 +11731,7 @@ MADE_BANKS.eng = {
   },
   "eng-positioning-readers-ethical-issues": {
     "title": "Positioning readers on ethical issues",
+    "summary": "What an ethical issue is, and how showing a kind act, leaving out a character's reasons or choosing a harsher word can lead readers to judge that character differently.",
     "card": [
       "An ethical issue is a question about right and wrong, such as whether a character should keep a secret or break a rule. Writers can lead readers to take a side on it.",
       [
@@ -11460,6 +11774,7 @@ MADE_BANKS.eng = {
   },
   "eng-tone": {
     "title": "Tone",
+    "summary": "What tone is, how to name it from words that carry feeling, and how a mocking or respectful tone can change a reader's response to a character.",
     "card": [
       "Tone is the writer's attitude to the subject, which comes through in the words. Playful, bitter, serious, gentle and admiring are all tones.",
       "Word choice is the main clue. Compare \"The old car coughed and died\" with \"The vehicle ceased to function\". The first sounds warm and a little humorous. The second sounds cold and official.",
@@ -11488,6 +11803,7 @@ MADE_BANKS.eng = {
   },
   "eng-narrative-voice": {
     "title": "Narrative voice",
+    "summary": "What narrative voice is, and how a narrator's word choice, sentence rhythm and attitude can make them sound chatty, serious, nervous, dreamy or proud.",
     "card": [
       "Voice is the personality of the narrator that a reader hears in the writing. Two narrators can tell the same event and still sound completely different.",
       [
@@ -11530,6 +11846,7 @@ MADE_BANKS.eng = {
   },
   "eng-sentence-patterns-effect": {
     "title": "Sentence patterns for effect",
+    "summary": "What short sentences, long sentences and repeated sentence patterns can each do to a reader's pace and feelings, and how to name the effect.",
     "card": [
       [
         "Short sentences",
@@ -11572,6 +11889,7 @@ MADE_BANKS.eng = {
   },
   "eng-genre-conventions-vic": {
     "title": "Genre conventions",
+    "summary": "What genres and conventions are, and the familiar features of three genres: mystery, fantasy and science fiction.",
     "card": [
       "A genre is a type of story, such as mystery, fantasy or science fiction. Stories in the same genre share familiar features called conventions.",
       [
@@ -11606,6 +11924,7 @@ MADE_BANKS.eng = {
   },
   "eng-foreshadowing": {
     "title": "Foreshadowing",
+    "summary": "What foreshadowing is, the forms a hint can take, such as an object, dialogue, a setting detail or a mood, and how it affects suspense and the ending.",
     "card": [
       "Foreshadowing is a hint early in a story about something that will happen later. The writer plants it before the reader knows it matters.",
       "A hint can be an object, a line of dialogue, a setting detail or a mood. For example: \"The old bridge groaned as Tai crossed it.\" This may hint that the bridge will fail later.",
@@ -11639,6 +11958,7 @@ MADE_BANKS.eng = {
   },
   "eng-flashback": {
     "title": "Flashback",
+    "summary": "What a flashback is, how writers signal a jump back in time, and how it can reveal a character's past or explain what is happening now.",
     "card": [
       "A flashback interrupts the main story to show an event from earlier. The story jumps back in time, then returns to the present.",
       "Writers signal it in different ways, such as a change in tense, a memory, a dream or a line like \"Years before, ...\".",
@@ -11667,6 +11987,7 @@ MADE_BANKS.eng = {
   },
   "eng-representation-people-places-events": {
     "title": "Representation of people, places and events",
+    "summary": "What representation is, how a choice of details, words and images shapes it, and questions to ask: what is included, what is left out, who made it and why.",
     "card": [
       "Representation is the way a text shows a person, place or event. It is a version of that subject, not the whole truth.",
       "Every text leaves things out and puts other things in focus. The writer or maker chooses which details, words and images to use.",
@@ -11700,6 +12021,7 @@ MADE_BANKS.eng = {
   },
   "eng-word-families-spelling": {
     "title": "Word families for spelling",
+    "summary": "How words that share a root often share its spelling, and how thinking of a related word can help you spell one with a silent letter.",
     "card": [
       "Words that share a root belong to the same family. They share a base meaning and often the same spelling of that base.",
       "Some letters are silent in one word but sound out in a relative. In sign the g is silent. In signal and signature you can hear it.",
@@ -11723,6 +12045,7 @@ MADE_BANKS.eng = {
   },
   "eng-common-endings-academic-words": {
     "title": "Common endings in academic words",
+    "summary": "How to choose between the endings -tion and -sion, -able and -ible, and -ance and -ence, using the verb, the whole word or a related word as a clue.",
     "card": [
       [
         "-tion",
@@ -11763,6 +12086,7 @@ MADE_BANKS.eng = {
   },
   "eng-quotations-can-be-repurposed": {
     "title": "How quotations can be repurposed",
+    "summary": "How cutting a quotation out of a longer text can change its message, and how to check it against the original source and the words around it.",
     "card": [
       "A quotation is words taken from a longer text. When it is cut out, the words around it are lost.",
       "Those lost words can change the meaning. A writer can leave out a \"but\" or a joke, so the quotation says something the speaker did not mean.",
@@ -11796,6 +12120,7 @@ MADE_BANKS.eng = {
   },
   "eng-problem-solution-compare-contrast": {
     "title": "Problem-solution and compare-contrast structures",
+    "summary": "How problem-solution and compare-contrast texts are organised, the words that often signal each, and how point by point differs from a block structure.",
     "card": [
       [
         "Problem-solution",
@@ -11838,6 +12163,7 @@ MADE_BANKS.eng = {
   },
   "eng-questioning-text": {
     "title": "Questioning a text",
+    "summary": "How to evaluate a text: whether its author knows the topic or could gain, how its purpose shapes it, whether its evidence can be checked, and what it leaves out.",
     "card": [
       "Evaluating a text means asking questions about it before you accept its ideas. A text can be popular or well made and still be one-sided or wrong.",
       ["Who", "Who made the text? Does the author know the topic, and could they gain from your agreeing?"],
@@ -11874,6 +12200,7 @@ MADE_BANKS.eng = {
   },
   "eng-persuasive-techniques-2": {
     "title": "Persuasive techniques",
+    "summary": "Five persuasive techniques and how each works on a reader: rhetorical questions, inclusive language, emotive words, repetition and expert opinion.",
     "card": [
       [
         "Rhetorical question",
@@ -11909,6 +12236,7 @@ MADE_BANKS.eng = {
   },
   "eng-news-report-structure": {
     "title": "News report structure",
+    "summary": "What the headline, lead and body of a news report each do, and how the inverted pyramid helps both readers and editors.",
     "card": [
       [
         "Headline",
@@ -11951,6 +12279,7 @@ MADE_BANKS.eng = {
   },
   "eng-revising-clarity-coherence": {
     "title": "Revising for clarity and coherence",
+    "summary": "How revising differs from proofreading, and ways to fix a draft whose ideas jump around, whose paragraphs do not link or whose sentences are vague.",
     "card": [
       "Revising means looking again at a draft to make it better. It is different from proofreading, which fixes spelling and punctuation.",
       [
@@ -11993,6 +12322,7 @@ MADE_BANKS.eng = {
   },
   "eng-language-that-builds-rapport": {
     "title": "Language that builds rapport",
+    "summary": "What rapport is, and how speakers build it through inclusive pronouns, shared humour, a friendly tone and agreement with the audience's views.",
     "card": [
       "Rapport is a feeling of connection and trust between a speaker and an audience. Speakers build it so the audience is more willing to listen and agree.",
       [
@@ -12035,6 +12365,7 @@ MADE_BANKS.eng = {
   },
   "eng-adapting-text-structure": {
     "title": "Adapting a text structure",
+    "summary": "The usual structure of persuasive texts and reports, and how writers sometimes bend it, such as by telling an argument as a story, to hold attention or surprise readers.",
     "card": [
       "Most text types have a usual structure. A persuasive text often has an opening claim, reasons and a conclusion. A report often has headings and facts in order.",
       "Writers sometimes bend that structure. They might tell an argument as a story, or present a report as a list of steps or a diary.",
@@ -12068,6 +12399,7 @@ MADE_BANKS.eng = {
   },
   "eng-condensing-information-with-noun": {
     "title": "Condensing information with noun groups",
+    "summary": "How to build a longer noun group, how nominalisation turns verbs and adjectives into nouns, and how both fit an idea inside part of a sentence.",
     "card": [
       "A noun group is a noun plus the words that describe it. It can be short, such as the dog, or long, such as the loud, scruffy dog from next door.",
       "Writers add describing words before the noun and extra detail after it. One long noun group can hold facts that would otherwise need a whole sentence.",
@@ -12101,6 +12433,7 @@ MADE_BANKS.eng = {
   },
   "eng-reference-words-cohesion": {
     "title": "Reference words and cohesion",
+    "summary": "What cohesion is, how words such as this, that and they link sentences, how an unclear reference confuses meaning, and how to use the former and the latter.",
     "card": [
       "Cohesion is how the sentences in a text link together so it reads as one piece. A reference word helps by pointing back to something already said.",
       "Words such as this, that, these, those, such, it and they stand in for an earlier idea. Writers use them so they do not repeat the same words. Example: \"The council banned plastic bags. This reduced litter.\"",
@@ -12134,6 +12467,7 @@ MADE_BANKS.eng = {
   },
   "eng-abstract-nouns-that-summarise": {
     "title": "Abstract nouns that summarise",
+    "summary": "What abstract nouns are, how one can sum up the idea in the sentence before without repeating it, and how the noun chosen can add a judgement.",
     "card": [
       "An abstract noun names an idea, not a physical thing. Examples are decision, failure, injustice and change.",
       "A writer can use one to sum up a whole idea from the sentence before. Example: The council closed the pool without asking residents. This decision angered many families.",
@@ -12162,6 +12496,7 @@ MADE_BANKS.eng = {
   },
   "eng-varying-sentence-length-vic": {
     "title": "Varying sentence length",
+    "summary": "What long and short sentences can each do in a passage, and how mixing lengths and varying how sentences begin stops writing sounding flat.",
     "card": [
       "A passage of sentences all the same length sounds flat. Mixing short and long sentences gives it rhythm and keeps a reader interested.",
       [
@@ -12201,6 +12536,7 @@ MADE_BANKS.eng = {
   },
   "eng-word-choice-mood": {
     "title": "Word choice and mood",
+    "summary": "What mood is, how words with similar meanings can feel different, how a group of related words creates one mood, and how word choices shape a writer's style.",
     "card": [
       "Mood is the feeling a passage creates in the reader, such as gloomy, peaceful or tense. Writers build it mainly through the words they choose.",
       "Words carry feelings beyond their basic meaning. \"Strolled\" and \"crept\" both mean moved, but \"strolled\" feels relaxed and \"crept\" feels secretive.",
@@ -12234,6 +12570,7 @@ MADE_BANKS.eng = {
   },
   "eng-quotation-marks-ellipses-square": {
     "title": "Quotation marks, ellipses and square brackets",
+    "summary": "When to use quotation marks, an ellipsis and square brackets when quoting, so readers can see which words are exact, cut, added or changed.",
     "card": [
       [
         "Quotation marks",
@@ -12276,6 +12613,7 @@ MADE_BANKS.eng = {
   },
   "eng-citing-sources": {
     "title": "Citing sources",
+    "summary": "What a citation is, what goes in an in-text note and in a reference list, and how leaving one out passes off another person's work as your own.",
     "card": [
       "A citation names where a writer's information or ideas came from. It gives credit to the person who made them.",
       [
@@ -12315,6 +12653,7 @@ MADE_BANKS.eng = {
   },
   "eng-lighting-colour-film": {
     "title": "Lighting and colour in film",
+    "summary": "How bright, even light, dim light with strong shadows, and warm or cold colours can affect how viewers feel about a place or character in a film.",
     "card": [
       "Filmmakers choose how a scene is lit. Lighting can tell a viewer how to feel about a place or a character.",
       [
@@ -12354,6 +12693,7 @@ MADE_BANKS.eng = {
   },
   "eng-soundtrack-silence": {
     "title": "Soundtrack and silence",
+    "summary": "What a soundtrack is, how slow, soft music and fast, loud music can affect a scene, and how filmmakers use silence and contrast.",
     "card": [
       "A soundtrack is the music and sound that plays under a film or show. It can tell the audience how to feel before a character says a word.",
       "Slow, soft music can make a scene feel sad or calm. Fast, loud music with a pounding beat can build excitement or fear.",
@@ -12382,6 +12722,7 @@ MADE_BANKS.eng = {
   },
   "eng-stereotypes-complex-characters": {
     "title": "Stereotypes and complex characters",
+    "summary": "How a stereotype differs from a complex character, shown through two versions of a teenager, and why complex characters usually make a fairer representation.",
     "card": [
       [
         "Stereotype",
@@ -12421,6 +12762,7 @@ MADE_BANKS.eng = {
   },
   "eng-representations-place-by-aboriginal": {
     "title": "Representations of place as Country",
+    "summary": "What Country is, and how Aboriginal and Torres Strait Islander authors can show ties to it through place names in their own languages, personification and detail linking place to family.",
     "card": [
       "Many Aboriginal and Torres Strait Islander authors represent place as Country. Country is the land, waters and skies a people belong to, with its plants, animals, stories and ancestors.",
       "In these texts, a place is often more than a setting. Writers may show Country as living, as family, or as something people care for and are cared for by.",
@@ -12454,6 +12796,7 @@ MADE_BANKS.eng = {
   },
   "eng-moral-positions-literature": {
     "title": "Moral positions in literature",
+    "summary": "What a moral position is, how imagery, loaded words and a narrator's tone can guide a reader's judgement, and how readers can question a text's values.",
     "card": [
       "A moral position is a view about what is right or wrong. A text can lead readers towards one without stating it outright.",
       "Authors use devices to guide judgement. Positive or negative imagery, loaded word choices and the narrator's tone can make a choice seem good or bad.",
@@ -12487,6 +12830,7 @@ MADE_BANKS.eng = {
   },
   "eng-allegory-vic": {
     "title": "Allegory",
+    "summary": "What an allegory is, how the farm animals' story in George Orwell's Animal Farm stands for the Russian Revolution, and how to read an allegory's second meaning.",
     "card": [
       "An allegory is a story with two levels. On the surface, things happen to characters. Underneath, the characters and events stand for ideas or real events.",
       "George Orwell's novel Animal Farm (1945) is a well-known allegory. Farm animals drive out their farmer, but the story stands for the Russian Revolution and the rule that followed it.",
@@ -12520,6 +12864,7 @@ MADE_BANKS.eng = {
   },
   "eng-symbolism-literature-vic": {
     "title": "Symbolism in literature",
+    "summary": "What a symbol is, how it stays a real thing in the story while pointing to an idea, and how to work out its meaning from clues.",
     "card": [
       "A symbol is an object, character, colour or setting that stands for an idea. A dove can stand for peace, and a red rose can stand for love.",
       "A symbol is still a real thing in the story. A dove is a bird on the page, and it also points to an idea beyond itself.",
@@ -12553,6 +12898,7 @@ MADE_BANKS.eng = {
   },
   "eng-aesthetic-qualities": {
     "title": "Aesthetic qualities",
+    "summary": "What aesthetic qualities are, and how the rhythm, imagery and shape of a text can make it striking and add to its meaning.",
     "card": [
       "Aesthetic qualities are the features that make a text striking or beautiful to read, such as its rhythm, imagery and shape. They also add to what the text means.",
       [
@@ -12595,6 +12941,7 @@ MADE_BANKS.eng = {
   },
   "eng-verse-novels-graphic-novels": {
     "title": "Verse novels and graphic novels",
+    "summary": "What a hybrid form is, how a verse novel tells a story through poems, and how a graphic novel combines panels, images and words.",
     "card": [
       [
         "Hybrid form",
@@ -12637,6 +12984,7 @@ MADE_BANKS.eng = {
   },
   "eng-unreliable-narrator": {
     "title": "The unreliable narrator",
+    "summary": "How a narrator can be unreliable by lying, misunderstanding or leaving things out, the clues that help readers spot this, and why writers use it.",
     "card": [
       "A narrator is the voice that tells the story. An unreliable narrator cannot be fully trusted to tell it truthfully or completely.",
       "A narrator can be unreliable in three ways: they may lie, misunderstand what is happening, or leave things out. Telling the story as I, or in past tense, does not make a narrator unreliable on its own.",
@@ -12670,6 +13018,7 @@ MADE_BANKS.eng = {
   },
   "eng-non-linear-structures": {
     "title": "Non-linear structures",
+    "summary": "What a non-linear story is, and how opening in the middle of the action, ending where it began and jumping through time can each shape a reader's understanding.",
     "card": [
       "A linear story tells events in the order they happen. A non-linear story rearranges that order to shape how readers understand it.",
       [
@@ -12712,6 +13061,7 @@ MADE_BANKS.eng = {
   },
   "eng-rhetorical-devices-speeches": {
     "title": "Rhetorical devices in speeches",
+    "summary": "How a group of three, repetition, contrast and direct address work in speeches, and the effect each has on a point or on listeners.",
     "card": [
       [
         "Group of three",
@@ -12747,6 +13097,7 @@ MADE_BANKS.eng = {
   },
   "eng-text-positions-audience": {
     "title": "How a text positions its audience",
+    "summary": "What positioning means, and how the order of information, the voices included or left out, and word choice can guide an audience's response.",
     "card": [
       "Positioning means a text leads its audience towards a particular response, such as sympathy, doubt or approval. A reader is guided, not forced, so a different reader may respond differently.",
       [
@@ -12789,6 +13140,7 @@ MADE_BANKS.eng = {
   },
   "eng-representations-concepts-over-time": {
     "title": "Representations of concepts over time",
+    "summary": "Why representations of a concept change across time and cultures, using heroes in an old tale and a recent film, and what comparing them shows about context.",
     "card": [
       "A concept is a big idea, such as heroism, family or success. Texts show it in a particular way. That way is a representation.",
       "Representations change across time and cultures, because people in different times and places value different things.",
@@ -12822,6 +13174,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-accents-dialects": {
     "title": "Writing accents and dialects",
+    "summary": "How accent differs from dialect, how writers can show each through spelling, words and grammar, and how to avoid confusing readers or mocking characters.",
     "card": [
       [
         "Accent",
@@ -12856,6 +13209,7 @@ MADE_BANKS.eng = {
   },
   "eng-spelling-plurals": {
     "title": "Spelling plurals",
+    "summary": "How to spell plurals of nouns with different endings, including s, x, sh, ch, y, f and fe, and nouns that change completely or not at all.",
     "card": [
       "Most nouns add -s, but nouns ending in s, x, sh or ch usually add -es: fox becomes foxes, church becomes churches. When ch sounds like k, just add -s: stomach becomes stomachs.",
       "If a noun ends in a consonant and then y, change the y to ies: city becomes cities. If a vowel comes before the y, just add -s: day becomes days.",
@@ -12884,6 +13238,7 @@ MADE_BANKS.eng = {
   },
   "eng-explicit-values-language": {
     "title": "Explicit values in language",
+    "summary": "What it means to state values explicitly, and how judging words show attitude, strong claims present opinions as settled and direct calls tell readers what to do.",
     "card": [
       "Values are the beliefs about what is right, wrong, good or bad that a writer holds. A writer states them explicitly when they say them outright, so the reader does not have to guess.",
       [
@@ -12926,6 +13281,7 @@ MADE_BANKS.eng = {
   },
   "eng-organising-ideas-paragraphs": {
     "title": "Organising ideas in paragraphs",
+    "summary": "How topic sentences, supporting sentences and linking words organise ideas in paragraphs, and how paragraph order works in arguments and in stories.",
     "card": [
       "A paragraph develops one main idea. It usually opens with a topic sentence that states that idea.",
       "The sentences after it support the idea with evidence, examples or explanation. They stay on the topic sentence's idea.",
@@ -12959,6 +13315,7 @@ MADE_BANKS.eng = {
   },
   "eng-contention-supporting-arguments": {
     "title": "Contention and supporting arguments",
+    "summary": "What a contention, a supporting argument and evidence each do, and how they fit together in an example about school starting times.",
     "card": [
       [
         "Contention",
@@ -12998,6 +13355,7 @@ MADE_BANKS.eng = {
   },
   "eng-rebuttal": {
     "title": "Rebuttal",
+    "summary": "What a rebuttal is, how it can answer an opposing view by pointing to missing evidence, flawed reasoning or an ignored cost, and some phrases that often signal it.",
     "card": [
       "A rebuttal is part of an argument where the writer deals with an opposing view. The writer first states what the other side says, then answers it.",
       "The answer shows why the opposing view is weak. The writer might point to missing evidence, a flaw in the reasoning, or a cost the other side ignores.",
@@ -13031,6 +13389,7 @@ MADE_BANKS.eng = {
   },
   "eng-editing-paragraphs-control": {
     "title": "Editing paragraphs for control",
+    "summary": "How to edit a paragraph in three areas: keeping it to the idea in its topic sentence, varying and correcting its sentences, and replacing vague vocabulary.",
     "card": [
       [
         "Focus",
@@ -13073,6 +13432,7 @@ MADE_BANKS.eng = {
   },
   "eng-objective-subjective-language": {
     "title": "Objective and subjective language",
+    "summary": "How to tell objective from subjective language, why reports mostly use one and reviews mostly use the other, and how a text can mix facts and opinions.",
     "card": [
       [
         "Objective",
@@ -13112,6 +13472,7 @@ MADE_BANKS.eng = {
   },
   "eng-words-australian-english-has": {
     "title": "Words Australian English has borrowed",
+    "summary": "Where some Australian English words come from: Aboriginal languages, including Guugu Yimithirr, French after the Norman conquest of England, and Greek and Latin word parts.",
     "card": [
       "Languages borrow words from each other, and English has done this for centuries. Australian English has borrowed words from many languages.",
       [
@@ -13149,6 +13510,7 @@ MADE_BANKS.eng = {
   },
   "eng-naming-techniques-analysis": {
     "title": "Naming techniques in analysis",
+    "summary": "What metalanguage is, why a precise term beats a vague label, and how one sentence of analysis can name a technique and explain its effect.",
     "card": [
       "Metalanguage is the set of terms we use to talk about language. Simile, personification, first person and alliteration are all metalanguage.",
       "Naming a technique precisely is better than a vague label. Saying \"the writer uses a simile\" tells a reader more than \"the writer uses description\".",
@@ -13182,6 +13544,7 @@ MADE_BANKS.eng = {
   },
   "eng-simile-metaphor": {
     "title": "Simile and metaphor",
+    "summary": "How similes and metaphors differ in wording, how both carry a quality from one thing to another, and why a writer picks a particular comparison.",
     "card": [
       ["Simile", "compares two things using like or as. For example, \"The new puppy was as bouncy as a spring.\""],
       [
@@ -13218,6 +13581,7 @@ MADE_BANKS.eng = {
   },
   "eng-personification": {
     "title": "Personification",
+    "summary": "What personification is, how it can make a scene vivid or set a mood, and how to spot it by checking whether a verb or feeling belongs to a person.",
     "card": [
       "Personification gives human actions or feelings to something that is not human. The thing might be an animal, an object, a place or the weather.",
       "Example: \"The old fridge groaned and complained all night.\" A fridge cannot groan or complain, but people can. The writer borrows those human actions.",
@@ -13251,6 +13615,7 @@ MADE_BANKS.eng = {
   },
   "eng-hyperbole-oxymoron": {
     "title": "Hyperbole and oxymoron",
+    "summary": "How hyperbole, deliberate exaggeration, stresses feelings such as anger or excitement and can raise a smile, and how an oxymoron's clashing words capture a mixed or hard to name feeling.",
     "card": [
       [
         "Hyperbole",
@@ -13296,6 +13661,7 @@ MADE_BANKS.eng = {
   },
   "eng-symbol-motif": {
     "title": "Symbol and motif",
+    "summary": "What a symbol and a motif are, how often each needs to appear, and how a returning image can build a theme such as grief.",
     "card": [
       [
         "Symbol",
@@ -13330,6 +13696,7 @@ MADE_BANKS.eng = {
   },
   "eng-first-person-narration": {
     "title": "First-person narration",
+    "summary": "What a first-person narrator is, how this narration can feel personal and honest, and why the reader may sense the account is one-sided or mistaken.",
     "card": [
       "A first-person narrator is a character who tells the story using I and me. Example: \"I shut the gate and felt my stomach tighten.\"",
       "The reader gets close to the narrator's thoughts and feelings, so the story can feel personal and honest.",
@@ -13363,6 +13730,7 @@ MADE_BANKS.eng = {
   },
   "eng-second-person-third-person": {
     "title": "Second-person and third-person narration",
+    "summary": "How second-person narration speaks to the reader, how third-person narration sits outside the story, and what limited and omniscient narrators can reveal.",
     "card": [
       [
         "Second person",
@@ -13403,6 +13771,7 @@ MADE_BANKS.eng = {
   },
   "eng-narrator-focaliser": {
     "title": "Narrator and focaliser",
+    "summary": "What the narrator and the focaliser are, how they can be different, and how switching focalisers between chapters can show the same events in two ways.",
     "card": [
       ["Narrator", "The narrator is the voice that tells the story. The reader hears the story in this voice."],
       [
@@ -13439,6 +13808,7 @@ MADE_BANKS.eng = {
   },
   "eng-tense-order-events": {
     "title": "Tense and the order of events",
+    "summary": "The feel of present and past tense in a story, how a flashback can explain a character's actions, and how a jump forward can build suspense or reveal later events.",
     "card": [
       [
         "Present tense",
@@ -13484,6 +13854,7 @@ MADE_BANKS.eng = {
   },
   "eng-direct-indirect-characterisation": {
     "title": "Direct and indirect characterisation",
+    "summary": "The difference between telling readers what a character is like and showing it through speech, actions, thoughts and other characters' reactions, and why showing can feel more lifelike.",
     "card": [
       ["Direct", "the writer tells the reader what a character is like. Example: \"Leo was a generous boy.\""],
       [
@@ -13520,6 +13891,7 @@ MADE_BANKS.eng = {
   },
   "eng-flat-round-static-dynamic": {
     "title": "Flat, round, static and dynamic characters",
+    "summary": "How a complex round character who can surprise readers differs from a flat one with only one or two traits, and how static and dynamic characters differ over a story.",
     "card": [
       [
         "Flat",
@@ -13560,6 +13932,7 @@ MADE_BANKS.eng = {
   },
   "eng-stereotypes-archetypes": {
     "title": "Stereotypes and archetypes",
+    "summary": "The difference between a stereotype and an archetype, why stereotypes can be unfair, and how writers often add detail to make such characters feel real.",
     "card": [
       [
         "Stereotype",
@@ -13599,6 +13972,7 @@ MADE_BANKS.eng = {
   },
   "eng-protagonist-antagonist": {
     "title": "Protagonist and antagonist",
+    "summary": "What protagonists and antagonists are, including antagonists that are forces such as a storm or a society's rules, and how the conflict between the two drives a plot.",
     "card": [
       [
         "Protagonist",
@@ -13638,6 +14012,7 @@ MADE_BANKS.eng = {
   },
   "eng-narrative-structure-2-nsw": {
     "title": "Narrative structure",
+    "summary": "The stages of a narrative, orientation, complication, rising action, climax and resolution, and what happens to the characters' problem in each one.",
     "card": [
       [
         "Orientation",
@@ -13672,6 +14047,7 @@ MADE_BANKS.eng = {
   },
   "eng-setting-subplot": {
     "title": "Setting and subplot",
+    "summary": "What setting and subplot are, how a place and time can feel tense or relaxed, and how a subplot often adds to the main plot's ideas.",
     "card": [
       ["Setting", "the time and place of a story. It can be a season, a decade, a town or a single room."],
       "Setting shapes mood, the feeling a reader gets. A dark, empty street at midnight feels tense. A sunny beach in summer feels relaxed.",
@@ -13708,6 +14084,7 @@ MADE_BANKS.eng = {
   },
   "eng-genre-conventions": {
     "title": "Genre conventions",
+    "summary": "What a genre and its conventions are, with patterns often found in mystery and fantasy, and how readers learn conventions and use them to predict what will happen.",
     "card": [
       "A genre is a group of texts that share patterns. Mystery, fantasy and science fiction are all genres.",
       "These shared patterns are called conventions. They can be in the plot, the setting, the types of character and the language.",
@@ -13741,6 +14118,7 @@ MADE_BANKS.eng = {
   },
   "eng-breaking-mixing-genres": {
     "title": "Breaking and mixing genres",
+    "summary": "How writers surprise readers by going against a genre's conventions or blending two genres, and why both depend on readers knowing the expected patterns.",
     "card": [
       "A genre has patterns that readers expect, such as a detective who solves the crime in a mystery. Writers can play with these patterns to surprise readers.",
       [
@@ -13780,6 +14158,7 @@ MADE_BANKS.eng = {
   },
   "eng-adaptation-appropriation": {
     "title": "Adaptation and appropriation",
+    "summary": "How adaptation differs from appropriation, what each keeps or changes from the original text, and what readers who know the original can compare.",
     "card": [
       [
         "Adaptation",
@@ -13814,6 +14193,7 @@ MADE_BANKS.eng = {
   },
   "eng-texts-are-valued": {
     "title": "Why texts are valued",
+    "summary": "Three common reasons people value a text: what it says about life, how well it uses language, and what it does for a community.",
     "card": [
       "People value a text for different reasons. Three common ones are its ideas, its style and what it does in society.",
       [
@@ -13856,6 +14236,7 @@ MADE_BANKS.eng = {
   },
   "eng-clauses-phrases": {
     "title": "Clauses and phrases",
+    "summary": "How to tell a clause from a phrase by looking for a subject and a verb, and a main clause from a subordinate clause that cannot stand alone.",
     "card": [
       [
         "Clause",
@@ -13888,6 +14269,7 @@ MADE_BANKS.eng = {
   },
   "eng-four-sentence-types": {
     "title": "The four sentence types",
+    "summary": "What declarative, interrogative, imperative and exclamatory sentences do, and the punctuation or wording that marks them.",
     "card": [
       [
         "Declarative",
@@ -13933,6 +14315,7 @@ MADE_BANKS.eng = {
   },
   "eng-adjectival-adverbial-clauses": {
     "title": "Adjectival and adverbial clauses",
+    "summary": "What adjectival and adverbial clauses do, the words that often start them, where they sit in a sentence, and when an adverbial clause needs a comma.",
     "card": [
       [
         "Adjectival clause",
@@ -13972,6 +14355,7 @@ MADE_BANKS.eng = {
   },
   "eng-commas-brackets": {
     "title": "Commas and brackets",
+    "summary": "How to use commas in lists, after an opening clause and around extra information in the middle of a sentence, and how pairs of brackets do a similar job.",
     "card": [
       [
         "List",
@@ -14017,6 +14401,7 @@ MADE_BANKS.eng = {
   },
   "eng-colons-semicolons": {
     "title": "Colons and semicolons",
+    "summary": "How to use a colon after a complete sentence to add a list, explanation or example, and a semicolon in place of a joining word between two closely related sentences.",
     "card": [
       [
         "Colon",
@@ -14062,6 +14447,7 @@ MADE_BANKS.eng = {
   },
   "eng-punctuating-quotations": {
     "title": "Punctuating quotations",
+    "summary": "How to use quotation marks around exact words from a text, weave a short quotation into your own sentence, and keep your own ideas outside the marks.",
     "card": [
       "Quotation marks go around the exact words taken from a text. Every word inside them must match the original, with nothing changed.",
       "A short quotation can be woven into your own sentence. Example: Mia describes the old house as \"silent and cold\" when she first enters.",
@@ -14095,6 +14481,7 @@ MADE_BANKS.eng = {
   },
   "eng-spelling-with-prefixes-suffixes": {
     "title": "Spelling with prefixes and suffixes",
+    "summary": "What prefixes, roots and suffixes do in a word, how a prefix leaves the base word's spelling alone, and when to drop or keep a silent e before a suffix.",
     "card": [
       [
         "Prefix",
@@ -14124,6 +14511,7 @@ MADE_BANKS.eng = {
   },
   "eng-three-purposes-writing": {
     "title": "Three purposes for writing",
+    "summary": "What imaginative, informative and persuasive texts aim to do, an example or two of each, and how purpose shapes a text's structure and language.",
     "card": [
       [
         "Imaginative",
@@ -14161,6 +14549,7 @@ MADE_BANKS.eng = {
   },
   "eng-introductions-thesis-statements": {
     "title": "Introductions and thesis statements",
+    "summary": "How an introduction orients the reader, what a thesis is and how each paragraph should support it, and how a thesis differs from a topic alone.",
     "card": [
       "An introduction is the opening of a text. It orients the reader to the topic, so they know what the text is about.",
       "An introduction also gives a thesis. A thesis is a clear statement of the writer's position or argument.",
@@ -14194,6 +14583,7 @@ MADE_BANKS.eng = {
   },
   "eng-conclusions-2": {
     "title": "Conclusions",
+    "summary": "How to end an analytical or persuasive text by restating the position without copying the introduction and summing up reasons briefly, and why new points belong in a body paragraph.",
     "card": [
       "A conclusion is the last paragraph of an analytical or persuasive text. It draws the argument together so the reader finishes with a clear sense of the writer's position.",
       "It restates the position in fresh words. Do not copy whole sentences from the introduction. Say the same idea in a new way.",
@@ -14227,6 +14617,7 @@ MADE_BANKS.eng = {
   },
   "eng-counterargument-rebuttal": {
     "title": "Counterargument and rebuttal",
+    "summary": "What a counterargument and a rebuttal are, phrases that often start each one, and how dealing fairly with the other side can make a persuasive text more convincing.",
     "card": [
       [
         "Counterargument",
@@ -14266,6 +14657,7 @@ MADE_BANKS.eng = {
   },
   "eng-poetic-forms": {
     "title": "Poetic forms",
+    "summary": "The features of haiku, limericks, ballads and free verse, and what each form suits or allows, from a single image to a funny story or a tale.",
     "card": [
       [
         "Haiku",
@@ -14301,6 +14693,7 @@ MADE_BANKS.eng = {
   },
   "eng-retelling-from-another-viewpoint": {
     "title": "Retelling from another viewpoint",
+    "summary": "How changing the viewpoint, the ending or the form of a story changes what the reader knows and feels, the message, or how it is told.",
     "card": [
       "A retelling changes a story on purpose. A writer can tell it from a different character's view, change the ending, or move it into a new form, such as a diary entry or a script.",
       [
@@ -14343,6 +14736,7 @@ MADE_BANKS.eng = {
   },
   "eng-visual-techniques-nsw": {
     "title": "Visual techniques",
+    "summary": "What salience, colour, framing, vectors and gaze are in an image, and how each one can draw the eye, set a mood or show a setting.",
     "card": [
       [
         "Salience",
@@ -14388,6 +14782,7 @@ MADE_BANKS.eng = {
   },
   "eng-speaking-audience": {
     "title": "Speaking to an audience",
+    "summary": "How volume, pace, tone, emphasis, pauses, gesture and eye contact shape the way an audience responds, and how speakers choose them to suit a purpose.",
     "card": [
       [
         "Voice",
@@ -14430,6 +14825,7 @@ MADE_BANKS.eng = {
   },
   "eng-planning-audience-purpose": {
     "title": "Planning for audience and purpose",
+    "summary": "How audience, purpose and form guide what you write and the words you choose, and how a short plan helps sort ideas into a logical order.",
     "card": [
       [
         "Audience",
@@ -14472,6 +14868,7 @@ MADE_BANKS.eng = {
   },
   "eng-drafting-editing-proofreading": {
     "title": "Drafting, editing and proofreading",
+    "summary": "What to do at each stage of writing, from a rough first version to checking spelling, punctuation and grammar, and why proofreading comes after editing.",
     "card": [
       [
         "Drafting",
@@ -14509,6 +14906,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-feedback": {
     "title": "Using feedback",
+    "summary": "Where feedback on a draft can come from, what to notice in a model text, how a classmate may see problems you miss, and what to ask when you reflect.",
     "card": [
       "Feedback shows how a draft compares with what it should be. It can come from the task, a model text or a classmate.",
       [
@@ -14548,6 +14946,7 @@ MADE_BANKS.eng = {
   },
   "eng-representation-as-construction": {
     "title": "Representation as construction",
+    "summary": "How composers build a version of the world through what they include, leave out and present, and how context, creative aims and sometimes unnoticed assumptions shape it.",
     "card": [
       "Representation is the way a text presents a person, group, place, event or idea. A text does not show the world as it simply is. Its composer builds a version of it.",
       "Every text is a construction. The composer chooses what to include, what to leave out, and how to present it, through choices of words, images, order and viewpoint.",
@@ -14581,6 +14980,7 @@ MADE_BANKS.eng = {
   },
   "eng-using-subverting-conventions": {
     "title": "Using and subverting conventions",
+    "summary": "What conventions are, as in fairy tales and news reports, and why composers follow them, change them for a new purpose, or break them to surprise or make a point.",
     "card": [
       "Conventions are the expected patterns of a form or genre. A fairy tale often opens with \"once upon a time\" and ends happily. A news report opens with the most important facts.",
       [
@@ -14623,6 +15023,7 @@ MADE_BANKS.eng = {
   },
   "eng-nonfiction-that-tells-story": {
     "title": "Nonfiction that tells a story",
+    "summary": "How memoir and feature journalism often borrow scene, dialogue and character from fiction, and which choices the writer still makes while staying true to fact.",
     "card": [
       "Some nonfiction tells true events in the way a story does. Memoir (a writer's account of their own life) and feature journalism (a long, in-depth news article) often do this.",
       "Writers borrow fiction techniques: scene (an event shown moment by moment), dialogue, and character (a real person shown through actions and words). These help readers picture and care about what happened.",
@@ -14656,6 +15057,7 @@ MADE_BANKS.eng = {
   },
   "eng-metafiction": {
     "title": "Metafiction",
+    "summary": "What metafiction is, common methods such as a narrator who discusses how the story is told, and how it can make readers think about how stories are built.",
     "card": [
       "Metafiction is writing that draws attention to the fact that it is a made-up text. It reminds the reader that they are reading a story.",
       "Common methods include a narrator who speaks to the reader about how the story is being told, a character who knows they are in a story, or a text that comments on its own plot or writing.",
@@ -14689,6 +15091,7 @@ MADE_BANKS.eng = {
   },
   "eng-omniscient-limited-narration": {
     "title": "Omniscient and limited narration",
+    "summary": "What omniscient and limited third-person narrators can know and show, and how a close or far narrative distance gives a character's feelings or a view from outside.",
     "card": [
       [
         "Omniscient",
@@ -14731,6 +15134,7 @@ MADE_BANKS.eng = {
   },
   "eng-unreliable-narrators": {
     "title": "Unreliable narrators",
+    "summary": "What an unreliable narrator is, how gaps between the narrator's account and the details reveal one, and how lying, misreading events or strong feelings can cause it.",
     "card": [
       "An unreliable narrator is a narrator the reader cannot fully trust. Readers spot one by noticing gaps between what the narrator says and what the details show.",
       ["Lies", "the narrator knowingly gives a false account to hide something or to look good."],
@@ -14767,6 +15171,7 @@ MADE_BANKS.eng = {
   },
   "eng-multiple-narrators": {
     "title": "Multiple narrators",
+    "summary": "How a text can be told by several narrators in turn, why each gives a partial view, and what a reader learns where their accounts agree or differ.",
     "card": [
       "Some texts are told by several narrators in turn. A novel might hand each chapter to a different character, who tells that part in their own voice.",
       "Each narrator gives a partial view. They only know what they have seen, heard or been told, and they tell it through their own feelings and beliefs.",
@@ -14800,6 +15205,7 @@ MADE_BANKS.eng = {
   },
   "eng-author-persona": {
     "title": "Author and persona",
+    "summary": "The difference between the real person who writes a text and the voice that speaks inside it, and how to name the persona in analysis.",
     "card": [
       [
         "Author",
@@ -14839,6 +15245,7 @@ MADE_BANKS.eng = {
   },
   "eng-direct-indirect-free-indirect": {
     "title": "Direct, indirect and free indirect speech",
+    "summary": "How direct, indirect and free indirect speech differ in wording and punctuation, and how close each one brings a reader to a character's voice or mind.",
     "card": [
       [
         "Direct speech",
@@ -14884,6 +15291,7 @@ MADE_BANKS.eng = {
   },
   "eng-foil-characters": {
     "title": "Foil characters",
+    "summary": "What a foil is, why it can be a friend, sibling or rival and not only an enemy, and how to spot one by looking for contrasting qualities.",
     "card": [
       "A foil is a character whose qualities contrast with those of another character, usually the main one. The two are set side by side so the differences are easy to see.",
       "The contrast makes the main character's traits stand out. A reckless friend beside a cautious hero makes the hero's caution seem stronger.",
@@ -14917,6 +15325,7 @@ MADE_BANKS.eng = {
   },
   "eng-internal-external-conflict": {
     "title": "Internal and external conflict",
+    "summary": "How struggles with another person, society or nature differ from struggles inside a character's mind, and how both kinds move the plot forward.",
     "card": [
       [
         "External conflict",
@@ -14956,6 +15365,7 @@ MADE_BANKS.eng = {
   },
   "eng-characters-values": {
     "title": "Characters and values",
+    "summary": "How characters can reflect, challenge or undermine the values of their world, and how a character's reward or suffering can suggest the text's own view.",
     "card": [
       [
         "Reflect",
@@ -14993,6 +15403,7 @@ MADE_BANKS.eng = {
   },
   "eng-building-character-through-narration": {
     "title": "Building character through narration",
+    "summary": "How focalisation, the eyes and mind a story is seen through, and direct or indirect speech guide a reader to trust, pity or doubt a character.",
     "card": [
       [
         "Focalisation",
@@ -15038,6 +15449,7 @@ MADE_BANKS.eng = {
   },
   "eng-blending-subjective-objective-voice": {
     "title": "Blending subjective and objective voice",
+    "summary": "How to recognise objective and subjective voice, and why writers of arguments move between them to build trust or move the reader.",
     "card": [
       [
         "Objective voice",
@@ -15077,6 +15489,7 @@ MADE_BANKS.eng = {
   },
   "eng-satire-parody": {
     "title": "Satire and parody",
+    "summary": "What satire and parody are, how a text can be both at once, and how their aims differ, since a parody does not have to criticise anything serious.",
     "card": [
       [
         "Satire",
@@ -15116,6 +15529,7 @@ MADE_BANKS.eng = {
   },
   "eng-logical-fallacies": {
     "title": "Logical fallacies",
+    "summary": "What a logical fallacy is, and how three of them work: attacking the person, false choice and slippery slope.",
     "card": [
       "A logical fallacy is a flaw in reasoning. The argument may sound convincing, but its conclusion does not follow from what is offered as support.",
       [
@@ -15153,6 +15567,7 @@ MADE_BANKS.eng = {
   },
   "eng-questioning-text-s-authority": {
     "title": "Questioning a text's authority",
+    "summary": "What gives a text authority, such as named experts, data and original records, and how other texts on the topic can support its claims or weaken a reader's trust.",
     "card": [
       "A text's authority is how much a reader trusts it as a source of truth or expert opinion. That trust is not fixed. A reader can test it.",
       [
@@ -15195,6 +15610,7 @@ MADE_BANKS.eng = {
   },
   "eng-authority-interactive-texts": {
     "title": "Authority in interactive texts",
+    "summary": "How control over meaning in games, social media and websites is shared between makers, users and algorithms, compared with a book or a film.",
     "card": [
       "In a book or a film, the maker controls what every reader or viewer sees. The maker holds most of the authority over the meaning.",
       "Interactive texts, such as games, social media and websites, respond to the people who use them. Users make choices, post, comment and share, and these actions change what appears.",
@@ -15228,6 +15644,7 @@ MADE_BANKS.eng = {
   },
   "eng-style-purpose": {
     "title": "Style and purpose",
+    "summary": "How word choice, sentence patterns, imagery and form may suit texts that persuade, inform, entertain or move, and how sentence length can shape a reader's response.",
     "card": [
       "Style is the way a text is written: its word choice, sentence patterns, imagery and form. Every writer makes these choices to suit a purpose.",
       "A text meant to persuade may use strong, emotive words, short punchy sentences and direct questions. A text meant to inform may use plain, exact words and calm, clear sentences.",
@@ -15261,6 +15678,7 @@ MADE_BANKS.eng = {
   },
   "eng-signature-style": {
     "title": "A signature style",
+    "summary": "What a creator's signature style is, the repeated subjects, structures, images or techniques it can come from, and how to describe one using more than one work.",
     "card": [
       "A signature style is a way of writing or filmmaking that you can recognise across many of a creator's works. It is a pattern across works, not a choice made in one text.",
       "The pattern can come from repeated subjects, such as lonely teenagers. It can also come from repeated structures, images or techniques, such as endings that circle back to the opening.",
@@ -15294,6 +15712,7 @@ MADE_BANKS.eng = {
   },
   "eng-literary-movements": {
     "title": "Literary movements",
+    "summary": "What a literary movement is, and the periods and features of Romantic, Gothic, Realist and Modernist writing.",
     "card": [
       "A literary movement is a group of texts from one period that share a style. Writers in a movement often respond to the same ideas and events of their time.",
       [
@@ -15323,6 +15742,7 @@ MADE_BANKS.eng = {
   },
   "eng-genre-values": {
     "title": "Genre and values",
+    "summary": "How a genre's usual heroes, villains, endings and absences can carry values, and the questions to ask to read a text for them.",
     "card": [
       "A genre is a group of texts that share conventions, such as the typical characters, settings, plots and endings of a western, a fairy tale or a crime story.",
       "Conventions are not neutral. Each one can carry a value, a belief about what matters or who deserves respect. Who becomes the hero, who is the villain and who is left out all send a message.",
@@ -15356,6 +15776,7 @@ MADE_BANKS.eng = {
   },
   "eng-genres-change": {
     "title": "How genres change",
+    "summary": "How genres change with audiences and values, by moving conventions to a new form, setting or time, mixing two genres in one text, or twisting expected patterns on purpose.",
     "card": [
       "A genre is a group of texts that share conventions, such as the usual characters, settings and plot of a detective story. Genres do not stay fixed. They change as audiences and values change.",
       [
@@ -15398,6 +15819,7 @@ MADE_BANKS.eng = {
   },
   "eng-connections-between-texts": {
     "title": "Connections between texts",
+    "summary": "Three ways texts can be linked, through a shared theme, a shared form or a reference, and how comparing them can deepen understanding of both texts and their cultures.",
     "card": [
       "Reading texts against each other is called making connections between texts. The link can be a shared theme, a shared form or a reference.",
       [
@@ -15435,6 +15857,7 @@ MADE_BANKS.eng = {
   },
   "eng-text-s-reputation-changes": {
     "title": "How a text's reputation changes",
+    "summary": "Why a text can be praised in one time and questioned in another when its words usually stay the same, and how to explain a change in reputation.",
     "card": [
       "A text's reputation is how it is judged by readers and critics. It can be praised or criticised when it first appears.",
       "Later readers can judge the same text differently. A text once ignored may be praised, and a text once admired may be questioned.",
@@ -15468,6 +15891,7 @@ MADE_BANKS.eng = {
   },
   "eng-varying-sentence-length": {
     "title": "Varying sentence length",
+    "summary": "How short sentences in a run build tension or speed, how long ones can slow readers for detail or reflection, and how a short sentence can stand out after them.",
     "card": [
       "Sentence length controls pace, which is how fast a reader moves through a text. Short sentences read quickly. Long sentences read more slowly.",
       [
@@ -15507,6 +15931,7 @@ MADE_BANKS.eng = {
   },
   "eng-subject-verb-agreement": {
     "title": "Subject-verb agreement",
+    "summary": "How to match a verb to its subject, including finding the head noun in a long noun group and choosing a verb for collective nouns such as team.",
     "card": [
       "A verb must agree with its subject. A singular subject takes a singular verb (\"the dog barks\"). A plural subject takes a plural verb (\"the dogs bark\").",
       "Find the subject by asking who or what does the action or is described. Words that come between the subject and the verb do not change it.",
@@ -15540,6 +15965,7 @@ MADE_BANKS.eng = {
   },
   "eng-choosing-passive-voice": {
     "title": "Choosing the passive voice",
+    "summary": "How to form the passive voice, and why writers choose it: to focus on what happened, sound impersonal and formal, or hide who was responsible.",
     "card": [
       ["Active", "the doer comes first. \"The storm destroyed the jetty.\" The subject does the action."],
       [
@@ -15576,6 +16002,7 @@ MADE_BANKS.eng = {
   },
   "eng-punctuation-effect": {
     "title": "Punctuation for effect",
+    "summary": "How a colon, a semicolon and an ellipsis can each change the way a reader moves through a sentence, and why not every colon sets up a surprise.",
     "card": [
       [
         "Colon",
@@ -15618,6 +16045,7 @@ MADE_BANKS.eng = {
   },
   "eng-sustaining-argument": {
     "title": "Sustaining an argument",
+    "summary": "How a topic sentence links a paragraph to the writer's position, how evidence and analysis support its point, and how a new reason or stronger consequence can grow the argument.",
     "card": [
       "A thesis states the writer's position. Each body paragraph then develops one part of that position.",
       "A topic sentence opens a body paragraph. It names the paragraph's main point and links back to the thesis, often by repeating its main ideas in new words.",
@@ -15651,6 +16079,7 @@ MADE_BANKS.eng = {
   },
   "eng-writing-from-research": {
     "title": "Writing from research",
+    "summary": "Where reliable facts for informative writing usually come from, such as universities or museums, how headings or topic sentences help readers follow them, and why writers name their sources.",
     "card": [
       "Informative writing explains a topic using facts. The facts come from research, not from the writer's opinion.",
       "Choose reliable sources. These are usually written by experts or trusted organisations, such as a university, a government agency or a museum, and can be checked against other sources.",
@@ -15684,6 +16113,7 @@ MADE_BANKS.eng = {
   },
   "eng-camera-shots": {
     "title": "Camera shots",
+    "summary": "What a long shot, a mid shot and a close-up each frame, and how a filmmaker's choice of shot guides what the viewer notices.",
     "card": [
       [
         "Long shot",
@@ -15726,6 +16156,7 @@ MADE_BANKS.eng = {
   },
   "eng-mise-en-sc-ne": {
     "title": "Mise-en-scène and lighting",
+    "summary": "What mise-en-scène includes, how costume, props and position in the frame can suggest character and relationships, and how harsh or soft light sets a mood.",
     "card": [
       [
         "Mise-en-scène",
@@ -15760,6 +16191,7 @@ MADE_BANKS.eng = {
   },
   "eng-sound-editing-film": {
     "title": "Sound and editing in film",
+    "summary": "The difference between diegetic sound, which characters could hear, and non-diegetic sound, which only the audience hears, and how slow or quick cuts can affect mood.",
     "card": [
       [
         "Diegetic sound",
@@ -15799,6 +16231,7 @@ MADE_BANKS.eng = {
   },
   "eng-sonnet-other-fixed-forms": {
     "title": "The sonnet and other fixed forms",
+    "summary": "What a fixed form is, the features of a sonnet, including two well-known types and the turn many have, and how free verse differs.",
     "card": [
       "A fixed form is a poem built to a set pattern, such as a set number of lines or a set rhyme scheme. The pattern gives shape to the poet's idea.",
       [
@@ -15841,6 +16274,7 @@ MADE_BANKS.eng = {
   },
   "eng-rhythm-metre-enjambment": {
     "title": "Rhythm, metre and enjambment",
+    "summary": "What rhythm, metre and enjambment are in poetry, how stressed and unstressed syllables create a beat, and how enjambment can build pace or surprise.",
     "card": [
       [
         "Rhythm",
@@ -15883,6 +16317,7 @@ MADE_BANKS.eng = {
   },
   "eng-conventions-drama": {
     "title": "Conventions of drama",
+    "summary": "What a soliloquy, an aside and stage directions are, and how they help a playwright show what a character thinks and feels.",
     "card": [
       [
         "Soliloquy",
@@ -15915,6 +16350,7 @@ MADE_BANKS.eng = {
   },
   "eng-delivering-speech": {
     "title": "Delivering a speech",
+    "summary": "How intonation, emphasis, pauses, pace and signposting work in a speech, and why listeners need help to follow where they are in an argument.",
     "card": [
       [
         "Intonation",
@@ -15955,6 +16391,7 @@ MADE_BANKS.eng = {
   },
   "eng-judging-sources": {
     "title": "Judging sources",
+    "summary": "Four checks for a reliable source: a named author with expertise, a recent enough date, a purpose beyond selling or persuading, and support from other sources.",
     "card": [
       [
         "Author",
@@ -16000,6 +16437,7 @@ MADE_BANKS.eng = {
   },
   "eng-revising-reader": {
     "title": "Revising for a reader",
+    "summary": "How to reread a draft as your audience would, marking sentences that are unclear, claims that need evidence and parts that can be cut.",
     "card": [
       "Revising means rereading your draft as your audience would. Read it as someone who has not seen your plan and knows only what is on the page.",
       ["Unclear", "mark any sentence where a reader might have to stop and guess what you mean. Fix these first."],
@@ -16036,6 +16474,7 @@ MADE_BANKS.eng = {
   },
   "eng-reflecting-your-own-style": {
     "title": "Reflecting on your own style",
+    "summary": "What style includes, from word choice to tone, how rereading shows your habits, when a repeated choice can dull your writing, and setting a goal for your next piece.",
     "card": [
       "Style is the pattern of choices you make as a writer. It includes the words you pick, how long your sentences are, your tone and the techniques you reach for.",
       "To notice your style, reread your own work and ask what you do often. You might open with a question, write mostly short sentences or lean on the same linking words.",
