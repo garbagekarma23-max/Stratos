@@ -96,8 +96,16 @@ const lead = (p, scope) => p.evaluate(s => {
     first: el === el.parentElement.firstElementChild, wide: Math.max(document.scrollingElement.scrollWidth - innerWidth, el.scrollWidth - el.clientWidth)};
 }, scope);
 
+// Serves the page with NSW Economics' first point as it was before its summary, to check a point with none.
+const noSummary = ctx => ctx.route(/\/v2\.html/, async r => {
+  const res = await r.fetch(), body = await res.text();
+  const out = body.replace(/(\{id: 'c1p1', title: '[^']*',) summary: '(?:[^'\\]|\\.)*',/, '$1');
+  if (out === body) throw new Error('noSummary found no summary on c1p1 to take out');
+  await r.fulfill({response: res, body: out});
+});
+
 for (const scheme of ['light', 'dark']) {
-  const {b, p, errs} = await open({w: SHOTS_ONLY ? 390 : 360, h: SHOTS_ONLY ? 844 : 760, scheme});
+  const {b, p, errs} = await open({w: SHOTS_ONLY ? 390 : 360, h: SHOTS_ONLY ? 844 : 760, scheme, route: noSummary});
   await useCourse(p, PILOT);
   // Learn: the first point of chapter 2 (Quadratic functions), whose summary has maths in it.
   await press(p, 'learnch', {ch: 'nsw-mat-adv-11-1-2'}); await p.waitForTimeout(400);
@@ -122,7 +130,7 @@ for (const scheme of ['light', 'dark']) {
   }
   await p.click('#sheetClose'); await p.waitForTimeout(100);
   if (!SHOTS_ONLY) {
-    // NSW Economics has no summaries yet: its cards and sheets show no lead line.
+    // The page is served with the summary of c1p1 taken out (noSummary), so its sheet shows no lead line.
     await useCourse(p, 'eco');
     await press(p, 'point', {p: 'c1p1'}); await p.waitForTimeout(200);
     check(!(await p.locator('#sheetBody .lead').count()) && await p.locator('#sheetBody .lines > p').count() > 2, scheme + ': a point with no summary shows its card with no lead line', R);
