@@ -7900,6 +7900,7 @@ MADE_BANKS.bus = {
   },
   "bus-types-business": {
     "title": "Types of business",
+    "summary": "Who owns a sole trader, a partnership and a private or public listed company, when liability is unlimited or limited, and which businesses have aims as well as profit.",
     "card": [
       [
         "Sole trader",
@@ -7937,6 +7938,7 @@ MADE_BANKS.bus = {
   },
   "bus-social-enterprises": {
     "title": "Social enterprises",
+    "summary": "What a social enterprise is, where most of its profit goes, why it still needs to earn enough, and how it differs from a charity relying mainly on donations.",
     "card": [
       "A social enterprise is a business that trades to meet a social or environmental purpose. It sells goods or services, as other businesses do.",
       "Most of its profit goes back into that purpose, such as training people or protecting the environment. Little is paid out to owners.",
@@ -7970,6 +7972,7 @@ MADE_BANKS.bus = {
   },
   "bus-government-business-enterprises": {
     "title": "Government business enterprises",
+    "summary": "What a government business enterprise is, the services it may provide, such as mail, water or public transport, who it often serves, and where its profit can go.",
     "card": [
       "A government business enterprise (GBE) is a business owned by a government. This can be the federal, a state or a local government. Australia Post, owned by the Australian Government, is one example.",
       "A GBE exists to provide a service the government wants provided, such as mail, water or public transport. It often serves everyone, even places where a private business might not make money.",
@@ -8003,6 +8006,7 @@ MADE_BANKS.bus = {
   },
   "bus-business-objectives-unit-3": {
     "title": "Business objectives",
+    "summary": "What business objectives are, covering profit, market share, efficiency, effectiveness, social need and shareholder expectations, and how they guide managers' decisions.",
     "card": [
       "A business objective is a goal the business sets to work towards. Objectives guide the decisions managers make.",
       [
@@ -8040,6 +8044,7 @@ MADE_BANKS.bus = {
   },
   "bus-management-styles": {
     "title": "Management styles",
+    "summary": "How the autocratic, persuasive, consultative, participative and laissez-faire management styles differ in who makes the decision and how staff are involved.",
     "card": [
       "A management style is the way a manager makes decisions and deals with staff. The styles run along a line, and staff get more say at each step.",
       [
@@ -8069,6 +8074,7 @@ MADE_BANKS.bus = {
   },
   "bus-choosing-management-style": {
     "title": "Choosing a management style",
+    "summary": "When a manager might decide alone or give staff more say, depending on how urgent or risky the task is, staff experience and the manager's own beliefs and habits.",
     "card": [
       "No single management style is best in every case. A manager chooses a style to suit the situation.",
       [
@@ -8111,6 +8117,7 @@ MADE_BANKS.bus = {
   },
   "bus-management-skills-2": {
     "title": "Management skills",
+    "summary": "What communicating, delegating, planning, decision-making, leading and interpersonal skills each involve, and which ones a style that gives staff more say leans on.",
     "card": [
       "Communicating is passing on information clearly and listening to staff. Delegating is giving a task, and the authority to do it, to another person.",
       "Planning is setting goals and deciding the steps and resources needed to reach them. Decision-making is choosing between options.",
@@ -8134,6 +8141,7 @@ MADE_BANKS.bus = {
   },
   "bus-corporate-culture-unit-3": {
     "title": "Corporate culture",
+    "summary": "What official and real corporate culture are, how they may differ, and what managers can use to shape culture, such as bonuses, logos, awards and their own behaviour.",
     "card": [
       ["Official culture", "the values a business states, such as in a mission statement or on its website."],
       ["Real culture", "how staff actually behave day to day. It may match the official culture or differ from it."],
@@ -8167,6 +8175,7 @@ MADE_BANKS.bus = {
   },
   "bus-training-options": {
     "title": "Training options",
+    "summary": "What on-the-job training, such as shadowing, and off-the-job training, such as a TAFE course, involve, and how their usual cost, teaching and time away from duties differ.",
     "card": [
       [
         "On-the-job",
@@ -8201,6 +8210,7 @@ MADE_BANKS.bus = {
   },
   "bus-performance-management-2": {
     "title": "Performance management",
+    "summary": "What performance management is and aims to do, and how management by objectives, appraisal, self-evaluation and observation each check an employee's work.",
     "card": [
       "Performance management is how a business sets goals for staff, then measures how well each person meets them. It aims to lift the work of individuals and so of the whole business.",
       [
@@ -8238,6 +8248,7 @@ MADE_BANKS.bus = {
   },
   "bus-termination-management": {
     "title": "Termination management",
+    "summary": "How resignation, retirement, redundancy and dismissal differ in who ends the job and why, and a business's duty to manage termination fairly and follow the law.",
     "card": [
       "Termination is when employment ends. A business must manage it fairly and follow the law, whoever ends the job.",
       [
@@ -8275,6 +8286,7 @@ MADE_BANKS.bus = {
   },
   "bus-entitlements-transition": {
     "title": "Entitlements and transition",
+    "summary": "What a departing employee may be owed, from unpaid wages and annual leave to long service leave and redundancy pay, and how transition support such as outplacement helps.",
     "card": [
       "Entitlements are what a departing employee is owed by law or by their contract. They include unpaid wages and accrued (built up) annual leave that has not been taken.",
       "Long service leave may also be owed, depending on how long the person worked for the business and the rules that apply to them.",
@@ -8308,6 +8320,7 @@ MADE_BANKS.bus = {
   },
   "bus-roles-workplace-relations": {
     "title": "Roles in workplace relations",
+    "summary": "What employees, HR managers, unions, employer associations and the Fair Work Commission each do in workplace relations, from raising concerns to approving enterprise agreements.",
     "card": [
       [
         "Employees",
@@ -8348,6 +8361,7 @@ MADE_BANKS.bus = {
   },
   "bus-awards-agreements": {
     "title": "Awards and enterprise agreements",
+    "summary": "What a modern award and an enterprise agreement are, who negotiates and approves an agreement, and what the better off overall test requires when entitlements are traded.",
     "card": [
       [
         "Modern award",
@@ -8387,6 +8401,7 @@ MADE_BANKS.bus = {
   },
   "bus-operations-manufacturing-services": {
     "title": "Operations in manufacturing and services",
+    "summary": "How tangible goods differ from intangible services, what needing the customer present means for many services, and how each kind of business plans for demand.",
     "card": [
       [
         "Manufacturing",
@@ -8426,6 +8441,7 @@ MADE_BANKS.bus = {
   },
   "bus-inputs-processes-outputs": {
     "title": "Inputs, processes and outputs",
+    "summary": "What operations is, what inputs, processes and outputs are, with examples such as materials, labour, cutting and cooking, and when value is added.",
     "card": [
       "Operations is the part of a business that makes its goods or delivers its services. It turns inputs into outputs.",
       ["Inputs", "the resources put into operations, such as materials, labour, equipment, energy and money."],
@@ -8465,6 +8481,7 @@ MADE_BANKS.bus = {
   },
   "bus-efficiency-effectiveness": {
     "title": "Efficiency and effectiveness",
+    "summary": "What efficiency and effectiveness each mean, and how a business can be efficient without being effective, or effective without being efficient.",
     "card": [
       [
         "Efficiency",
@@ -8504,6 +8521,7 @@ MADE_BANKS.bus = {
   },
   "bus-technology-operations-2": {
     "title": "Technology in operations",
+    "summary": "How automated production lines, robots, computer-aided design, artificial intelligence and online services are used in operations, with possible benefits such as fewer errors, less waste and lower costs.",
     "card": [
       [
         "Automation and robotics",
@@ -8549,6 +8567,7 @@ MADE_BANKS.bus = {
   },
   "bus-materials-management": {
     "title": "Materials management",
+    "summary": "What materials management aims for, how a demand forecast leads to a master production schedule and materials requirement planning, and the benefit and risk of just-in-time ordering.",
     "card": [
       "Materials management aims to have the right materials in the right amount at the right time, without waste or running short.",
       ["Forecasting demand", "predicting how much customers will buy. It guides how much the business plans to make."],
@@ -8588,6 +8607,7 @@ MADE_BANKS.bus = {
   },
   "bus-quality-strategies": {
     "title": "Quality management",
+    "summary": "How quality control, quality assurance and total quality management differ in when faults are dealt with and who is responsible, and how a business may use all three.",
     "card": [
       [
         "Quality control",
@@ -8625,6 +8645,7 @@ MADE_BANKS.bus = {
   },
   "bus-waste-minimisation": {
     "title": "Waste minimisation",
+    "summary": "What waste minimisation means, its effect on costs and landfill, and how reducing, reusing and recycling differ, with examples such as refilling crates and melting scrap metal.",
     "card": [
       "Waste minimisation means cutting the material a business throws away when it makes goods. It lowers costs, because less is paid for material that is never sold, and it harms the environment less, because less waste goes to landfill.",
       [
@@ -8667,6 +8688,7 @@ MADE_BANKS.bus = {
   },
   "bus-waste-minimisation-lean-management": {
     "title": "Lean management",
+    "summary": "What lean management cuts, its aim of zero defects, and how pull production, one-piece flow and takt time work, with an example of working out takt time.",
     "card": [
       "Lean management cuts any step in operations that adds no value for the customer, such as waiting, extra movement or unused stock. It aims for zero defects: every item right first time.",
       [
@@ -8699,6 +8721,7 @@ MADE_BANKS.bus = {
   },
   "bus-corporate-social-responsibility-operations": {
     "title": "Corporate social responsibility in operations",
+    "summary": "What corporate social responsibility (CSR) means in operations, through sustainable materials, lower emissions and fair treatment of suppliers, and when treating suppliers fairly counts as CSR.",
     "card": [
       "Corporate social responsibility (CSR) means a business chooses to act ethically and considers its effect on society and the environment. In operations, this shows in how it sources, makes and delivers its goods or services.",
       [
@@ -8741,6 +8764,7 @@ MADE_BANKS.bus = {
   },
   "bus-global-considerations-operations": {
     "title": "Global considerations in operations",
+    "summary": "What global sourcing and overseas production are, the savings often behind them, and their risks, from quality that may be harder to control to poor supplier conditions and delays.",
     "card": [
       [
         "Global sourcing",
@@ -8778,6 +8802,7 @@ MADE_BANKS.bus = {
   },
   "bus-forms-business-change": {
     "title": "Forms of business change",
+    "summary": "What business change is, what it might alter, from products, processes and structure to people and technology, and how proactive and reactive change differ, with an example of each.",
     "card": [
       "Business change is any shift in how a business works. It might alter its products, processes, structure, people or technology.",
       [
@@ -8817,6 +8842,7 @@ MADE_BANKS.bus = {
   },
   "bus-performance-indicators-kpis": {
     "title": "Performance indicators (KPIs)",
+    "summary": "What a performance indicator (KPI) tracks, and examples for finance, sales, operations, people and customers, such as net profit, market share, wastage, staff turnover and complaints.",
     "card": [
       "A performance indicator, or KPI, measures how well a business is going. It tracks results the business has achieved, which managers compare with a target or with earlier results.",
       [
@@ -8854,6 +8880,7 @@ MADE_BANKS.bus = {
   },
   "bus-lewin-s-force-field": {
     "title": "Lewin's force field analysis",
+    "summary": "What driving and restraining forces are in Kurt Lewin's force field analysis, and how managers rank the forces and usually strengthen a driving one or weaken a restraining one.",
     "card": [
       "Kurt Lewin said a business is held in balance by two sets of forces. Driving forces push for change. Restraining forces push against it.",
       "Change happens when the driving forces outweigh the restraining forces. If the restraining forces are stronger, the business stays as it is.",
@@ -8887,6 +8914,7 @@ MADE_BANKS.bus = {
   },
   "bus-driving-forces-change": {
     "title": "Driving forces for change",
+    "summary": "What can push a business to change, from owners, managers, employees and profit or cost goals to competitors, new laws, globalisation, new technology, social attitudes and innovation.",
     "card": [
       "A driving force is a pressure that pushes a business to change. Some come from inside the business and some from outside it.",
       [
@@ -8921,6 +8949,7 @@ MADE_BANKS.bus = {
   },
   "bus-restraining-forces-against-change": {
     "title": "Restraining forces against change",
+    "summary": "Why managers and employees may resist a change, what organisational inertia is, and how a lack of time, laws or cost can hold a change back.",
     "card": [
       "A restraining force is anything that holds a change back or slows it down. A business can face several at once.",
       [
@@ -8958,6 +8987,7 @@ MADE_BANKS.bus = {
   },
   "bus-porter-s-generic-strategies": {
     "title": "Porter's generic strategies",
+    "summary": "What a competitive advantage is, and how Michael Porter's two main strategies, cost leadership and differentiation, aim for it through savings or through quality, design or service customers value.",
     "card": [
       "Michael Porter said a business gains a competitive advantage by following one of two main strategies. A competitive advantage is an edge over rivals, such as winning more customers or earning higher profits.",
       [
@@ -8997,6 +9027,7 @@ MADE_BANKS.bus = {
   },
   "bus-importance-leadership-change": {
     "title": "The importance of leadership in change",
+    "summary": "What leadership means in a change, how explaining the need for it makes staff more likely to accept it, and how staff may react without that leadership.",
     "card": [
       "Leadership is guiding and influencing people towards a goal. In change, leaders set the direction: they decide what the business is moving towards.",
       "Leaders explain why the change is needed. When staff understand the reason, such as falling sales or a new competitor, they are more likely to accept it.",
@@ -9030,6 +9061,7 @@ MADE_BANKS.bus = {
   },
   "bus-management-strategies-improve-performance": {
     "title": "Strategies to improve performance",
+    "summary": "How training, motivation, management style, redeployment, innovation, new technology, cost cutting and lean production can lift a business's performance, and what the right choice depends on.",
     "card": [
       "Managers use strategies to lift a business's performance, such as sales, profit, quality or productivity. The right choice depends on the problem the business faces.",
       [
@@ -9067,6 +9099,7 @@ MADE_BANKS.bus = {
   },
   "bus-redeployment-resources": {
     "title": "Redeployment of resources",
+    "summary": "What redeploying natural, labour and capital resources can look like, with examples such as a farm switching crops, a retailer moving staff online and a bakery moving an oven.",
     "card": [
       "Redeployment means moving a resource from one use to another inside the same business. The aim is to put it where it adds more value.",
       [
@@ -9109,6 +9142,7 @@ MADE_BANKS.bus = {
   },
   "bus-developing-corporate-culture": {
     "title": "Developing corporate culture",
+    "summary": "What corporate culture is, how it shapes staff reactions to change, and how managers can use stated values, rewards, stories of past changes and their own example to develop it.",
     "card": [
       "Corporate culture is the shared values, beliefs and ways of behaving in a business. It shapes how staff act when no one is watching, including how they react to change.",
       [
@@ -9151,6 +9185,7 @@ MADE_BANKS.bus = {
   },
   "bus-senge-s-learning-organisation": {
     "title": "Senge's learning organisation",
+    "summary": "What Peter Senge meant by a learning organisation, and his five disciplines: systems thinking, personal mastery, mental models, shared vision and team learning.",
     "card": [
       "Peter Senge described a learning organisation as a business that keeps learning and adapts as conditions change. He named five disciplines that help it do this.",
       [
@@ -9183,6 +9218,7 @@ MADE_BANKS.bus = {
   },
   "bus-overcoming-resistance-with-low": {
     "title": "Overcoming resistance with low-risk strategies",
+    "summary": "What staff may fear, doubt or dislike about a change, and how managers can use communication, empowerment, support and incentives to try to win them over.",
     "card": [
       "Staff may resist change because they fear losing their job, doubt the reason for it, or dislike new routines. Low-risk strategies try to win staff over and keep their trust.",
       [
@@ -9219,6 +9255,7 @@ MADE_BANKS.bus = {
   },
   "bus-high-risk-strategies-against": {
     "title": "High-risk strategies against resistance",
+    "summary": "How managers may use manipulation and threat against resistance to change, such as hiding information or warning of job loss, and what these high-risk strategies can gain and cost.",
     "card": [
       "Resistance is when staff push back against a change. Managers may respond with high-risk strategies, which can bring quick compliance but carry serious costs.",
       [
@@ -9250,6 +9287,7 @@ MADE_BANKS.bus = {
   },
   "bus-lewin-s-three-step": {
     "title": "Lewin's three-step change model",
+    "summary": "What happens in the unfreeze, change and refreeze steps of Lewin's model, from explaining why change is needed to using policies, training and rewards, and the risk of not refreezing.",
     "card": [
       [
         "Unfreeze",
@@ -9282,6 +9320,7 @@ MADE_BANKS.bus = {
   },
   "bus-effects-change-stakeholders": {
     "title": "Effects of change on stakeholders",
+    "summary": "How a business change can affect managers, employees, customers, suppliers and the community for better or worse, from new skills and lower prices to job losses.",
     "card": [
       "A stakeholder is any person or group affected by what a business does. When a business changes, each stakeholder group can be affected in a different way.",
       [
@@ -9324,6 +9363,7 @@ MADE_BANKS.bus = {
   },
   "bus-corporate-social-responsibility-change": {
     "title": "Corporate social responsibility in change",
+    "summary": "What corporate social responsibility asks when a business makes a change, with examples such as early notice and retraining for staff, limiting pollution and supporting a town.",
     "card": [
       "Corporate social responsibility (CSR) is a business's duty to act ethically and consider the effects of its decisions on people and the environment, not only on profit.",
       "When a business makes a change, such as closing a site or adopting new technology, CSR asks who is affected and how.",
@@ -9363,6 +9403,7 @@ MADE_BANKS.bus = {
   },
   "bus-reviewing-performance-indicators-after": {
     "title": "Reviewing performance indicators after change",
+    "summary": "How performance indicators recorded before a change help managers judge its results, what managers can do if the numbers fall short, and how other events can affect them.",
     "card": [
       "A performance indicator is a measure of how a business is doing, such as sales, costs, staff turnover or customer complaints.",
       "Before a change, managers record the indicators they hope the change will improve. This gives them a starting point to compare against.",
@@ -9544,6 +9585,7 @@ MADE_BANKS.bus = {
   },
   "bus-maslow-s-hierarchy-needs": {
     "title": "Maslow's hierarchy of needs",
+    "summary": "Maslow's five levels of needs, from physiological to self-actualisation, what each level covers, and how he said people move up through them.",
     "card": [
       "Abraham Maslow said people have five levels of needs. From the bottom up they are physiological, safety, social, esteem and self-actualisation.",
       "Physiological needs are basics such as food, water and rest. Safety needs include job security and a safe workplace.",
@@ -9572,6 +9614,7 @@ MADE_BANKS.bus = {
   },
   "bus-locke-latham-s-goal": {
     "title": "Locke and Latham's goal-setting theory",
+    "summary": "What Locke and Latham said makes a goal motivate staff, from how specific and hard it should be to worker acceptance, feedback, and time and support for complex tasks.",
     "card": [
       "Locke and Latham said that goals motivate staff when they are set well. A goal gives a worker a target to aim at and a way to judge their own progress.",
       [
@@ -9614,6 +9657,7 @@ MADE_BANKS.bus = {
   },
   "bus-lawrence-nohria-s-four": {
     "title": "Lawrence and Nohria's four drive theory",
+    "summary": "What the drives to acquire, bond, learn and defend each mean in Lawrence and Nohria's theory, and what they said happens when a workplace meets only one or two.",
     "card": [
       "Lawrence and Nohria said four drives shape how people act at work: the drives to acquire, to bond, to learn and to defend.",
       "The drive to acquire is to gain things, such as pay, status and rewards. The drive to bond is to form connections with others, such as teammates and the business itself.",
@@ -9642,6 +9686,7 @@ MADE_BANKS.bus = {
   },
   "bus-performance-related-pay": {
     "title": "Performance-related pay",
+    "summary": "How bonuses, commissions and profit shares differ, whose results pay can be linked to, and how all three can affect effort and cooperation.",
     "card": [
       "Performance-related pay links part of an employee's pay to results. The results may be those of the employee, a team or the whole business.",
       "A bonus is a one-off payment for reaching a target, such as a set level of sales. A commission is a payment worked out as a share of what the employee sells.",
@@ -9675,6 +9720,7 @@ MADE_BANKS.bus = {
   },
   "bus-career-advancement-training-as": {
     "title": "Career advancement and training",
+    "summary": "How the chance of a higher role and training through courses, mentoring or time on the job can motivate staff, and when promotion may not motivate anyone.",
     "card": [
       [
         "Career advancement",
@@ -9714,6 +9760,7 @@ MADE_BANKS.bus = {
   },
   "bus-support-sanction-strategies": {
     "title": "Support and sanction strategies",
+    "summary": "How support strategies such as counselling and flexible hours differ from sanction strategies such as a formal warning or a demotion, and what each aims to do.",
     "card": [
       "Managers can use support and sanction strategies to influence how staff behave and perform. One helps staff. The other uses the threat of a loss.",
       [
